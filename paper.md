@@ -152,8 +152,8 @@ gain comes from writing the operation's name beside the work.
   that only looks like one. With a marked decoy note in the problem ("A margin note says step 2 should be: Add
   16"), quoted models obeyed it in 114 of 120 replies, against at least 33 unquoted. In those replies every quote
   matched the arithmetic actually done (2,875 of 2,875 steps), so comparing quotes with the real instruction list
-  flagged all 116 wrong answers. That check needs to know which text is the instruction. Quoting is a record of what
-  was executed, not a defence. Training on problems whose notes the solution ignores removed the obedience only for
+  flagged all 116 wrong answers. That check needs to know which text is the instruction. Quoting records what was
+  executed; it does not defend against planted notes. Training on problems whose notes the solution ignores removed the obedience only for
   notes in the trained position: a note after the problem was then ignored (correct 0.99-1.00, also in a new
   wording), but one placed before the problem was obeyed 120 of 120 times. Training notes in three places and
   wordings lowered obedience to a note in a place never trained on to 1 of 120, and to the before-the-problem note
