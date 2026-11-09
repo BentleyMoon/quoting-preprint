@@ -15,7 +15,7 @@ The gain held on three new seeds (+0.26 and +0.41) and on two operations never t
 +0.20). Four times the training data without the change did not match it (Qwen: 0.59 unquoted at 1.6M tokens
 against 0.91 quoted at 400k; SmolLM: 0.16 against 0.48). On a second task, word-editing chains with two operations
 absent from training, quoting raised Qwen's accuracy from 0.09 to 0.33; almost every remaining failure names the
-right instruction and carries it out wrongly.
+right instruction and carries it out wrongly. With a marked decoy note planted in the problem, quoted models obeyed the note in 114 of 120 replies, against at least 33 unquoted (Section 6).
 
 Each experiment's predictions and scoring were written down and committed before it ran. The models are small and
 the tasks synthetic; Section 6 lists the limits.
