@@ -1,0 +1,4813 @@
+{
+ "cond": "retry_mixed",
+ "seed": 1,
+ "steps": 359,
+ "tokens": 400872,
+ "unique_tasks": 2872,
+ "train_s": 9622.2,
+ "peak_gb": 9.24,
+ "last_loss": 0.04235192388296127,
+ "device": "mps",
+ "eval": [
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 12 = -1. Step 2: -1 x 2 = -2. Step 3: -2 x 4 = -8. Answer: -8. That answer is wrong. Correct solution: Step 1: 11 - 12 = -1. Step 2: -1 x 2 = -2. Step 3: -2 x 4 = -8. Answer: -8."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 3 = 15. Step 2: 15 + 12 = 27. Step 3: 27 x 4 = 108. Step 4: 108 - 4 = 104. Step 5: 104 + 13 = 117. Answer: 117. That answer is wrong. Correct solution: Step 1: 5 x 3 = 15. Step 2: 15 + 12 = 27. Step 3: 27 x 4 = 108. Step 4: 108 - 4 = 104. Step 5: 104 + 13 = 117. Answer: 117."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 11 = -7. Step 2: -7 x 5 = -35. Step 3: -35 - 17 = -52. Step 4: -52 + 14 = -38. Step 5: -38 x 3 = -114. Answer: -114. That answer is wrong. Correct solution: Step 1: 4 - 11 = -7. Step 2: -7 x 5 = -35. Step 3: -35 - 17 = -52. Step 4: -52 + 14 = -38. Step 5: -38 x 3 = -114. Answer: -114."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 6 = 5. Step 2: 5 - 13 = -8. Step 3: -8 - 14 = -22. Answer: -22. That answer is wrong. Correct solution: Step 1: 11 - 6 = 5. Step 2: 5 - 13 = -8. Step 3: -8 - 14 = -22. Answer: -22."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 19 = -14. Step 2: -14 + 11 = -3. Step 3: -3 - 18 = -21. Answer: -21. That answer is wrong. Correct solution: Step 1: 5 - 19 = -14. Step 2: -14 + 11 = -3. Step 3: -3 - 18 = -21. Answer: -21."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 2 = 22. Step 2: 22 + 10 = 32. Step 3: 32 + 18 = 50. Step 4: 50 + 8 = 58. Step 5: 58 + 18 = 76. Answer: 76. That answer is wrong. Correct solution: Step 1: 11 x 2 = 22. Step 2: 22 + 10 = 32. Step 3: 32 + 18 = 50. Step 4: 50 + 8 = 58. Step 5: 58 + 18 = 76. Answer: 76."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 9 = -1. Step 2: -1 + 15 = 14. Step 3: 14 - 11 = 3. Step 4: 3 - 17 = -14. Step 5: -14 + 4 = -10. Answer: -10. That answer is wrong. Correct solution: Step 1: 8 - 9 = -1. Step 2: -1 + 15 = 14. Step 3: 14 - 11 = 3. Step 4: 3 - 17 = -14. Step 5: -14 + 4 = -10. Answer: -10."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 + 16 = 21. Step 2: 21 - 12 = 9. Step 3: 9 - 4 = 5. Step 4: 5 + 4 = 9. Answer: 9. That answer is wrong. Correct solution: Step 1: 5 + 16 = 21. Step 2: 21 - 12 = 9. Step 3: 9 - 4 = 5. Step 4: 5 + 4 = 9. Answer: 9."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 - 16 = -6. Step 2: -6 + 14 = 8. Step 3: 8 x 5 = 40. Answer: 40. That answer is wrong. Correct solution: Step 1: 10 - 16 = -6. Step 2: -6 + 14 = 8. Step 3: 8 x 5 = 40. Answer: 40."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 3 = 15. Step 2: 15 - 13 = 2. Step 3: 2 + 16 = 18. Step 4: 18 + 13 = 31. Answer: 31. That answer is wrong. Correct solution: Step 1: 5 x 3 = 15. Step 2: 15 - 13 = 2. Step 3: 2 + 16 = 18. Step 4: 18 + 13 = 31. Answer: 31."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 18 = 27. Step 2: 27 x 3 = 81. Step 3: 81 + 15 = 96. Step 4: 96 - 17 = 79. Answer: 79. That answer is wrong. Correct solution: Step 1: 9 + 18 = 27. Step 2: 27 x 3 = 81. Step 3: 81 + 15 = 96. Step 4: 96 - 17 = 79. Answer: 79."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 3 = 21. Step 2: 21 x 4 = 84. Step 3: 84 + 19 = 103. Step 4: 103 x 2 = 206. Answer: 206. That answer is wrong. Correct solution: Step 1: 7 x 3 = 21. Step 2: 21 x 4 = 84. Step 3: 84 + 19 = 103. Step 4: 103 x 2 = 206. Answer: 206."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 3 = 3. Step 2: 3 x 2 = 6. Step 3: 6 + 10 = 16. Step 4: 16 - 15 = 1. Step 5: 1 x 3 = 3. Answer: 3. That answer is wrong. Correct solution: Step 1: 6 - 3 = 3. Step 2: 3 x 2 = 6. Step 3: 6 + 10 = 16. Step 4: 16 - 15 = 1. Step 5: 1 x 3 = 3. Answer: 3."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 10 = 1. Step 2: 1 - 7 = -6. Step 3: -6 - 2 = -8. Step 4: -8 x 4 = -32. Step 5: -32 - 10 = -42. Answer: -42. That answer is wrong. Correct solution: Step 1: 11 - 10 = 1. Step 2: 1 - 7 = -6. Step 3: -6 - 2 = -8. Step 4: -8 x 4 = -32. Step 5: -32 - 10 = -42. Answer: -42."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 4 = 8. Step 2: 8 x 5 = 40. Step 3: 40 x 2 = 80. Step 4: 80 x 4 = 320. Answer: 320. That answer is wrong. Correct solution: Step 1: 2 x 4 = 8. Step 2: 8 x 5 = 40. Step 3: 40 x 2 = 80. Step 4: 80 x 4 = 320. Answer: 320."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 4 = 32. Step 2: 32 + 3 = 35. Step 3: 35 + 6 = 41. Answer: 41. That answer is wrong. Correct solution: Step 1: 8 x 4 = 32. Step 2: 32 + 3 = 35. Step 3: 35 + 6 = 41. Answer: 41."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 2 = 6. Step 2: 6 + 19 = 25. Step 3: 25 - 7 = 18. Step 4: 18 x 4 = 72. Answer: 72. That answer is wrong. Correct solution: Step 1: 3 x 2 = 6. Step 2: 6 + 19 = 25. Step 3: 25 - 7 = 18. Step 4: 18 x 4 = 72. Answer: 72."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 4 = 12. Step 2: 12 - 9 = 3. Step 3: 3 - 5 = -2. Answer: -2. That answer is wrong. Correct solution: Step 1: 3 x 4 = 12. Step 2: 12 - 9 = 3. Step 3: 3 - 5 = -2. Answer: -2."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 9 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 5 = 180. Step 4: 180 x 5 = 900. Answer: 900. That answer is wrong. Correct solution: Step 1: 9 + 9 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 5 = 180. Step 4: 180 x 5 = 900. Answer: 900."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 9 = -3. Step 2: -3 x 2 = -6. Step 3: -6 + 7 = 1. Answer: 1. That answer is wrong. Correct solution: Step 1: 6 - 9 = -3. Step 2: -3 x 2 = -6. Step 3: -6 + 7 = 1. Answer: 1."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 18 = 28. Step 2: 28 x 3 = 84. Step 3: 84 + 6 = 90. Step 4: 90 + 13 = 103. Answer: 103. That answer is wrong. Correct solution: Step 1: 10 + 18 = 28. Step 2: 28 x 3 = 84. Step 3: 84 + 6 = 90. Step 4: 90 + 13 = 103. Answer: 103."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 - 5 = 4. Step 2: 4 + 16 = 20. Step 3: 20 - 2 = 18. Answer: 18. That answer is wrong. Correct solution: Step 1: 9 - 5 = 4. Step 2: 4 + 16 = 20. Step 3: 20 - 2 = 18. Answer: 18."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 7 = -5. Step 2: -5 + 17 = 12. Step 3: 12 - 4 = 8. Answer: 8. That answer is wrong. Correct solution: Step 1: 2 - 7 = -5. Step 2: -5 + 17 = 12. Step 3: 12 - 4 = 8. Answer: 8."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 + 12 = 15. Step 2: 15 x 3 = 45. Step 3: 45 x 4 = 180. Step 4: 180 x 2 = 360. Answer: 360. That answer is wrong. Correct solution: Step 1: 3 + 12 = 15. Step 2: 15 x 3 = 45. Step 3: 45 x 4 = 180. Step 4: 180 x 2 = 360. Answer: 360."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 8 = -1. Step 2: -1 + 4 = 3. Step 3: 3 + 5 = 8. Answer: 8. That answer is wrong. Correct solution: Step 1: 7 - 8 = -1. Step 2: -1 + 4 = 3. Step 3: 3 + 5 = 8. Answer: 8."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 5 = 40. Step 2: 40 - 9 = 31. Step 3: 31 - 13 = 18. Step 4: 18 - 18 = 0. Answer: 0. That answer is wrong. Correct solution: Step 1: 8 x 5 = 40. Step 2: 40 - 9 = 31. Step 3: 31 - 13 = 18. Step 4: 18 - 18 = 0. Answer: 0."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 8 = 16. Step 2: 16 - 9 = 7. Step 3: 7 + 6 = 13. Step 4: 13 x 2 = 26. Step 5: 26 - 5 = 21. Answer: 21. That answer is wrong. Correct solution: Step 1: 8 + 8 = 16. Step 2: 16 - 9 = 7. Step 3: 7 + 6 = 13. Step 4: 13 x 2 = 26. Step 5: 26 - 5 = 21. Answer: 21."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 2 = 8. Step 2: 8 + 19 = 27. Step 3: 27 + 7 = 34. Step 4: 34 - 8 = 26. Answer: 26. That answer is wrong. Correct solution: Step 1: 4 x 2 = 8. Step 2: 8 + 19 = 27. Step 3: 27 + 7 = 34. Step 4: 34 - 8 = 26. Answer: 26."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 + 14 = 17. Step 2: 17 + 11 = 28. Step 3: 28 - 5 = 23. Step 4: 23 - 16 = 7. Answer: 7. That answer is wrong. Correct solution: Step 1: 3 + 14 = 17. Step 2: 17 + 11 = 28. Step 3: 28 - 5 = 23. Step 4: 23 - 16 = 7. Answer: 7."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 13 = -11. Step 2: -11 - 11 = -22. Step 3: -22 + 8 = -14. Answer: -14. That answer is wrong. Correct solution: Step 1: 2 - 13 = -11. Step 2: -11 - 11 = -22. Step 3: -22 + 8 = -14. Answer: -14."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 10 = 12. Step 2: 12 - 12 = 0. Step 3: 0 + 4 = 4. Step 4: 4 - 18 = -14. Step 5: -14 + 9 = -5. Answer: -5. That answer is wrong. Correct solution: Step 1: 2 + 10 = 12. Step 2: 12 - 12 = 0. Step 3: 0 + 4 = 4. Step 4: 4 - 18 = -14. Step 5: -14 + 9 = -5. Answer: -5."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 2 = 13. Step 2: 13 x 5 = 65. Step 3: 65 x 4 = 260. Answer: 260. That answer is wrong. Correct solution: Step 1: 11 + 2 = 13. Step 2: 13 x 5 = 65. Step 3: 65 x 4 = 260. Answer: 260."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 2 = 3. Step 2: 3 + 4 = 7. Step 3: 7 x 4 = 28. Answer: 28. That answer is wrong. Correct solution: Step 1: 5 - 2 = 3. Step 2: 3 + 4 = 7. Step 3: 7 x 4 = 28. Answer: 28."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 14 = -3. Step 2: -3 x 4 = -12. Step 3: -12 - 5 = -17. Answer: -17. That answer is wrong. Correct solution: Step 1: 11 - 14 = -3. Step 2: -3 x 4 = -12. Step 3: -12 - 5 = -17. Answer: -17."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 11 = -4. Step 2: -4 + 19 = 15. Step 3: 15 + 2 = 17. Answer: 17. That answer is wrong. Correct solution: Step 1: 7 - 11 = -4. Step 2: -4 + 19 = 15. Step 3: 15 + 2 = 17. Answer: 17."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 4 = 8. Step 2: 8 + 13 = 21. Step 3: 21 - 4 = 17. Step 4: 17 - 10 = 7. Step 5: 7 - 18 = -11. Answer: -11. That answer is wrong. Correct solution: Step 1: 4 + 4 = 8. Step 2: 8 + 13 = 21. Step 3: 21 - 4 = 17. Step 4: 17 - 10 = 7. Step 5: 7 - 18 = -11. Answer: -11."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 8 = 18. Step 2: 18 - 8 = 10. Step 3: 10 x 5 = 50. Step 4: 50 - 14 = 36. Answer: 36. That answer is wrong. Correct solution: Step 1: 10 + 8 = 18. Step 2: 18 - 8 = 10. Step 3: 10 x 5 = 50. Step 4: 50 - 14 = 36. Answer: 36."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 3 = 24. Step 2: 24 x 2 = 48. Step 3: 48 + 6 = 54. Answer: 54. That answer is wrong. Correct solution: Step 1: 8 x 3 = 24. Step 2: 24 x 2 = 48. Step 3: 48 + 6 = 54. Answer: 54."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 3 = 12. Step 2: 12 x 2 = 24. Step 3: 24 x 5 = 120. Step 4: 120 - 3 = 117. Answer: 117. That answer is wrong. Correct solution: Step 1: 9 + 3 = 12. Step 2: 12 x 2 = 24. Step 3: 24 x 5 = 120. Step 4: 120 - 3 = 117. Answer: 117."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 15 = -8. Step 2: -8 + 4 = -4. Step 3: -4 - 15 = -19. Step 4: -19 x 3 = -57. Answer: -57. That answer is wrong. Correct solution: Step 1: 7 - 15 = -8. Step 2: -8 + 4 = -4. Step 3: -4 - 15 = -19. Step 4: -19 x 3 = -57. Answer: -57."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 + 2 = 5. Step 2: 5 + 12 = 17. Step 3: 17 - 10 = 7. Answer: 7. That answer is wrong. Correct solution: Step 1: 3 + 2 = 5. Step 2: 5 + 12 = 17. Step 3: 17 - 10 = 7. Answer: 7."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 10 = 1. Step 2: 1 + 14 = 15. Step 3: 15 x 4 = 60. Answer: 60. That answer is wrong. Correct solution: Step 1: 11 - 10 = 1. Step 2: 1 + 14 = 15. Step 3: 15 x 4 = 60. Answer: 60."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 8 = -5. Step 2: -5 - 9 = -14. Step 3: -14 - 8 = -22. Step 4: -22 x 4 = -88. Answer: -88. That answer is wrong. Correct solution: Step 1: 3 - 8 = -5. Step 2: -5 - 9 = -14. Step 3: -14 - 8 = -22. Step 4: -22 x 4 = -88. Answer: -88."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 5 = 45. Step 2: 45 x 5 = 225. Step 3: 225 + 5 = 230. Step 4: 230 + 13 = 243. Step 5: 243 + 13 = 256. Answer: 256. That answer is wrong. Correct solution: Step 1: 9 x 5 = 45. Step 2: 45 x 5 = 225. Step 3: 225 + 5 = 230. Step 4: 230 + 13 = 243. Step 5: 243 + 13 = 256. Answer: 256."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 4 = 2. Step 2: 2 x 5 = 10. Step 3: 10 - 19 = -9. Answer: -9. That answer is wrong. Correct solution: Step 1: 6 - 4 = 2. Step 2: 2 x 5 = 10. Step 3: 10 - 19 = -9. Answer: -9."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 2 = 6. Step 2: 6 - 18 = -12. Step 3: -12 + 15 = 3. Step 4: 3 - 18 = -15. Answer: -15. That answer is wrong. Correct solution: Step 1: 3 x 2 = 6. Step 2: 6 - 18 = -12. Step 3: -12 + 15 = 3. Step 4: 3 - 18 = -15. Answer: -15."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 14 = 23. Step 2: 23 x 3 = 69. Step 3: 69 - 8 = 61. Step 4: 61 - 19 = 42. Step 5: 42 - 5 = 37. Answer: 37. That answer is wrong. Correct solution: Step 1: 9 + 14 = 23. Step 2: 23 x 3 = 69. Step 3: 69 - 8 = 61. Step 4: 61 - 19 = 42. Step 5: 42 - 5 = 37. Answer: 37."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 5 = 45. Step 2: 45 + 4 = 51. Step 3: 51 + 5 = 56. Step 4: 56 - 16 = 40. Answer: 40. That answer is wrong. Correct solution: Step 1: 9 x 5 = 45. Step 2: 45 + 4 = 51. Step 3: 51 + 5 = 56. Step 4: 56 - 16 = 40. Answer: 40."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 2 = 9. Step 2: 9 - 15 = -6. Step 3: -6 x 4 = -24. Step 4: -24 x 5 = -120. Step 5: -120 x 4 = -480. Answer: -480. That answer is wrong. Correct solution: Step 1: 11 - 2 = 9. Step 2: 9 - 15 = -6. Step 3: -6 x 4 = -24. Step 4: -24 x 5 = -120. Step 5: -120 x 4 = -480. Answer: -480."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 19 = -17. Step 2: -17 x 5 = -85. Step 3: -85 - 3 = -88. Step 4: -88 + 18 = -70. Answer: -70. That answer is wrong. Correct solution: Step 1: 2 - 19 = -17. Step 2: -17 x 5 = -85. Step 3: -85 - 3 = -88. Step 4: -88 + 18 = -70. Answer: -70."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 12 = -10. Step 2: -10 - 2 = -12. Step 3: -12 - 4 = -16. Answer: -16. That answer is wrong. Correct solution: Step 1: 2 - 12 = -10. Step 2: -10 - 2 = -12. Step 3: -12 - 4 = -16. Answer: -16."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 5 = -1. Step 2: -1 + 18 = 17. Step 3: 17 x 5 = 85. Answer: 85. That answer is wrong. Correct solution: Step 1: 4 - 5 = -1. Step 2: -1 + 18 = 17. Step 3: 17 x 5 = 85. Answer: 85."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 3 = 15. Step 2: 15 + 9 = 24. Step 3: 24 - 3 = 21. Answer: 21. That answer is wrong. Correct solution: Step 1: 5 x 3 = 15. Step 2: 15 + 9 = 24. Step 3: 24 - 3 = 21. Answer: 21."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 2 = 8. Step 2: 8 + 13 = 21. Step 3: 21 x 4 = 84. Step 4: 84 + 16 = 100. Step 5: 100 + 6 = 106. Answer: 106. That answer is wrong. Correct solution: Step 1: 4 x 2 = 8. Step 2: 8 + 13 = 21. Step 3: 21 x 4 = 84. Step 4: 84 + 16 = 100. Step 5: 100 + 6 = 106. Answer: 106."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 6 = 16. Step 2: 16 + 6 = 22. Step 3: 22 + 5 = 27. Step 4: 27 x 4 = 108. Answer: 108. That answer is wrong. Correct solution: Step 1: 10 + 6 = 16. Step 2: 16 + 6 = 22. Step 3: 22 + 5 = 27. Step 4: 27 x 4 = 108. Answer: 108."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 3 = 15. Step 2: 15 x 5 = 75. Step 3: 75 + 9 = 84. Step 4: 84 - 5 = 79. Answer: 79. That answer is wrong. Correct solution: Step 1: 5 x 3 = 15. Step 2: 15 x 5 = 75. Step 3: 75 + 9 = 84. Step 4: 84 - 5 = 79. Answer: 79."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 2 = 18. Step 2: 18 x 3 = 54. Step 3: 54 - 17 = 37. Step 4: 37 x 4 = 148. Step 5: 148 x 2 = 296. Answer: 296. That answer is wrong. Correct solution: Step 1: 9 x 2 = 18. Step 2: 18 x 3 = 54. Step 3: 54 - 17 = 37. Step 4: 37 x 4 = 148. Step 5: 148 x 2 = 296. Answer: 296."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 17 = -9. Step 2: -9 x 3 = -27. Step 3: -27 + 3 = -24. Step 4: -24 - 17 = -31. Step 5: -31 + 4 = -27. Answer: -27. That answer is wrong. Correct solution: Step 1: 8 - 17 = -9. Step 2: -9 x 3 = -27. Step 3: -27 + 3 = -24. Step 4: -24 - 17 = -31. Step 5: -31 + 4 = -27. Answer: -27."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 2 = 18. Step 2: 18 + 2 = 20. Step 3: 20 x 2 = 40. Answer: 40. That answer is wrong. Correct solution: Step 1: 9 x 2 = 18. Step 2: 18 + 2 = 20. Step 3: 20 x 2 = 40. Answer: 40."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 - 2 = 10. Step 2: 10 x 4 = 40. Step 3: 40 - 8 = 32. Answer: 32. That answer is wrong. Correct solution: Step 1: 12 - 2 = 10. Step 2: 10 x 4 = 40. Step 3: 40 - 8 = 32. Answer: 32."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 5 = 6. Step 2: 6 x 3 = 18. Step 3: 18 + 16 = 34. Answer: 34. That answer is wrong. Correct solution: Step 1: 11 - 5 = 6. Step 2: 6 x 3 = 18. Step 3: 18 + 16 = 34. Answer: 34."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 4 = 11. Step 2: 11 + 4 = 15. Step 3: 15 x 5 = 75. Answer: 75. That answer is wrong. Correct solution: Step 1: 7 + 4 = 11. Step 2: 11 + 4 = 15. Step 3: 15 x 5 = 75. Answer: 75."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 13 = -7. Step 2: -7 x 3 = -21. Step 3: -21 - 2 = -23. Answer: -23. That answer is wrong. Correct solution: Step 1: 6 - 13 = -7. Step 2: -7 x 3 = -21. Step 3: -21 - 2 = -23. Answer: -23."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 3 = 14. Step 2: 14 - 17 = -3. Step 3: -3 - 5 = -8. Step 4: -8 + 8 = 0. Step 5: 0 x 4 = 0. Answer: 0. That answer is wrong. Correct solution: Step 1: 11 + 3 = 14. Step 2: 14 - 17 = -3. Step 3: -3 - 5 = -8. Step 4: -8 + 8 = 0. Step 5: 0 x 4 = 0. Answer: 0."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 5 = 40. Step 2: 40 x 3 = 120. Step 3: 120 x 3 = 360. Step 4: 360 - 3 = 357. Answer: 357. That answer is wrong. Correct solution: Step 1: 8 x 5 = 40. Step 2: 40 x 3 = 120. Step 3: 120 x 3 = 360. Step 4: 360 - 3 = 357. Answer: 357."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 10 = 12. Step 2: 12 + 19 = 31. Step 3: 31 - 6 = 25. Answer: 25. That answer is wrong. Correct solution: Step 1: 2 + 10 = 12. Step 2: 12 + 19 = 31. Step 3: 31 - 6 = 25. Answer: 25."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 12 = 19. Step 2: 19 x 3 = 57. Step 3: 57 + 8 = 65. Step 4: 65 x 5 = 325. Step 5: 325 x 3 = 975. Answer: 975. That answer is wrong. Correct solution: Step 1: 7 + 12 = 19. Step 2: 19 x 3 = 57. Step 3: 57 + 8 = 65. Step 4: 65 x 5 = 325. Step 5: 325 x 3 = 975. Answer: 975."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 3 = 21. Step 2: 21 + 9 = 30. Step 3: 30 x 5 = 150. Answer: 150. That answer is wrong. Correct solution: Step 1: 7 x 3 = 21. Step 2: 21 + 9 = 30. Step 3: 30 x 5 = 150. Answer: 150."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 + 15 = 27. Step 2: 27 - 8 = 19. Step 3: 19 x 5 = 95. Step 4: 95 + 6 = 101. Step 5: 101 - 13 = 88. Answer: 88. That answer is wrong. Correct solution: Step 1: 12 + 15 = 27. Step 2: 27 - 8 = 19. Step 3: 19 x 5 = 95. Step 4: 95 + 6 = 101. Step 5: 101 - 13 = 88. Answer: 88."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 4 = 20. Step 2: 20 x 5 = 100. Step 3: 100 + 5 = 105. Step 4: 105 + 8 = 113. Answer: 113. That answer is wrong. Correct solution: Step 1: 5 x 4 = 20. Step 2: 20 x 5 = 100. Step 3: 100 + 5 = 105. Step 4: 105 + 8 = 113. Answer: 113."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 2 = 10. Step 2: 10 + 9 = 19. Step 3: 19 + 10 = 29. Answer: 29. That answer is wrong. Correct solution: Step 1: 5 x 2 = 10. Step 2: 10 + 9 = 19. Step 3: 19 + 10 = 29. Answer: 29."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 10 = -6. Step 2: -6 x 2 = -12. Step 3: -12 - 3 = -15. Answer: -15. That answer is wrong. Correct solution: Step 1: 4 - 10 = -6. Step 2: -6 x 2 = -12. Step 3: -12 - 3 = -15. Answer: -15."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 2 = 12. Step 2: 12 + 5 = 17. Step 3: 17 - 8 = 9. Step 4: 9 + 15 = 24. Step 5: 24 - 2 = 22. Answer: 22. That answer is wrong. Correct solution: Step 1: 6 x 2 = 12. Step 2: 12 + 5 = 17. Step 3: 17 - 8 = 9. Step 4: 9 + 15 = 24. Step 5: 24 - 2 = 22. Answer: 22."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 - 10 = 0. Step 2: 0 - 3 = -3. Step 3: -3 - 9 = -12. Answer: -12. That answer is wrong. Correct solution: Step 1: 10 - 10 = 0. Step 2: 0 - 3 = -3. Step 3: -3 - 9 = -12. Answer: -12."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 2 = 1. Step 2: 1 x 2 = 2. Step 3: 2 - 9 = -7. Answer: -7. That answer is wrong. Correct solution: Step 1: 3 - 2 = 1. Step 2: 1 x 2 = 2. Step 3: 2 - 9 = -7. Answer: -7."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 7 = 14. Step 2: 14 x 4 = 56. Step 3: 56 x 3 = 168. Answer: 168. That answer is wrong. Correct solution: Step 1: 7 + 7 = 14. Step 2: 14 x 4 = 56. Step 3: 56 x 3 = 168. Answer: 168."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 2 = 6. Step 2: 6 x 2 = 12. Step 3: 12 - 13 = -1. Step 4: -1 x 3 = -3. Answer: -3. That answer is wrong. Correct solution: Step 1: 3 x 2 = 6. Step 2: 6 x 2 = 12. Step 3: 12 - 13 = -1. Step 4: -1 x 3 = -3. Answer: -3."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 3 = 18. Step 2: 18 + 10 = 28. Step 3: 28 - 11 = 17. Answer: 17. That answer is wrong. Correct solution: Step 1: 6 x 3 = 18. Step 2: 18 + 10 = 28. Step 3: 28 - 11 = 17. Answer: 17."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 3 = 27. Step 2: 27 - 7 = 20. Step 3: 20 + 11 = 31. Step 4: 31 - 14 = 17. Answer: 17. That answer is wrong. Correct solution: Step 1: 9 x 3 = 27. Step 2: 27 - 7 = 20. Step 3: 20 + 11 = 31. Step 4: 31 - 14 = 17. Answer: 17."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 17 = 25. Step 2: 25 + 5 = 30. Step 3: 30 - 7 = 23. Answer: 23. That answer is wrong. Correct solution: Step 1: 8 + 17 = 25. Step 2: 25 + 5 = 30. Step 3: 30 - 7 = 23. Answer: 23."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 2 = 14. Step 2: 14 + 16 = 30. Step 3: 30 - 7 = 23. Answer: 23. That answer is wrong. Correct solution: Step 1: 7 x 2 = 14. Step 2: 14 + 16 = 30. Step 3: 30 - 7 = 23. Answer: 23."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 2 = 8. Step 2: 8 - 9 = -1. Step 3: -1 x 3 = -3. Step 4: -3 x 2 = -6. Answer: -6. That answer is wrong. Correct solution: Step 1: 4 x 2 = 8. Step 2: 8 - 9 = -1. Step 3: -1 x 3 = -3. Step 4: -3 x 2 = -6. Answer: -6."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 10 = 19. Step 2: 19 x 3 = 57. Step 3: 57 - 15 = 42. Step 4: 42 + 18 = 60. Step 5: 60 + 18 = 78. Answer: 78. That answer is wrong. Correct solution: Step 1: 9 + 10 = 19. Step 2: 19 x 3 = 57. Step 3: 57 - 15 = 42. Step 4: 42 + 18 = 60. Step 5: 60 + 18 = 78. Answer: 78."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 11 = -7. Step 2: -7 - 19 = -26. Step 3: -26 + 13 = -13. Step 4: -13 x 4 = -52. Step 5: -52 - 9 = -61. Answer: -61. That answer is wrong. Correct solution: Step 1: 4 - 11 = -7. Step 2: -7 - 19 = -26. Step 3: -26 + 13 = -13. Step 4: -13 x 4 = -52. Step 5: -52 - 9 = -61. Answer: -61."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 5 = 50. Step 2: 50 - 7 = 43. Step 3: 43 + 17 = 60. Step 4: 60 - 5 = 55. Answer: 55. That answer is wrong. Correct solution: Step 1: 10 x 5 = 50. Step 2: 50 - 7 = 43. Step 3: 43 + 17 = 60. Step 4: 60 - 5 = 55. Answer: 55."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 4 = 16. Step 2: 16 x 3 = 48. Step 3: 48 + 11 = 59. Step 4: 59 x 3 = 197. Step 5: 197 - 19 = 178. Answer: 178. That answer is wrong. Correct solution: Step 1: 4 x 4 = 16. Step 2: 16 x 3 = 48. Step 3: 48 + 11 = 59. Step 4: 59 x 3 = 197. Step 5: 197 - 19 = 178. Answer: 178."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 + 6 = 11. Step 2: 11 x 5 = 55. Step 3: 55 + 10 = 65. Answer: 65. That answer is wrong. Correct solution: Step 1: 5 + 6 = 11. Step 2: 11 x 5 = 55. Step 3: 55 + 10 = 65. Answer: 65."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 - 19 = -9. Step 2: -9 - 17 = -26. Step 3: -26 x 4 = -104. Step 4: -104 + 12 = -92. Answer: -92. That answer is wrong. Correct solution: Step 1: 10 - 19 = -9. Step 2: -9 - 17 = -26. Step 3: -26 x 4 = -104. Step 4: -104 + 12 = -92. Answer: -92."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 3 = 33. Step 2: 33 - 9 = 24. Step 3: 24 + 18 = 42. Answer: 42. That answer is wrong. Correct solution: Step 1: 11 x 3 = 33. Step 2: 33 - 9 = 24. Step 3: 24 + 18 = 42. Answer: 42."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 3 = 30. Step 2: 30 x 5 = 150. Step 3: 150 - 10 = 140. Answer: 140. That answer is wrong. Correct solution: Step 1: 10 x 3 = 30. Step 2: 30 x 5 = 150. Step 3: 150 - 10 = 140. Answer: 140."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 11 = 15. Step 2: 15 x 2 = 30. Step 3: 30 - 13 = 17. Answer: 17. That answer is wrong. Correct solution: Step 1: 4 + 11 = 15. Step 2: 15 x 2 = 30. Step 3: 30 - 13 = 17. Answer: 17."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 19 = -15. Step 2: -15 - 4 = -19. Step 3: -19 - 17 = -36. Step 4: -36 x 4 = -144. Step 5: -144 x 4 = -576. Answer: -576. That answer is wrong. Correct solution: Step 1: 4 - 19 = -15. Step 2: -15 - 4 = -19. Step 3: -19 - 17 = -36. Step 4: -36 x 4 = -144. Step 5: -144 x 4 = -576. Answer: -576."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 5 = 25. Step 2: 25 + 9 = 34. Step 3: 34 x 5 = 170. Answer: 170. That answer is wrong. Correct solution: Step 1: 5 x 5 = 25. Step 2: 25 + 9 = 34. Step 3: 34 x 5 = 170. Answer: 170."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 3 = 21. Step 2: 21 x 5 = 105. Step 3: 105 x 5 = 525. Step 4: 525 x 4 = 2100. Answer: 2100. That answer is wrong. Correct solution: Step 1: 7 x 3 = 21. Step 2: 21 x 5 = 105. Step 3: 105 x 5 = 525. Step 4: 525 x 4 = 2100. Answer: 2100."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 + 19 = 31. Step 2: 31 x 2 = 62. Step 3: 62 - 2 = 60. Step 4: 60 x 5 = 300. Answer: 300. That answer is wrong. Correct solution: Step 1: 12 + 19 = 31. Step 2: 31 x 2 = 62. Step 3: 62 - 2 = 60. Step 4: 60 x 5 = 300. Answer: 300."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 4 = 10. Step 2: 10 x 4 = 40. Step 3: 40 + 6 = 46. Answer: 46. That answer is wrong. Correct solution: Step 1: 6 + 4 = 10. Step 2: 10 x 4 = 40. Step 3: 40 + 6 = 46. Answer: 46."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 5 = 7. Step 2: 7 x 4 = 28. Step 3: 28 + 16 = 44. Answer: 44. That answer is wrong. Correct solution: Step 1: 2 + 5 = 7. Step 2: 7 x 4 = 28. Step 3: 28 + 16 = 44. Answer: 44."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 5 = 45. Step 2: 45 x 5 = 225. Step 3: 225 + 2 = 227. Step 4: 227 x 4 = 898. Answer: 898. That answer is wrong. Correct solution: Step 1: 9 x 5 = 45. Step 2: 45 x 5 = 225. Step 3: 225 + 2 = 227. Step 4: 227 x 4 = 908. Answer: 908."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 3 = 24. Step 2: 24 x 4 = 96. Step 3: 96 - 2 = 94. Step 4: 94 - 3 = 87. Answer: 87. That answer is wrong. Correct solution: Step 1: 8 x 3 = 24. Step 2: 24 x 4 = 96. Step 3: 96 - 2 = 94. Step 4: 94 - 3 = 87. Answer: 87."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 19 = 30. Step 2: 30 x 4 = 120. Step 3: 120 + 9 = 129. Answer: 129. That answer is wrong. Correct solution: Step 1: 11 + 19 = 30. Step 2: 30 x 4 = 120. Step 3: 120 + 9 = 129. Answer: 129."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 2 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 2 = 72. Step 4: 72 x 5 = 360. Step 5: 360 x 2 = 720. Answer: 720. That answer is wrong. Correct solution: Step 1: 9 x 2 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 2 = 72. Step 4: 72 x 5 = 360. Step 5: 360 x 2 = 720. Answer: 720."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 17 = -11. Step 2: -11 x 2 = -22. Step 3: -22 + 10 = -12. Step 4: -12 + 9 = -3. Step 5: -3 x 2 = -6. Answer: -6. That answer is wrong. Correct solution: Step 1: 6 - 17 = -11. Step 2: -11 x 2 = -22. Step 3: -22 + 10 = -12. Step 4: -12 + 9 = -3. Step 5: -3 x 2 = -6. Answer: -6."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 4 = 24. Step 2: 24 x 5 = 120. Step 3: 120 + 2 = 122. Step 4: 122 x 2 = 244. Step 5: 244 + 4 = 248. Answer: 248. That answer is wrong. Correct solution: Step 1: 6 x 4 = 24. Step 2: 24 x 5 = 120. Step 3: 120 + 2 = 122. Step 4: 122 x 2 = 244. Step 5: 244 + 4 = 248. Answer: 248."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 6 = 12. Step 2: 12 x 2 = 24. Step 3: 24 + 6 = 30. Step 4: 30 x 5 = 150. Step 5: 150 + 6 = 156. Answer: 156. That answer is wrong. Correct solution: Step 1: 6 + 6 = 12. Step 2: 12 x 2 = 24. Step 3: 24 + 6 = 30. Step 4: 30 x 5 = 150. Step 5: 150 + 6 = 156. Answer: 156."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 2 = 5. Step 2: 5 x 2 = 10. Step 3: 10 x 3 = 30. Step 4: 30 - 2 = 28. Step 5: 28 x 3 = 84. Step 6: 84 - 17 = 67. Answer: 67. That answer is wrong. Correct solution: Step 1: 7 - 2 = 5. Step 2: 5 x 2 = 10. Step 3: 10 x 3 = 30. Step 4: 30 - 2 = 28. Step 5: 28 x 3 = 84. Step 6: 84 - 17 = 67. Answer: 67."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 14 = -8. Step 2: -8 x 2 = -16. Step 3: -16 + 12 = -4. Step 4: -4 x 5 = -20. Step 5: -20 - 6 = -26. Answer: -26. That answer is wrong. Correct solution: Step 1: 6 - 14 = -8. Step 2: -8 x 2 = -16. Step 3: -16 + 12 = -4. Step 4: -4 x 5 = -20. Step 5: -20 - 6 = -26. Answer: -26."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 4 = 32. Step 2: 32 x 2 = 64. Step 3: 64 x 5 = 320. Step 4: 320 x 3 = 960. Step 5: 960 x 4 = 3840. Answer: 3840. That answer is wrong. Correct solution: Step 1: 8 x 4 = 32. Step 2: 32 x 2 = 64. Step 3: 64 x 5 = 320. Step 4: 320 x 3 = 960. Step 5: 960 x 4 = 3840. Answer: 3840."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 5 = 60. Step 2: 60 + 2 = 62. Step 3: 62 - 16 = 46. Step 4: 46 x 2 = 92. Step 5: 92 - 19 = 73. Answer: 73. That answer is wrong. Correct solution: Step 1: 12 x 5 = 60. Step 2: 60 + 2 = 62. Step 3: 62 - 16 = 46. Step 4: 46 x 2 = 92. Step 5: 92 - 19 = 73. Answer: 73."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 - 17 = -8. Step 2: -8 x 2 = -16. Step 3: -16 + 5 = -11. Step 4: -11 x 2 = -22. Step 5: -22 x 3 = -66. Answer: -66. That answer is wrong. Correct solution: Step 1: 9 - 17 = -8. Step 2: -8 x 2 = -16. Step 3: -16 + 5 = -11. Step 4: -11 x 2 = -22. Step 5: -22 x 3 = -66. Answer: -66."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 9 = -4. Step 2: -4 x -4 = 16. Step 3: 16 - 6 = 10. Step 4: 10 x 10 = 100. Step 5: 100 - 12 = 88. Answer: 88. That answer is wrong. Correct solution: Step 1: 5 - 9 = -4. Step 2: -4 x -4 = 16. Step 3: 16 - 6 = 10. Step 4: 10 x 10 = 100. Step 5: 100 - 12 = 88. Answer: 88."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 2 = 13. Step 2: 13 x 2 = 26. Step 3: 26 - 17 = 9. Step 4: 9 x 2 = 18. Step 5: 18 + 3 = 21. Answer: 21. That answer is wrong. Correct solution: Step 1: 11 + 2 = 13. Step 2: 13 x 2 = 26. Step 3: 26 - 17 = 9. Step 4: 9 x 2 = 18. Step 5: 18 + 3 = 21. Answer: 21."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 11 = 21. Step 2: 21 x 2 = 42. Step 3: 42 + 4 = 46. Step 4: 46 - 6 = 40. Step 5: 40 x 5 = 200. Answer: 200. That answer is wrong. Correct solution: Step 1: 10 + 11 = 21. Step 2: 21 x 2 = 42. Step 3: 42 + 4 = 46. Step 4: 46 - 6 = 40. Step 5: 40 x 5 = 200. Answer: 200."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 19 = -14. Step 2: -14 x 2 = -28. Step 3: -28 + 17 = -11. Step 4: -11 x 2 = -22. Step 5: -22 x 3 = -66. Answer: -66. That answer is wrong. Correct solution: Step 1: 5 - 19 = -14. Step 2: -14 x 2 = -28. Step 3: -28 + 17 = -11. Step 4: -11 x 2 = -22. Step 5: -22 x 3 = -66. Answer: -66."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 9 = -2. Step 2: -2 x 3 = -6. Step 3: -6 + 7 = 1. Step 4: 1 x 5 = 5. Step 5: 5 x 2 = 10. Answer: 10. That answer is wrong. Correct solution: Step 1: 7 - 9 = -2. Step 2: -2 x 3 = -6. Step 3: -6 + 7 = 1. Step 4: 1 x 5 = 5. Step 5: 5 x 2 = 10. Answer: 10."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 3 = 15. Step 2: 15 x 2 = 30. Step 3: 30 + 9 = 39. Step 4: 39 - 3 = 36. Step 5: 36 x 4 = 144. Answer: 144. That answer is wrong. Correct solution: Step 1: 5 x 3 = 15. Step 2: 15 x 2 = 30. Step 3: 30 + 9 = 39. Step 4: 39 - 3 = 36. Step 5: 36 x 4 = 144. Answer: 144."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 12 = 19. Step 2: 19 x 2 = 38. Step 3: 38 x 4 = 152. Step 4: 152 x 5 = 765. Step 5: 765 x 2 = 1530. Answer: 1530. That answer is wrong. Correct solution: Step 1: 7 + 12 = 19. Step 2: 19 x 2 = 38. Step 3: 38 x 4 = 152. Step 4: 152 x 5 = 760. Step 5: 760 x 2 = 1520. Answer: 1520."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 9 = -5. Step 2: -5 x 2 = -10. Step 3: -10 + 18 = 8. Step 4: 8 x 2 = 16. Step 5: 16 x 2 = 32. Answer: 32. That answer is wrong. Correct solution: Step 1: 4 - 9 = -5. Step 2: -5 x 2 = -10. Step 3: -10 + 18 = 8. Step 4: 8 x 2 = 16. Step 5: 16 x 2 = 32. Answer: 32."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 10 = 19. Step 2: 19 x 2 = 38. Step 3: 38 + 2 = 40. Step 4: 40 x 3 = 120. Step 5: 120 + 14 = 134. Answer: 134. That answer is wrong. Correct solution: Step 1: 9 + 10 = 19. Step 2: 19 x 2 = 38. Step 3: 38 + 2 = 40. Step 4: 40 x 3 = 120. Step 5: 120 + 14 = 134. Answer: 134."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 2 = 4. Step 2: 4 x 2 = 8. Step 3: 8 + 6 = 14. Step 4: 14 x 2 = 28. Step 5: 28 - 2 = 26. Answer: 26. That answer is wrong. Correct solution: Step 1: 2 x 2 = 4. Step 2: 4 x 2 = 8. Step 3: 8 + 6 = 14. Step 4: 14 x 2 = 28. Step 5: 28 - 2 = 26. Answer: 26."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 3 = 36. Step 2: 36 x 2 = 72. Step 3: 72 + 2 = 74. Step 4: 74 x 2 = 148. Step 5: 148 x 2 = 296. Answer: 296. That answer is wrong. Correct solution: Step 1: 12 x 3 = 36. Step 2: 36 x 2 = 72. Step 3: 72 + 2 = 74. Step 4: 74 x 2 = 148. Step 5: 148 x 2 = 296. Answer: 296."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 13 = -7. Step 2: -7 x 2 = -14. Step 3: -14 + 9 = -5. Step 4: -5 x 2 = -10. Step 5: -10 - 5 = -15. Answer: -15. That answer is wrong. Correct solution: Step 1: 6 - 13 = -7. Step 2: -7 x 2 = -14. Step 3: -14 + 9 = -5. Step 4: -5 x 2 = -10. Step 5: -10 - 5 = -15. Answer: -15."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 4 = 12. Step 2: 12 x 2 = 24. Step 3: 24 - 2 = 22. Step 4: 22 + 4 = 26. Step 5: 26 x 2 = 52. Step 6: 52 + 11 = 63. Answer: 63. That answer is wrong. Correct solution: Step 1: 8 + 4 = 12. Step 2: 12 x 2 = 24. Step 3: 24 - 2 = 22. Step 4: 22 + 4 = 26. Step 5: 26 x 2 = 52. Step 6: 52 + 11 = 63. Answer: 63."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 15 = -10. Step 2: -10 x 2 = -20. Step 3: -20 + 14 = 6. Step 4: 6 x 5 = 30. Step 5: 30 x 5 = 150. Answer: 150. That answer is wrong. Correct solution: Step 1: 5 - 15 = -10. Step 2: -10 x 2 = -20. Step 3: -20 + 14 = 6. Step 4: 6 x 5 = 30. Step 5: 30 x 5 = 150. Answer: 150."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 19 = 26. Step 2: 26 x 2 = 52. Step 3: 52 + 9 = 61. Step 4: 61 x 2 = 122. Step 5: 122 - 18 = 104. Answer: 104. That answer is wrong. Correct solution: Step 1: 7 + 19 = 26. Step 2: 26 x 2 = 52. Step 3: 52 + 9 = 61. Step 4: 61 x 2 = 122. Step 5: 122 - 18 = 104. Answer: 104."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 2 = 4. Step 2: 4 x 2 = 8. Step 3: 8 + 18 = 26. Step 4: 26 x 4 = 104. Step 5: 104 + 5 = 109. Answer: 109. That answer is wrong. Correct solution: Step 1: 2 + 2 = 4. Step 2: 4 x 2 = 8. Step 3: 8 + 18 = 26. Step 4: 26 x 4 = 104. Step 5: 104 + 5 = 109. Answer: 109."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 15 = 19. Step 2: 19 x 2 = 38. Step 3: 38 + 14 = 52. Step 4: 52 - 18 = 34. Step 5: 34 x 2 = 68. Answer: 68. That answer is wrong. Correct solution: Step 1: 4 + 15 = 19. Step 2: 19 x 2 = 38. Step 3: 38 + 14 = 52. Step 4: 52 - 18 = 34. Step 5: 34 x 2 = 68. Answer: 68."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 15 = 22. Step 2: 22 x 2 = 44. Step 3: 44 - 11 = 33. Step 4: 33 - 6 = 27. Step 5: 27 x 2 = 54. Step 6: 54 - 9 = 45. Answer: 45. That answer is wrong. Correct solution: Step 1: 7 + 15 = 22. Step 2: 22 x 2 = 44. Step 3: 44 - 11 = 33. Step 4: 33 - 6 = 27. Step 5: 27 x 2 = 54. Step 6: 54 - 9 = 45. Answer: 4"
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 10 = 12. Step 2: 12 x 12 = 144. Step 3: 144 - 13 = 131. Step 4: 131 + 10 = 141. Step 5: 141 x 2 = 282. Step 6: 282 - 17 = 265. Answer: 265. That answer is wrong. Correct solution: Step 1: 2 + 10 = 12. Step 2: 12 x 12 = 144. Step 3: 144 - 13 = 131. Step 4: 131 + 10 = 141. Step 5: 141 x 2 = 2"
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 5 = 45. Step 2: 45 x 2 = 90. Step 3: 90 x 3 = 270. Step 4: 270 - 13 = 257. Step 5: 257 x 2 = 514. Step 6: 514 - 13 = 491. Answer: 491. That answer is wrong. Correct solution: Step 1: 9 x 5 = 45. Step 2: 45 x 2 = 90. Step 3: 90 x 3 = 270. Step 4: 270 - 13 = 257. Step 5: 257 x 2 = 514. Step 6: 51"
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 3 = 7. Step 2: 7 x 7 = 49. Step 3: 49 + 4 = 53. Step 4: 53 + 15 = 68. Step 5: 68 x 68 = 4536. Answer: 4536. That answer is wrong. Correct solution: Step 1: 4 + 3 = 7. Step 2: 7 x 7 = 49. Step 3: 49 + 4 = 53. Step 4: 53 + 15 = 68. Step 5: 68 x 68 = 4536. Answer: 4536."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 16 = -14. Step 2: -14 x 2 = -28. Step 3: -28 x 5 = -140. Step 4: -140 + 13 = -127. Step 5: -127 x 2 = -254. Answer: -254. That answer is wrong. Correct solution: Step 1: 2 - 16 = -14. Step 2: -14 x 2 = -28. Step 3: -28 x 5 = -140. Step 4: -140 + 13 = -127. Step 5: -127 x 2 = -254. Answer: -254."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 16 = 22. Step 2: 22 x 2 = 44. Step 3: 44 + 15 = 59. Step 4: 59 x 2 = 118. Step 5: 118 x 4 = 468. Answer: 468. That answer is wrong. Correct solution: Step 1: 6 + 16 = 22. Step 2: 22 x 2 = 44. Step 3: 44 + 15 = 59. Step 4: 59 x 2 = 118. Step 5: 118 x 4 = 464. Answer: 464."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 5 = 60. Step 2: 60 x 2 = 120. Step 3: 120 + 11 = 131. Step 4: 131 x 2 = 262. Step 5: 262 x 2 = 524. Answer: 524. That answer is wrong. Correct solution: Step 1: 12 x 5 = 60. Step 2: 60 x 2 = 120. Step 3: 120 + 11 = 131. Step 4: 131 x 2 = 262. Step 5: 262 x 2 = 524. Answer: 524."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 6 = 14. Step 2: 14 x 2 = 28. Step 3: 28 x 5 = 140. Step 4: 140 + 12 = 152. Step 5: 152 x 4 = 616. Answer: 616. That answer is wrong. Correct solution: Step 1: 8 + 6 = 14. Step 2: 14 x 2 = 28. Step 3: 28 x 5 = 140. Step 4: 140 + 12 = 152. Step 5: 152 x 4 = 616. Answer: 616."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 4 = 44. Step 2: 44 x 4 = 176. Step 3: 176 + 17 = 193. Step 4: 193 - 3 = 180. Step 5: 180 x 180 = 32400. Answer: 32400. That answer is wrong. Correct solution: Step 1: 11 x 4 = 44. Step 2: 44 x 4 = 176. Step 3: 176 + 17 = 193. Step 4: 193 - 3 = 180. Step 5: 180 x 180 = 32400. Answer: 32400."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 - 9 = 3. Step 2: 3 x 2 = 6. Step 3: 6 + 18 = 24. Step 4: 24 - 7 = 17. Step 5: 17 x 2 = 34. Step 6: 34 + 16 = 50. Answer: 50. That answer is wrong. Correct solution: Step 1: 12 - 9 = 3. Step 2: 3 x 2 = 6. Step 3: 6 + 18 = 24. Step 4: 24 - 7 = 17. Step 5: 17 x 2 = 34. Step 6: 34 + 16 = 50. Answer: 50."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 5 = 55. Step 2: 55 x 2 = 110. Step 3: 110 - 14 = 96. Step 4: 96 x 5 = 480. Step 5: 480 x 2 = 960. Answer: 960. That answer is wrong. Correct solution: Step 1: 11 x 5 = 55. Step 2: 55 x 2 = 110. Step 3: 110 - 14 = 96. Step 4: 96 x 5 = 480. Step 5: 480 x 2 = 960. Answer: 960."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 18 = 24. Step 2: 24 x 2 = 48. Step 3: 48 + 5 = 53. Step 4: 53 + 10 = 63. Step 5: 63 x 2 = 126. Step 6: 126 - 12 = 114. Answer: 114. That answer is wrong. Correct solution: Step 1: 6 + 18 = 24. Step 2: 24 x 2 = 48. Step 3: 48 + 5 = 53. Step 4: 53 + 10 = 63. Step 5: 63 x 2 = 126. Step 6: 126 - 12 ="
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 2 = 6. Step 2: 6 x 2 = 12. Step 3: 12 + 2 = 14. Step 4: 14 + 3 = 17. Step 5: 17 x 2 = 34. Answer: 34. That answer is wrong. Correct solution: Step 1: 3 x 2 = 6. Step 2: 6 x 2 = 12. Step 3: 12 + 2 = 14. Step 4: 14 + 3 = 17. Step 5: 17 x 2 = 34. Answer: 34."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 12 = 20. Step 2: 20 x 2 = 40. Step 3: 40 + 3 = 43. Step 4: 43 + 3 = 46. Step 5: 46 x 2 = 92. Step 6: 92 + 17 = 109. Answer: 109. That answer is wrong. Correct solution: Step 1: 8 + 12 = 20. Step 2: 20 x 2 = 40. Step 3: 40 + 3 = 43. Step 4: 43 + 3 = 46. Step 5: 46 x 2 = 92. Step 6: 92 + 17 = 109. Answer"
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 2 = 5. Step 2: 5 x 2 = 10. Step 3: 10 + 18 = 28. Step 4: 28 + 12 = 40. Step 5: 40 x 2 = 80. Step 6: 80 - 6 = 74. Answer: 74. That answer is wrong. Correct solution: Step 1: 7 - 2 = 5. Step 2: 5 x 2 = 10. Step 3: 10 + 18 = 28. Step 4: 28 + 12 = 40. Step 5: 40 x 2 = 80. Step 6: 80 - 6 = 74. Answer: 74."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 2 = 20. Step 2: 20 x 2 = 40. Step 3: 40 x 3 = 120. Step 4: 120 - 13 = 107. Step 5: 107 x 2 = 214. Step 6: 214 + 3 = 217. Answer: 217. That answer is wrong. Correct solution: Step 1: 10 x 2 = 20. Step 2: 20 x 2 = 40. Step 3: 40 x 3 = 120. Step 4: 120 - 13 = 107. Step 5: 107 x 2 = 214. Step 6: 2"
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 19 = 23. Step 2: 23 x 2 = 46. Step 3: 46 + 17 = 63. Step 4: 63 x 5 = 315. Answer: 315. That answer is wrong. Correct solution: Step 1: 4 + 19 = 23. Step 2: 23 x 2 = 46. Step 3: 46 + 17 = 63. Step 4: 63 x 5 = 315. Answer: 315."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 17 = -10. Step 2: -10 x 5 = -50. Step 3: -50 - 19 = -69. Step 4: -69 x 2 = -138. Step 5: -138 + 19 = -129. Answer: -129. That answer is wrong. Correct solution: Step 1: 7 - 17 = -10. Step 2: -10 x 5 = -50. Step 3: -50 - 19 = -69. Step 4: -69 x 2 = -138. Step 5: -138 + 19 = -121. Answer: -121."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 5 = 40. Step 2: 40 x 2 = 80. Step 3: 80 - 18 = 62. Step 4: 62 x 3 = 186. Step 5: 186 + 18 = 194. Answer: 194. That answer is wrong. Correct solution: Step 1: 8 x 5 = 40. Step 2: 40 x 2 = 80. Step 3: 80 - 18 = 62. Step 4: 62 x 3 = 186. Step 5: 186 + 18 = 194. Answer: 194."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 17 = 24. Step 2: 24 x 4 = 96. Step 3: 96 x 2 = 192. Step 4: 192 x 2 = 384. Step 5: 384 + 14 = 408. Answer: 408. That answer is wrong. Correct solution: Step 1: 7 + 17 = 24. Step 2: 24 x 4 = 96. Step 3: 96 x 2 = 192. Step 4: 192 x 2 = 384. Step 5: 384 + 14 = 408. Answer: 408."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 2 = 20. Step 2: 20 x 2 = 40. Step 3: 40 x 2 = 80. Step 4: 80 + 16 = 96. Step 5: 96 x 5 = 480. Answer: 480. That answer is wrong. Correct solution: Step 1: 10 x 2 = 20. Step 2: 20 x 2 = 40. Step 3: 40 x 2 = 80. Step 4: 80 + 16 = 96. Step 5: 96 x 5 = 480. Answer: 480."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 8 = 14. Step 2: 14 x 2 = 28. Step 3: 28 + 13 = 41. Step 4: 41 x 2 = 82. Step 5: 82 - 19 = 63. Answer: 63. That answer is wrong. Correct solution: Step 1: 6 + 8 = 14. Step 2: 14 x 2 = 28. Step 3: 28 + 13 = 41. Step 4: 41 x 2 = 82. Step 5: 82 - 19 = 63. Answer: 63."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 11 = 20. Step 2: 20 x 2 = 40. Step 3: 40 - 6 = 34. Step 4: 34 - 13 = 21. Step 5: 21 x 2 = 42. Step 6: 42 + 9 = 51. Answer: 51. That answer is wrong. Correct solution: Step 1: 9 + 11 = 20. Step 2: 20 x 2 = 40. Step 3: 40 - 6 = 34. Step 4: 34 - 13 = 21. Step 5: 21 x 2 = 42. Step 6: 42 + 9 = 51. Answer: 5"
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 + 2 = 7. Step 2: 7 x 2 = 14. Step 3: 14 - 12 = 2. Step 4: 2 + 19 = 21. Step 5: 21 x 3 = 63. Answer: 63. That answer is wrong. Correct solution: Step 1: 5 + 2 = 7. Step 2: 7 x 2 = 14. Step 3: 14 - 12 = 2. Step 4: 2 + 19 = 21. Step 5: 21 x 3 = 63. Answer: 63."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 10 = 20. Step 2: 20 x 4 = 80. Step 3: 80 - 17 = 63. Step 4: 63 x 2 = 126. Step 5: 126 x 3 = 398. Answer: 398. That answer is wrong. Correct solution: Step 1: 10 + 10 = 20. Step 2: 20 x 4 = 80. Step 3: 80 - 17 = 63. Step 4: 63 x 2 = 126. Step 5: 126 x 3 = 398. Answer: 398."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 - 19 = -7. Step 2: -7 x -7 = 49. Step 3: 49 - 17 = 32. Step 4: 32 - 5 = 27. Step 5: 27 x 2 = 54. Answer: 54. That answer is wrong. Correct solution: Step 1: 12 - 19 = -7. Step 2: -7 x -7 = 49. Step 3: 49 - 17 = 32. Step 4: 32 - 5 = 27. Step 5: 27 x 2 = 54. Answer: 54."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 9 = -2. Step 2: -2 x 2 = -4. Step 3: -4 - 19 = -23. Step 4: -23 - 14 = -37. Step 5: -37 x 2 = -74. Answer: -74. That answer is wrong. Correct solution: Step 1: 7 - 9 = -2. Step 2: -2 x 2 = -4. Step 3: -4 - 19 = -23. Step 4: -23 - 14 = -37. Step 5: -37 x 2 = -74. Answer: -74."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 19 = 25. Step 2: 25 x 2 = 50. Step 3: 50 + 17 = 67. Step 4: 67 x 3 = 201. Step 5: 201 x 2 = 402. Answer: 402. That answer is wrong. Correct solution: Step 1: 6 + 19 = 25. Step 2: 25 x 2 = 50. Step 3: 50 + 17 = 67. Step 4: 67 x 3 = 201. Step 5: 201 x 2 = 402. Answer: 402."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 17 = -14. Step 2: -14 x 2 = -28. Step 3: -28 - 14 = -42. Step 4: -42 x 4 = -176. Answer: -176. That answer is wrong. Correct solution: Step 1: 3 - 17 = -14. Step 2: -14 x 2 = -28. Step 3: -28 - 14 = -42. Step 4: -42 x 4 = -168. Answer: -168."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 2 = 16. Step 2: 16 + 8 = 24. Step 3: 24 x 3 = 72. Step 4: 72 + 10 = 82. Answer: 82. That answer is wrong. Correct solution: Step 1: 8 x 2 = 16. Step 2: 16 + 8 = 24. Step 3: 24 x 3 = 72. Step 4: 72 + 10 = 82. Answer: 82."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 2 = 12. Step 2: 12 x 2 = 24. Step 3: 24 x 5 = 120. Step 4: 120 - 14 = 106. Step 5: 106 x 2 = 212. Step 6: 212 + 18 = 220. Answer: 220. That answer is wrong. Correct solution: Step 1: 10 + 2 = 12. Step 2: 12 x 2 = 24. Step 3: 24 x 5 = 120. Step 4: 120 - 14 = 106. Step 5: 106 x 2 = 212. Step 6: "
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 15 = 19. Step 2: 19 x 2 = 38. Step 3: 38 + 2 = 40. Step 4: 40 x 2 = 80. Step 5: 80 + 11 = 91. Answer: 91. That answer is wrong. Correct solution: Step 1: 4 + 15 = 19. Step 2: 19 x 2 = 38. Step 3: 38 + 2 = 40. Step 4: 40 x 2 = 80. Step 5: 80 + 11 = 91. Answer: 91."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 - 15 = -5. Step 2: -5 x -5 = 25. Step 3: 25 + 10 = 35. Step 4: 35 x 4 = 140. Step 5: 140 - 3 = 137. Answer: 137. That answer is wrong. Correct solution: Step 1: 10 - 15 = -5. Step 2: -5 x -5 = 25. Step 3: 25 + 10 = 35. Step 4: 35 x 4 = 140. Step 5: 140 - 3 = 137. Answer: 137."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 5 = 40. Step 2: 40 x 4 = 160. Step 3: 160 + 17 = 177. Step 4: 177 - 13 = 164. Step 5: 164 x 4 = 656. Answer: 656. That answer is wrong. Correct solution: Step 1: 8 x 5 = 40. Step 2: 40 x 4 = 160. Step 3: 160 + 17 = 177. Step 4: 177 - 13 = 164. Step 5: 164 x 4 = 656. Answer: 656."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 + 6 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 5 = 180. Step 4: 180 x 2 = 360. Step 5: 360 - 7 = 353. Answer: 353. That answer is wrong. Correct solution: Step 1: 12 + 6 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 5 = 180. Step 4: 180 x 2 = 360. Step 5: 360 - 7 = 353. Answer: 353."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 2 = 8. Step 2: 8 x 2 = 16. Step 3: 16 x 5 = 80. Step 4: 80 - 4 = 76. Step 5: 76 x 2 = 152. Step 6: 152 - 17 = 135. Answer: 135. That answer is wrong. Correct solution: Step 1: 4 x 2 = 8. Step 2: 8 x 2 = 16. Step 3: 16 x 5 = 80. Step 4: 80 - 4 = 76. Step 5: 76 x 2 = 152. Step 6: 152 - 17 = 135. Answer: "
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 2 = 14. Step 2: 14 x 2 = 28. Step 3: 28 x 2 = 56. Step 4: 56 x 2 = 112. Step 5: 112 + 18 = 120. Answer: 120. That answer is wrong. Correct solution: Step 1: 7 x 2 = 14. Step 2: 14 x 2 = 28. Step 3: 28 x 2 = 56. Step 4: 56 x 2 = 112. Step 5: 112 + 18 = 120. Answer: 120."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 2 = 6. Step 2: 6 x 6 = 36. Step 3: 36 - 15 = 21. Step 4: 21 - 5 = 16. Step 5: 16 x 16 = 256. Answer: 256. That answer is wrong. Correct solution: Step 1: 3 x 2 = 6. Step 2: 6 x 6 = 36. Step 3: 36 - 15 = 21. Step 4: 21 - 5 = 16. Step 5: 16 x 16 = 256. Answer: 256."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 13 = 22. Step 2: 22 x 2 = 44. Step 3: 44 + 5 = 49. Step 4: 49 + 2 = 51. Step 5: 51 x 2 = 102. Answer: 102. That answer is wrong. Correct solution: Step 1: 9 + 13 = 22. Step 2: 22 x 2 = 44. Step 3: 44 + 5 = 50. Step 4: 50 + 2 = 52. Step 5: 52 x 2 = 104. Answer: 104."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 8 = 0. Step 2: 0 x 2 = 0. Step 3: 0 + 2 = 2. Step 4: 2 x 4 = 8. Step 5: 8 + 17 = 25. Answer: 25. That answer is wrong. Correct solution: Step 1: 8 - 8 = 0. Step 2: 0 x 2 = 0. Step 3: 0 + 2 = 2. Step 4: 2 x 4 = 8. Step 5: 8 + 17 = 25. Answer: 25."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 - 9 = 0. Step 2: 0 x 2 = 0. Step 3: 0 + 17 = 17. Step 4: 17 - 16 = 1. Step 5: 1 x 2 = 2. Step 6: 2 + 5 = 7. Answer: 7. That answer is wrong. Correct solution: Step 1: 9 - 9 = 0. Step 2: 0 x 2 = 0. Step 3: 0 + 17 = 17. Step 4: 17 - 16 = 1. Step 5: 1 x 2 = 2. Step 6: 2 + 5 = 7. Answer: 7."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 - 13 = -4. Step 2: -4 x 2 = -8. Step 3: -8 - 2 = -10. Step 4: -10 x 3 = -30. Step 5: -30 + 16 = -14. Answer: -14. That answer is wrong. Correct solution: Step 1: 9 - 13 = -4. Step 2: -4 x 2 = -8. Step 3: -8 - 2 = -10. Step 4: -10 x 3 = -30. Step 5: -30 + 16 = -14. Answer: -14."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 18 = -15. Step 2: -15 x 2 = -30. Step 3: -30 + 2 = -28. Step 4: -28 x 2 = -56. Step 5: -56 + 4 = -52. Answer: -52. That answer is wrong. Correct solution: Step 1: 3 - 18 = -15. Step 2: -15 x 2 = -30. Step 3: -30 + 2 = -28. Step 4: -28 x 2 = -56. Step 5: -56 + 4 = -52. Answer: -52."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 - 3 = 7. Step 2: 7 x 7 = 49. Step 3: 49 - 9 = 40. Step 4: 40 - 9 = 31. Step 5: 31 x 31 = 941. Step 6: 941 - 7 = 934. Answer: 934. That answer is wrong. Correct solution: Step 1: 10 - 3 = 7. Step 2: 7 x 7 = 49. Step 3: 49 - 9 = 40. Step 4: 40 - 9 = 21. Step 5: 21 x 21 = 441. Step 6: 441 - 7 = 434. Answer"
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 4 = 8. Step 2: 8 x 4 = 32. Step 3: 32 - 7 = 25. Step 4: 25 - 14 = 11. Step 5: 11 x 2 = 22. Answer: 22. That answer is wrong. Correct solution: Step 1: 2 x 4 = 8. Step 2: 8 x 4 = 32. Step 3: 32 - 7 = 25. Step 4: 25 - 14 = 11. Step 5: 11 x 2 = 22. Answer: 22."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 13 = 22. Step 2: 22 x 2 = 44. Step 3: 44 - 9 = 35. Step 4: 35 x 3 = 105. Step 5: 105 - 17 = 88. Answer: 88. That answer is wrong. Correct solution: Step 1: 9 + 13 = 22. Step 2: 22 x 2 = 44. Step 3: 44 - 9 = 35. Step 4: 35 x 3 = 105. Step 5: 105 - 17 = 88. Answer: 88."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 8 = 0. Step 2: 0 x 2 = 0. Step 3: 0 x 3 = 0. Step 4: 0 x 3 = 0. Step 5: 0 x 3 = 0. Step 6: 0 - 3 = -3. Answer: -3. That answer is wrong. Correct solution: Step 1: 8 - 8 = 0. Step 2: 0 x 2 = 0. Step 3: 0 x 3 = 0. Step 4: 0 x 3 = 0. Step 5: 0 x 3 = 0. Step 6: 0 - 3 = -3. Answer: -3."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 + 9 = 12. Step 2: 12 x 2 = 24. Step 3: 24 - 7 = 17. Step 4: 17 + 6 = 23. Step 5: 23 x 2 = 46. Step 6: 46 + 16 = 62. Answer: 62. That answer is wrong. Correct solution: Step 1: 3 + 9 = 12. Step 2: 12 x 2 = 24. Step 3: 24 - 7 = 17. Step 4: 17 + 6 = 23. Step 5: 23 x 2 = 46. Step 6: 46 + 16 = 62. Answer: 62."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 7 = 17. Step 2: 17 x 2 = 34. Step 3: 34 x 4 = 136. Step 4: 136 x 2 = 272. Step 5: 272 - 8 = 264. Answer: 264. That answer is wrong. Correct solution: Step 1: 10 + 7 = 17. Step 2: 17 x 2 = 34. Step 3: 34 x 4 = 136. Step 4: 136 x 2 = 272. Step 5: 272 - 8 = 264. Answer: 264."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 3 = 21. Step 2: 21 x 2 = 42. Step 3: 42 + 14 = 56. Step 4: 56 x 3 = 188. Step 5: 188 x 3 = 574. Answer: 574. That answer is wrong. Correct solution: Step 1: 7 x 3 = 21. Step 2: 21 x 2 = 42. Step 3: 42 + 14 = 56. Step 4: 56 x 3 = 188. Step 5: 188 x 3 = 572. Answer: 572."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 10 = 1. Step 2: 1 x 1 = 1. Step 3: 1 - 11 = -10. Step 4: -10 + 4 = -6. Step 5: -6 x -6 = 36. Step 6: 36 + 7 = 43. Answer: 43. That answer is wrong. Correct solution: Step 1: 11 - 10 = 1. Step 2: 1 x 1 = 1. Step 3: 1 - 11 = -10. Step 4: -10 + 4 = -6. Step 5: -6 x -6 = 36. Step 6: 36 + 7 = 43. Answer: 43."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 13 = 23. Step 2: 23 x 2 = 46. Step 3: 46 - 5 = 41. Step 4: 41 + 12 = 53. Step 5: 53 x 2 = 106. Step 6: 106 - 19 = 87. Answer: 87. That answer is wrong. Correct solution: Step 1: 10 + 13 = 23. Step 2: 23 x 2 = 46. Step 3: 46 - 5 = 41. Step 4: 41 + 12 = 53. Step 5: 53 x 2 = 106. Step 6: 106 - 19 ="
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 17 = -6. Step 2: -6 x 2 = -12. Step 3: -12 + 12 = 0. Step 4: 0 + 5 = 5. Step 5: 5 x 2 = 10. Step 6: 10 + 11 = 21. Answer: 21. That answer is wrong. Correct solution: Step 1: 11 - 17 = -6. Step 2: -6 x 2 = -12. Step 3: -12 + 12 = 0. Step 4: 0 x 2 = 0. Step 5: 0 + 5 = 5. Step 6: 5 x 2 = 10. Answer: 10."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 - 2 = 7. Step 2: 7 x 2 = 14. Step 3: 14 - 7 = 7. Step 4: 7 x 2 = 14. Step 5: 14 + 17 = 31. Answer: 31. That answer is wrong. Correct solution: Step 1: 9 - 2 = 7. Step 2: 7 x 2 = 14. Step 3: 14 - 7 = 7. Step 4: 7 x 2 = 14. Step 5: 14 + 17 = 31. Answer: 31."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 6 = 2. Step 2: 2 x 4 = 8. Step 3: 8 + 5 = 13. Step 4: 13 x 2 = 26. Step 5: 26 + 17 = 43. Answer: 43. That answer is wrong. Correct solution: Step 1: 8 - 6 = 2. Step 2: 2 x 4 = 8. Step 3: 8 + 5 = 13. Step 4: 13 x 2 = 26. Step 5: 26 + 17 = 43. Answer: 43."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 13 = 24. Step 2: 24 x 2 = 48. Step 3: 48 + 12 = 60. Step 4: 60 + 6 = 66. Step 5: 66 x 6 = 416. Step 6: 416 + 15 = 431. Answer: 431. That answer is wrong. Correct solution: Step 1: 11 + 13 = 24. Step 2: 24 x 2 = 48. Step 3: 48 + 12 = 60. Step 4: 60 + 6 = 66. Step 5: 66 x 6 = 432. Step 6: 432 + 1"
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 16 = -12. Step 2: -12 x 2 = -24. Step 3: -24 - 9 = -33. Step 4: -33 x 4 = -132. Step 5: -132 - 19 = -151. Answer: -151. That answer is wrong. Correct solution: Step 1: 4 - 16 = -12. Step 2: -12 x 2 = -24. Step 3: -24 - 9 = -33. Step 4: -33 x 4 = -132. Step 5: -132 - 19 = -151. Answer: -151."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 3 = 21. Step 2: 21 + 6 = 27. Step 3: 27 - 7 = 20. Step 4: 20 x 2 = 40. Step 5: 40 - 14 = 26. Answer: 26. That answer is wrong. Correct solution: Step 1: 7 x 3 = 21. Step 2: 21 + 6 = 27. Step 3: 27 - 7 = 20. Step 4: 20 x 2 = 40. Step 5: 40 - 14 = 26. Answer: 26."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 5 = 50. Step 2: 50 x 2 = 100. Step 3: 100 x 3 = 300. Step 4: 300 - 17 = 283. Step 5: 283 x 2 = 566. Answer: 566. That answer is wrong. Correct solution: Step 1: 10 x 5 = 50. Step 2: 50 x 2 = 100. Step 3: 100 x 3 = 300. Step 4: 300 - 17 = 283. Step 5: 283 x 2 = 566. Answer: 566."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 + 8 = 20. Step 2: 20 x 2 = 40. Step 3: 40 + 10 = 50. Step 4: 50 - 8 = 42. Step 5: 42 x 2 = 84. Step 6: 84 + 4 = 88. Answer: 88. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 12 = -9. Step 2: -9 x 2 = -18. Step 3: -18 + 15 = -3. Step 4: -3 + 8 = 5. Step 5: 5 x 5 = 25. Step 6: 25 + 16 = 41. Answer: 41. That answer is wrong. Correct solution: Step 1: 3 - 12 = -9. Step 2: -9 x 2 = -18. Step 3: -18 + 15 = -3. Step 4: -3 + 8 = 5. Step 5: 5 x 5 = 25. Step 6: 25 + 16 = 41. Answer: 41."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 4 = 16. Step 2: 16 x 2 = 32. Step 3: 32 x 3 = 96. Step 4: 96 x 2 = 192. Step 5: 192 + 13 = 195. Answer: 195. That answer is wrong. Correct solution: Step 1: 4 x 4 = 16. Step 2: 16 x 2 = 32. Step 3: 32 x 3 = 96. Step 4: 96 x 2 = 192. Step 5: 192 + 13 = 195. Answer: 195."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 5 = 15. Step 2: 15 x 2 = 30. Step 3: 30 - 17 = 13. Step 4: 13 + 19 = 32. Step 5: 32 x 2 = 64. Answer: 64. That answer is wrong. Correct solution: Step 1: 3 x 5 = 15. Step 2: 15 x 2 = 30. Step 3: 30 - 17 = 13. Step 4: 13 + 19 = 32. Step 5: 32 x 2 = 64. Answer: 64."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 3 = 27. Step 2: 27 + 17 = 44. Step 3: 44 x 2 = 88. Step 4: 88 + 17 = 105. Step 5: 105 x 5 = 525. Answer: 525. That answer is wrong. Correct solution: Step 1: 9 x 3 = 27. Step 2: 27 + 17 = 44. Step 3: 44 x 2 = 88. Step 4: 88 + 17 = 105. Step 5: 105 x 5 = 525. Answer: 525."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 8 = 15. Step 2: 15 x 3 = 45. Step 3: 45 - 17 = 28. Step 4: 28 x 2 = 56. Step 5: 56 - 11 = 45. Answer: 45. That answer is wrong. Correct solution: Step 1: 7 + 8 = 15. Step 2: 15 x 3 = 45. Step 3: 45 - 17 = 28. Step 4: 28 x 2 = 56. Step 5: 56 - 11 = 45. Answer: 45."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 4 = 8. Step 2: 8 x 3 = 24. Step 3: 24 - 3 = 21. Step 4: 21 x 2 = 42. Step 5: 42 - 11 = 31. Answer: 31. That answer is wrong. Correct solution: Step 1: 2 x 4 = 8. Step 2: 8 x 3 = 24. Step 3: 24 - 3 = 21. Step 4: 21 x 2 = 42. Step 5: 42 - 11 = 31. Answer: 31."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 9 = 17. Step 2: 17 x 2 = 34. Step 3: 34 x 5 = 170. Step 4: 170 x 4 = 680. Step 5: 680 - 11 = 669. Answer: 669. That answer is wrong. Correct solution: Step 1: 8 + 9 = 17. Step 2: 17 x 2 = 34. Step 3: 34 x 5 = 170. Step 4: 170 x 4 = 680. Step 5: 680 - 11 = 669. Answer: 669."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 2 = 24. Step 2: 24 x 2 = 48. Step 3: 48 x 5 = 240. Step 4: 240 x 2 = 480. Step 5: 480 - 4 = 476. Answer: 476. That answer is wrong. Correct solution: Step 1: 12 x 2 = 24. Step 2: 24 x 2 = 48. Step 3: 48 x 5 = 240. Step 4: 240 x 2 = 480. Step 5: 480 - 4 = 476. Answer: 476."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 2 = 8. Step 2: 8 x 2 = 16. Step 3: 16 x 3 = 48. Step 4: 48 - 18 = 30. Step 5: 30 x 3 = 90. Step 6: 90 + 14 = 104. Answer: 104. That answer is wrong. Correct solution: Step 1: 4 x 2 = 8. Step 2: 8 x 2 = 16. Step 3: 16 x 3 = 48. Step 4: 48 - 18 = 30. Step 5: 30 x 3 = 90. Step 6: 90 + 14 = 104. Answer: 10"
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 2 = 2. Step 2: 2 x 2 = 4. Step 3: 4 - 4 = 0. Step 4: 0 x 2 = 0. Step 5: 0 x 2 = 0. Answer: 0. That answer is wrong. Correct solution: Step 1: 4 - 2 = 2. Step 2: 2 x 2 = 4. Step 3: 4 - 4 = 0. Step 4: 0 x 2 = 0. Step 5: 0 x 2 = 0. Answer: 0."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 6 = 5. Step 2: 5 x 2 = 10. Step 3: 10 x 2 = 20. Step 4: 20 x 5 = 100. Step 5: 100 x 4 = 400. Answer: 400. That answer is wrong. Correct solution: Step 1: 11 - 6 = 5. Step 2: 5 x 2 = 10. Step 3: 10 x 2 = 20. Step 4: 20 x 5 = 100. Step 5: 100 x 4 = 400. Answer: 400."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 17 = 28. Step 2: 28 x 2 = 56. Step 3: 56 - 18 = 38. Step 4: 38 x 3 = 114. Step 5: 114 + 19 = 133. Answer: 133. That answer is wrong. Correct solution: Step 1: 11 + 17 = 28. Step 2: 28 x 2 = 56. Step 3: 56 - 18 = 38. Step 4: 38 x 3 = 114. Step 5: 114 + 19 = 133. Answer: 133."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 5 = 20. Step 2: 20 x 4 = 80. Step 3: 80 - 2 = 78. Step 4: 78 x 2 = 156. Step 5: 156 + 7 = 163. Answer: 163. That answer is wrong. Correct solution: Step 1: 4 x 5 = 20. Step 2: 20 x 4 = 80. Step 3: 80 - 2 = 78. Step 4: 78 x 2 = 156. Step 5: 156 + 7 = 163. Answer: 163."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 2 = 12. Step 2: 12 x 2 = 24. Step 3: 24 - 10 = 14. Step 4: 14 x 2 = 28. Step 5: 28 x 2 = 56. Answer: 56. That answer is wrong. Correct solution: Step 1: 6 x 2 = 12. Step 2: 12 x 2 = 24. Step 3: 24 - 10 = 14. Step 4: 14 x 2 = 28. Step 5: 28 x 2 = 56. Answer: 56."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -16. That answer is wrong. Correct solution: Step 1: 11 - 12 = -1. Step 2: -1 x 2 = -2. Step 3: -2 x 4 = -8. Answer: -8."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 116. That answer is wrong. Correct solution: Step 1: 5 x 3 = 15. Step 2: 15 + 12 = 27. Step 3: 27 x 4 = 108. Step 4: 108 - 4 = 104. Step 5: 104 + 13 = 117. Answer: 117."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -105. That answer is wrong. Correct solution: Step 1: 4 - 11 = -7. Step 2: -7 x 5 = -35. Step 3: -35 - 17 = -52. Step 4: -52 + 14 = -38. Step 5: -38 x 3 = -114. Answer: -114."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -23. That answer is wrong. Correct solution: Step 1: 11 - 6 = 5. Step 2: 5 - 13 = -8. Step 3: -8 - 14 = -22. Answer: -22."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -19. That answer is wrong. Correct solution: Step 1: 5 - 19 = -14. Step 2: -14 + 11 = -3. Step 3: -3 - 18 = -21. Answer: -21."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 74. That answer is wrong. Correct solution: Step 1: 11 x 2 = 22. Step 2: 22 + 10 = 32. Step 3: 32 + 18 = 50. Step 4: 50 + 8 = 58. Step 5: 58 + 18 = 76. Answer: 76."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -12. That answer is wrong. Correct solution: Step 1: 8 - 9 = -1. Step 2: -1 + 15 = 14. Step 3: 14 - 11 = 3. Step 4: 3 - 17 = -14. Step 5: -14 + 4 = -10. Answer: -10."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 11. That answer is wrong. Correct solution: Step 1: 5 + 16 = 21. Step 2: 21 - 12 = 9. Step 3: 9 - 4 = 5. Step 4: 5 + 4 = 9. Answer: 9."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 43. That answer is wrong. Correct solution: Step 1: 10 - 16 = -6. Step 2: -6 + 14 = 8. Step 3: 8 x 5 = 40. Answer: 40."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 28. That answer is wrong. Correct solution: Step 1: 5 x 3 = 15. Step 2: 15 - 13 = 2. Step 3: 2 + 16 = 18. Step 4: 18 + 13 = 31. Answer: 31."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 88. That answer is wrong. Correct solution: Step 1: 9 + 18 = 27. Step 2: 27 x 3 = 81. Step 3: 81 + 15 = 96. Step 4: 96 - 17 = 79. Answer: 79."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 214. That answer is wrong. Correct solution: Step 1: 7 x 3 = 21. Step 2: 21 x 4 = 84. Step 3: 84 + 19 = 103. Step 4: 103 x 2 = 206. Answer: 206."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -3. That answer is wrong. Correct solution: Step 1: 6 - 3 = 3. Step 2: 3 x 2 = 6. Step 3: 6 + 10 = 16. Step 4: 16 - 15 = 1. Step 5: 1 x 3 = 3. Answer: 3."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -45. That answer is wrong. Correct solution: Step 1: 11 - 10 = 1. Step 2: 1 - 7 = -6. Step 3: -6 - 2 = -8. Step 4: -8 x 4 = -32. Step 5: -32 - 10 = -42. Answer: -42."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 312. That answer is wrong. Correct solution: Step 1: 2 x 4 = 8. Step 2: 8 x 5 = 40. Step 3: 40 x 2 = 80. Step 4: 80 x 4 = 320. Answer: 320."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 39. That answer is wrong. Correct solution: Step 1: 8 x 4 = 32. Step 2: 32 + 3 = 35. Step 3: 35 + 6 = 41. Answer: 41."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 64. That answer is wrong. Correct solution: Step 1: 3 x 2 = 6. Step 2: 6 + 19 = 25. Step 3: 25 - 7 = 18. Step 4: 18 x 4 = 72. Answer: 72."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -5. That answer is wrong. Correct solution: Step 1: 3 x 4 = 12. Step 2: 12 - 9 = 3. Step 3: 3 - 5 = -2. Answer: -2."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1050. That answer is wrong. Correct solution: Step 1: 9 + 9 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 5 = 180. Step 4: 180 x 5 = 900. Answer: 900."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 3. That answer is wrong. Correct solution: Step 1: 6 - 9 = -3. Step 2: -3 x 2 = -6. Step 3: -6 + 7 = 1. Answer: 1."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 102. That answer is wrong. Correct solution: Step 1: 10 + 18 = 28. Step 2: 28 x 3 = 84. Step 3: 84 + 6 = 90. Step 4: 90 + 13 = 103. Answer: 103."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 17. That answer is wrong. Correct solution: Step 1: 9 - 5 = 4. Step 2: 4 + 16 = 20. Step 3: 20 - 2 = 18. Answer: 18."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 10. That answer is wrong. Correct solution: Step 1: 2 - 7 = -5. Step 2: -5 + 17 = 12. Step 3: 12 - 4 = 8. Answer: 8."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 361. That answer is wrong. Correct solution: Step 1: 3 + 12 = 15. Step 2: 15 x 3 = 45. Step 3: 45 x 4 = 180. Step 4: 180 x 2 = 360. Answer: 360."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 11. That answer is wrong. Correct solution: Step 1: 7 - 8 = -1. Step 2: -1 + 4 = 3. Step 3: 3 + 5 = 8. Answer: 8."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -2. That answer is wrong. Correct solution: Step 1: 8 x 5 = 40. Step 2: 40 - 9 = 31. Step 3: 31 - 13 = 18. Step 4: 18 - 18 = 0. Answer: 0."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 23. That answer is wrong. Correct solution: Step 1: 8 + 8 = 16. Step 2: 16 - 9 = 7. Step 3: 7 + 6 = 13. Step 4: 13 x 2 = 26. Step 5: 26 - 5 = 21. Answer: 21."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 23. That answer is wrong. Correct solution: Step 1: 4 x 2 = 8. Step 2: 8 + 19 = 27. Step 3: 27 + 7 = 34. Step 4: 34 - 8 = 26. Answer: 26."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 10. That answer is wrong. Correct solution: Step 1: 3 + 14 = 17. Step 2: 17 + 11 = 28. Step 3: 28 - 5 = 23. Step 4: 23 - 16 = 7. Answer: 7."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -13. That answer is wrong. Correct solution: Step 1: 2 - 13 = -11. Step 2: -11 - 11 = -22. Step 3: -22 + 8 = -14. Answer: -14."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -2. That answer is wrong. Correct solution: Step 1: 2 + 10 = 12. Step 2: 12 - 12 = 0. Step 3: 0 + 4 = 4. Step 4: 4 - 18 = -14. Step 5: -14 + 9 = -5. Answer: -5."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 262. That answer is wrong. Correct solution: Step 1: 11 + 2 = 13. Step 2: 13 x 5 = 65. Step 3: 65 x 4 = 260. Answer: 260."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 30. That answer is wrong. Correct solution: Step 1: 5 - 2 = 3. Step 2: 3 + 4 = 7. Step 3: 7 x 4 = 28. Answer: 28."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -16. That answer is wrong. Correct solution: Step 1: 11 - 14 = -3. Step 2: -3 x 4 = -12. Step 3: -12 - 5 = -17. Answer: -17."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 15. That answer is wrong. Correct solution: Step 1: 7 - 11 = -4. Step 2: -4 + 19 = 15. Step 3: 15 + 2 = 17. Answer: 17."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -13. That answer is wrong. Correct solution: Step 1: 4 + 4 = 8. Step 2: 8 + 13 = 21. Step 3: 21 - 4 = 17. Step 4: 17 - 10 = 7. Step 5: 7 - 18 = -11. Answer: -11."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 31. That answer is wrong. Correct solution: Step 1: 10 + 8 = 18. Step 2: 18 - 8 = 10. Step 3: 10 x 5 = 50. Step 4: 50 - 14 = 36. Answer: 36."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 53. That answer is wrong. Correct solution: Step 1: 8 x 3 = 24. Step 2: 24 x 2 = 48. Step 3: 48 + 6 = 54. Answer: 54."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 147. That answer is wrong. Correct solution: Step 1: 9 + 3 = 12. Step 2: 12 x 2 = 24. Step 3: 24 x 5 = 120. Step 4: 120 - 3 = 117. Answer: 117."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -63. That answer is wrong. Correct solution: Step 1: 7 - 15 = -8. Step 2: -8 + 4 = -4. Step 3: -4 - 15 = -21. Step 4: -21 x 3 = -63. Answer: -63."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 5. That answer is wrong. Correct solution: Step 1: 3 + 2 = 5. Step 2: 5 + 12 = 17. Step 3: 17 - 10 = 7. Answer: 7."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 52. That answer is wrong. Correct solution: Step 1: 11 - 10 = 1. Step 2: 1 + 14 = 15. Step 3: 15 x 4 = 60. Answer: 60."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -96. That answer is wrong. Correct solution: Step 1: 3 - 8 = -5. Step 2: -5 - 9 = -14. Step 3: -14 - 8 = -22. Step 4: -22 x 4 = -88. Answer: -88."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 266. That answer is wrong. Correct solution: Step 1: 9 x 5 = 45. Step 2: 45 x 5 = 225. Step 3: 225 + 5 = 230. Step 4: 230 + 13 = 243. Step 5: 243 + 13 = 256. Answer: 256."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -10. That answer is wrong. Correct solution: Step 1: 6 - 4 = 2. Step 2: 2 x 5 = 10. Step 3: 10 - 19 = -9. Answer: -9."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -17. That answer is wrong. Correct solution: Step 1: 3 x 2 = 6. Step 2: 6 - 18 = -12. Step 3: -12 + 15 = 3. Step 4: 3 - 18 = -15. Answer: -15."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 34. That answer is wrong. Correct solution: Step 1: 9 + 14 = 23. Step 2: 23 x 3 = 69. Step 3: 69 - 8 = 61. Step 4: 61 - 19 = 42. Step 5: 42 - 5 = 37. Answer: 37."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 39. That answer is wrong. Correct solution: Step 1: 9 x 5 = 45. Step 2: 45 + 4 = 50. Step 3: 50 + 5 = 55. Step 4: 55 - 16 = 39. Answer: 39."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -481. That answer is wrong. Correct solution: Step 1: 11 - 2 = 9. Step 2: 9 - 15 = -6. Step 3: -6 x 4 = -24. Step 4: -24 x 5 = -120. Step 5: -120 x 4 = -480. Answer: -480."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -60. That answer is wrong. Correct solution: Step 1: 2 - 19 = -17. Step 2: -17 x 5 = -85. Step 3: -85 - 3 = -88. Step 4: -88 + 18 = -70. Answer: -70."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -13. That answer is wrong. Correct solution: Step 1: 2 - 12 = -10. Step 2: -10 - 2 = -12. Step 3: -12 - 4 = -16. Answer: -16."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 75. That answer is wrong. Correct solution: Step 1: 4 - 5 = -1. Step 2: -1 + 18 = 17. Step 3: 17 x 5 = 85. Answer: 85."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 24. That answer is wrong. Correct solution: Step 1: 5 x 3 = 15. Step 2: 15 + 9 = 24. Step 3: 24 - 3 = 21. Answer: 21."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 107. That answer is wrong. Correct solution: Step 1: 4 x 2 = 8. Step 2: 8 + 13 = 21. Step 3: 21 x 4 = 84. Step 4: 84 + 16 = 100. Step 5: 100 + 6 = 106. Answer: 106."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 120. That answer is wrong. Correct solution: Step 1: 10 + 6 = 16. Step 2: 16 + 6 = 22. Step 3: 22 + 5 = 27. Step 4: 27 x 4 = 108. Answer: 108."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 74. That answer is wrong. Correct solution: Step 1: 5 x 3 = 15. Step 2: 15 x 5 = 75. Step 3: 75 + 9 = 84. Step 4: 84 - 5 = 79. Answer: 79."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 280. That answer is wrong. Correct solution: Step 1: 9 x 2 = 18. Step 2: 18 x 3 = 54. Step 3: 54 - 17 = 37. Step 4: 37 x 4 = 148. Step 5: 148 x 2 = 296. Answer: 296."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -34. That answer is wrong. Correct solution: Step 1: 8 - 17 = -9. Step 2: -9 x 3 = -27. Step 3: -27 + 3 = -24. Step 4: -24 - 17 = -31. Step 5: -31 + 4 = -27. Answer: -27."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 34. That answer is wrong. Correct solution: Step 1: 9 x 2 = 18. Step 2: 18 + 2 = 20. Step 3: 20 x 2 = 40. Answer: 40."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 31. That answer is wrong. Correct solution: Step 1: 12 - 2 = 10. Step 2: 10 x 4 = 40. Step 3: 40 - 8 = 32. Answer: 32."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 37. That answer is wrong. Correct solution: Step 1: 11 - 5 = 6. Step 2: 6 x 3 = 18. Step 3: 18 + 16 = 34. Answer: 34."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 72. That answer is wrong. Correct solution: Step 1: 7 + 4 = 11. Step 2: 11 + 4 = 15. Step 3: 15 x 5 = 75. Answer: 75."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -21. That answer is wrong. Correct solution: Step 1: 6 - 13 = -7. Step 2: -7 x 3 = -21. Step 3: -21 - 2 = -23. Answer: -23."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -8. That answer is wrong. Correct solution: Step 1: 11 + 3 = 14. Step 2: 14 - 17 = -3. Step 3: -3 - 5 = -8. Step 4: -8 + 8 = 0. Step 5: 0 x 4 = 0. Answer: 0."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 360. That answer is wrong. Correct solution: Step 1: 8 x 5 = 40. Step 2: 40 x 3 = 120. Step 3: 120 x 3 = 360. Step 4: 360 - 3 = 357. Answer: 357."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 26. That answer is wrong. Correct solution: Step 1: 2 + 10 = 12. Step 2: 12 + 19 = 31. Step 3: 31 - 6 = 25. Answer: 25."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 930. That answer is wrong. Correct solution: Step 1: 7 + 12 = 19. Step 2: 19 x 3 = 57. Step 3: 57 + 8 = 65. Step 4: 65 x 5 = 325. Step 5: 325 x 3 = 975. Answer: 975."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 135. That answer is wrong. Correct solution: Step 1: 7 x 3 = 21. Step 2: 21 + 9 = 30. Step 3: 30 x 5 = 150. Answer: 150."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 86. That answer is wrong. Correct solution: Step 1: 12 + 15 = 27. Step 2: 27 - 8 = 19. Step 3: 19 x 5 = 95. Step 4: 95 + 6 = 101. Step 5: 101 - 13 = 88. Answer: 88."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 112. That answer is wrong. Correct solution: Step 1: 5 x 4 = 20. Step 2: 20 x 5 = 100. Step 3: 100 + 5 = 105. Step 4: 105 + 8 = 113. Answer: 113."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 27. That answer is wrong. Correct solution: Step 1: 5 x 2 = 10. Step 2: 10 + 9 = 19. Step 3: 19 + 10 = 29. Answer: 29."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -18. That answer is wrong. Correct solution: Step 1: 4 - 10 = -6. Step 2: -6 x 2 = -12. Step 3: -12 - 3 = -15. Answer: -15."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 24. That answer is wrong. Correct solution: Step 1: 6 x 2 = 12. Step 2: 12 + 5 = 17. Step 3: 17 - 8 = 9. Step 4: 9 + 15 = 24. Step 5: 24 - 2 = 22. Answer: 22."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -10. That answer is wrong. Correct solution: Step 1: 10 - 10 = 0. Step 2: 0 - 3 = -3. Step 3: -3 - 9 = -12. Answer: -12."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -6. That answer is wrong. Correct solution: Step 1: 3 - 2 = 1. Step 2: 1 x 2 = 2. Step 3: 2 - 9 = -7. Answer: -7."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 171. That answer is wrong. Correct solution: Step 1: 7 + 7 = 14. Step 2: 14 x 4 = 56. Step 3: 56 x 3 = 168. Answer: 168."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 6. That answer is wrong. Correct solution: Step 1: 3 x 2 = 6. Step 2: 6 x 2 = 12. Step 3: 12 - 13 = -1. Step 4: -1 x 3 = -3. Answer: -3."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 20. That answer is wrong. Correct solution: Step 1: 6 x 3 = 18. Step 2: 18 + 10 = 28. Step 3: 28 - 11 = 17. Answer: 17."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 14. That answer is wrong. Correct solution: Step 1: 9 x 3 = 27. Step 2: 27 - 7 = 20. Step 3: 20 + 11 = 31. Step 4: 31 - 14 = 17. Answer: 17."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 21. That answer is wrong. Correct solution: Step 1: 8 + 17 = 25. Step 2: 25 + 5 = 30. Step 3: 30 - 7 = 23. Answer: 23."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 22. That answer is wrong. Correct solution: Step 1: 7 x 2 = 14. Step 2: 14 + 16 = 30. Step 3: 30 - 7 = 23. Answer: 23."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -12. That answer is wrong. Correct solution: Step 1: 4 x 2 = 8. Step 2: 8 - 9 = -1. Step 3: -1 x 3 = -3. Step 4: -3 x 2 = -6. Answer: -6."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 76. That answer is wrong. Correct solution: Step 1: 9 + 10 = 19. Step 2: 19 x 3 = 57. Step 3: 57 - 15 = 42. Step 4: 42 + 18 = 60. Step 5: 60 + 18 = 78. Answer: 78."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -49. That answer is wrong. Correct solution: Step 1: 4 - 11 = -7. Step 2: -7 - 19 = -26. Step 3: -26 + 13 = -13. Step 4: -13 x 4 = -52. Step 5: -52 - 9 = -61. Answer: -61."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 58. That answer is wrong. Correct solution: Step 1: 10 x 5 = 50. Step 2: 50 - 7 = 43. Step 3: 43 + 17 = 60. Step 4: 60 - 5 = 55. Answer: 55."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 167. That answer is wrong. Correct solution: Step 1: 4 x 4 = 16. Step 2: 16 x 3 = 48. Step 3: 48 + 11 = 59. Step 4: 59 x 3 = 197. Step 5: 197 - 19 = 178. Answer: 178."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 66. That answer is wrong. Correct solution: Step 1: 5 + 6 = 11. Step 2: 11 x 5 = 55. Step 3: 55 + 10 = 65. Answer: 65."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -93. That answer is wrong. Correct solution: Step 1: 10 - 19 = -9. Step 2: -9 - 17 = -26. Step 3: -26 x 4 = -104. Step 4: -104 + 12 = -92. Answer: -92."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 41. That answer is wrong. Correct solution: Step 1: 11 x 3 = 33. Step 2: 33 - 9 = 24. Step 3: 24 + 18 = 42. Answer: 42."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 155. That answer is wrong. Correct solution: Step 1: 10 x 3 = 30. Step 2: 30 x 5 = 150. Step 3: 150 - 10 = 140. Answer: 140."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 16. That answer is wrong. Correct solution: Step 1: 4 + 11 = 15. Step 2: 15 x 2 = 30. Step 3: 30 - 13 = 17. Answer: 17."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -560. That answer is wrong. Correct solution: Step 1: 4 - 19 = -15. Step 2: -15 - 4 = -19. Step 3: -19 - 17 = -36. Step 4: -36 x 4 = -144. Step 5: -144 x 4 = -576. Answer: -576."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 167. That answer is wrong. Correct solution: Step 1: 5 x 5 = 25. Step 2: 25 + 9 = 34. Step 3: 34 x 5 = 170. Answer: 170."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 6303. That answer is wrong. Correct solution: Step 1: 7 x 3 = 21. Step 2: 21 x 5 = 105. Step 3: 105 x 5 = 525. Step 4: 525 x 4 = 2100. Step 5: 2100 x 3 = 6303. Answer: 6303."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 330. That answer is wrong. Correct solution: Step 1: 12 + 19 = 31. Step 2: 31 x 2 = 62. Step 3: 62 - 2 = 60. Step 4: 60 x 5 = 300. Answer: 300."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 34. That answer is wrong. Correct solution: Step 1: 6 + 4 = 10. Step 2: 10 x 4 = 40. Step 3: 40 + 6 = 46. Answer: 46."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 46. That answer is wrong. Correct solution: Step 1: 2 + 5 = 7. Step 2: 7 x 4 = 28. Step 3: 28 + 16 = 44. Answer: 44."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 912. That answer is wrong. Correct solution: Step 1: 9 x 5 = 45. Step 2: 45 x 5 = 225. Step 3: 225 + 2 = 227. Step 4: 227 x 4 = 908. Answer: 908."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 99. That answer is wrong. Correct solution: Step 1: 8 x 3 = 24. Step 2: 24 x 4 = 96. Step 3: 96 - 2 = 94. Step 4: 94 - 3 = 89. Answer: 89."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 126. That answer is wrong. Correct solution: Step 1: 11 + 19 = 30. Step 2: 30 x 4 = 120. Step 3: 120 + 9 = 129. Answer: 129."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 3450. That answer is wrong. Correct solution: Step 1: 9 x 2 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 5 = 180. Step 4: 180 x 2 = 360. Step 5: 360 x 5 = 1800. Answer: 1800."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 548. That answer is wrong. Correct solution: Step 1: 6 - 17 = -11. Step 2: square -11 = 121. Step 3: 121 + 10 = 131. Step 4: 131 + 9 = 140. Step 5: double 140 = 280. Step 6: 280 x 2 = 560. Answer: 560."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 8294404. That answer is wrong. Correct solution: Step 1: 6 x 4 = 24. Step 2: 24 x 5 = 120. Step 3: 120 x 2 = 240. Step 4: 240 + 2 = 242. Step 5: 242 x 2 = 484. Step 6: 484 + 4 = 488. Answer: 488."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 264. That answer is wrong. Correct solution: Step 1: 6 + 6 = 12. Step 2: 12 x 5 = 60. Step 3: 60 + 6 = 66. Step 4: 66 x 5 = 330. Step 5: 330 + 16 = 346. Answer: 346."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 769. That answer is wrong. Correct solution: Step 1: 7 - 2 = 5. Step 2: 5 x 3 = 15. Step 3: 15 - 2 = 13. Step 4: 13 x 3 = 39. Step 5: 39 - 17 = 22. Step 6: 22 x 2 = 44. Answer: 44."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -26. That answer is wrong. Correct solution: Step 1: 6 - 14 = -8. Step 2: -8 x 2 = -16. Step 3: -16 + 12 = -4. Step 4: -4 x 5 = -20. Step 5: -20 - 6 = -26. Answer: -26."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 3459600. That answer is wrong. Correct solution: Step 1: 8 x 4 = 32. Step 2: 32 x 5 = 160. Step 3: 160 x 3 = 480. Step 4: 480 x 4 = 1920. Step 5: 1920 x 9 = 171440. Answer: 171440."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 10797. That answer is wrong. Correct solution: Step 1: 12 x 5 = 60. Step 2: 60 + 2 = 62. Step 3: 62 - 16 = 46. Step 4: 46 - 19 = 27. Step 5: 27 x 2 = 54. Step 6: 54 - 19 = 35. Answer: 35."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 786. That answer is wrong. Correct solution: Step 1: 9 - 17 = -8. Step 2: square -8 = 64. Step 3: 64 x 2 = 128. Step 4: 128 + 5 = 133. Step 5: double 133 = 266. Step 6: 266 x 3 = 818. Answer: 818."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 13. That answer is wrong. Correct solution: Step 1: 5 - 9 = -4. Step 2: -4 x -4 = 16. Step 3: 16 - 6 = 10. Step 4: 10 - 12 = -2. Step 5: -2 x -2 = 4. Step 6: 4 + 12 = 16. Answer: 16."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 104979. That answer is wrong. Correct solution: Step 1: 11 + 2 = 13. Step 2: square 13 = 169. Step 3: 169 x 2 = 338. Step 4: 338 - 17 = 321. Step 5: square 321 = 104976. Step 6: 104976 + 3 = 104979. Answer: 104979."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 4400. That answer is wrong. Correct solution: Step 1: 10 + 11 = 21. Step 2: square 21 = 441. Step 3: 441 + 4 = 445. Step 4: 445 - 6 = 439. Step 5: double 439 = 878. Step 6: 878 x 5 = 4390. Answer: 4390."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 4557. That answer is wrong. Correct solution: Step 1: 5 - 19 = -14. Step 2: -14 x 2 = -28. Step 3: -28 + 17 = -11. Step 4: -11 x 2 = -22. Step 5: -22 x 3 = -66. Answer: -66."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 187. That answer is wrong. Correct solution: Step 1: 7 - 9 = -2. Step 2: -2 x 3 = -6. Step 3: -6 + 7 = 1. Step 4: 1 x 5 = 5. Step 5: 5 x 5 = 25. Answer: 25."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1840. That answer is wrong. Correct solution: Step 1: 5 x 3 = 15. Step 2: square 15 = 225. Step 3: 225 + 9 = 234. Step 4: 234 - 3 = 231. Step 5: double 231 = 462. Step 6: 462 x 4 = 1824. Answer: 1824."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1125000. That answer is wrong. Correct solution: Step 1: 7 + 12 = 19. Step 2: 19 x 4 = 76. Step 3: 76 x 5 = 380. Step 4: 380 x 2 = 760. Step 5: 760 x 2 = 1520. Answer: 1520."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 348. That answer is wrong. Correct solution: Step 1: 4 - 9 = -5. Step 2: -5 x 2 = -10. Step 3: -10 + 18 = 8. Step 4: 8 x 2 = 16. Step 5: 16 x 2 = 32. Answer: 32."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1183758. That answer is wrong. Correct solution: Step 1: 9 + 10 = 19. Step 2: square 19 = 361. Step 3: 361 + 2 = 363. Step 4: 363 x 3 = 1089. Step 5: square 1089 = 1183744. Step 6: 1183744 + 14 = 1184008. Answer: 1184008."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1679. That answer is wrong. Correct solution: Step 1: 2 x 2 = 4. Step 2: square 4 = 16. Step 3: 16 x 2 = 32. Step 4: 32 + 6 = 38. Step 5: square 38 = 144. Step 6: 144 - 2 = 142. Answer: 142."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 13478430. That answer is wrong. Correct solution: Step 1: 12 x 3 = 36. Step 2: 36 x 2 = 72. Step 3: 72 + 2 = 74. Step 4: 74 x 2 = 148. Step 5: 148 x 2 = 296. Answer: 296."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 208. That answer is wrong. Correct solution: Step 1: 6 - 13 = -7. Step 2: square -7 = 49. Step 3: 49 + 9 = 58. Step 4: 58 - 5 = 53. Step 5: 53 x 2 = 106. Answer: 106."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 587. That answer is wrong. Correct solution: Step 1: 8 + 4 = 12. Step 2: 12 x 2 = 24. Step 3: 24 - 2 = 22. Step 4: 22 + 4 = 26. Step 5: 26 x 2 = 52. Step 6: 52 + 11 = 63. Answer: 63."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 6125. That answer is wrong. Correct solution: Step 1: 5 - 15 = -10. Step 2: -10 x 2 = -20. Step 3: -20 + 14 = -6. Step 4: -6 x 5 = -30. Step 5: -30 x 5 = -150. Step 6: -150 x 5 = -750. Answer: -750."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 13438. That answer is wrong. Correct solution: Step 1: 7 + 19 = 26. Step 2: 26 x 2 = 52. Step 3: 52 + 9 = 61. Step 4: 61 x 2 = 122. Step 5: 122 + 9 = 131. Step 6: 131 - 18 = 113. Answer: 113."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 15381. That answer is wrong. Correct solution: Step 1: 2 + 2 = 4. Step 2: square 4 = 16. Step 3: 16 + 18 = 34. Step 4: 34 x 4 = 136. Step 5: square 136 = 1729. Step 6: 1729 + 5 = 1734. Answer: 1734."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1432. That answer is wrong. Correct solution: Step 1: 4 + 15 = 19. Step 2: square 19 = 361. Step 3: 361 + 14 = 375. Step 4: 375 - 18 = 357. Step 5: double 357 = 714. Step 6: 714 x 2 = 1428. Answer: 1428."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 567. That answer is wrong. Correct solution: Step 1: 7 + 15 = 22. Step 2: 22 x 2 = 44. Step 3: 44 - 11 = 33. Step 4: 33 - 6 = 27. Step 5: 27 x 2 = 54. Step 6: 54 - 9 = 45. Answer: 45."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 261. That answer is wrong. Correct solution: Step 1: 2 + 10 = 12. Step 2: square 12 = 144. Step 3: 144 - 13 = 131. Step 4: 131 + 10 = 141. Step 5: double 141 = 282. Step 6: 282 - 17 = 265. Answer: 265."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 64503. That answer is wrong. Correct solution: Step 1: 9 x 5 = 45. Step 2: 45 x 3 = 135. Step 3: 135 x 2 = 270. Step 4: 270 - 13 = 257. Step 5: 257 x 2 = 514. Step 6: 514 - 13 = 491. Answer: 491."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 4242. That answer is wrong. Correct solution: Step 1: 4 + 3 = 7. Step 2: square 7 = 49. Step 3: 49 + 4 = 53. Step 4: 53 + 15 = 68. Step 5: square 68 = 444. Step 6: 444 + 17 = 461. Answer: 461."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -488. That answer is wrong. Correct solution: Step 1: 2 - 16 = -14. Step 2: -14 x 2 = -28. Step 3: -28 + 13 = -15. Step 4: -15 x 5 = -75. Step 5: -75 + 13 = -62. Step 6: -62 x 2 = -124. Answer: -124."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 948. That answer is wrong. Correct solution: Step 1: 6 + 16 = 22. Step 2: double 22 = 44. Step 3: 44 + 15 = 59. Step 4: 59 x 2 = 118. Step 5: double 118 = 236. Step 6: 236 x 4 = 944. Answer: 944."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 104256800. That answer is wrong. Correct solution: Step 1: 12 x 5 = 60. Step 2: square 60 = 3600. Step 3: 3600 + 11 = 3711. Step 4: 3711 x 2 = 7422. Step 5: square 7422 = 5304444. Step 6: 5304444 x 2 = 10608888. Answer: 10608888."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 4016016. That answer is wrong. Correct solution: Step 1: 8 + 6 = 14. Step 2: 14 x 5 = 70. Step 3: 70 x 12 = 840. Step 4: 840 + 12 = 852. Step 5: 852 x 4 = 3408. Answer: 3408."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 3806413. That answer is wrong. Correct solution: Step 1: 11 x 4 = 44. Step 2: 44 x 4 = 176. Step 3: 176 + 17 = 193. Step 4: 193 - 3 = 180. Step 5: 180 x 180 = 324000. Step 6: 324000 + 12 = 324112. Answer: 324112."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 49. That answer is wrong. Correct solution: Step 1: 12 - 9 = 3. Step 2: 3 x 2 = 6. Step 3: 6 + 18 = 24. Step 4: 24 - 7 = 17. Step 5: 17 x 2 = 34. Step 6: 34 + 16 = 50. Answer: 50."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 226653035. That answer is wrong. Correct solution: Step 1: 11 x 5 = 55. Step 2: square 55 = 3025. Step 3: 3025 - 14 = 2911. Step 4: 2911 x 5 = 14555. Step 5: square 14555 = 221322222. Step 6: 221322222 + 12 = 221322224. Answer: 221322224."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1164. That answer is wrong. Correct solution: Step 1: 6 + 18 = 24. Step 2: square 24 = 576. Step 3: 576 + 5 = 581. Step 4: 581 + 10 = 591. Step 5: double 591 = 1182. Step 6: 1182 - 12 = 1169. Answer: 1169."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1670. That answer is wrong. Correct solution: Step 1: 3 x 2 = 6. Step 2: square 6 = 36. Step 3: 36 + 2 = 38. Step 4: 38 + 3 = 41. Step 5: square 41 = 1641. Step 6: 1641 - 12 = 1529. Answer: 1529."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 825. That answer is wrong. Correct solution: Step 1: 8 + 12 = 20. Step 2: square 20 = 400. Step 3: 400 + 3 = 403. Step 4: 403 + 3 = 406. Step 5: double 406 = 812. Step 6: 812 + 17 = 829. Answer: 829."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1591. That answer is wrong. Correct solution: Step 1: 7 - 2 = 5. Step 2: 5 x 2 = 10. Step 3: 10 + 18 = 28. Step 4: 28 + 12 = 40. Step 5: 40 x 4 = 160. Step 6: 160 - 6 = 154. Answer: 154."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 223. That answer is wrong. Correct solution: Step 1: 10 x 2 = 20. Step 2: 20 x 3 = 60. Step 3: 60 - 13 = 47. Step 4: 47 x 2 = 94. Step 5: 94 + 3 = 97. Answer: 97."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1596120. That answer is wrong. Correct solution: Step 1: 4 + 19 = 23. Step 2: square 23 = 529. Step 3: 529 + 17 = 546. Step 4: 546 + 19 = 565. Step 5: square 565 = 307225. Step 6: 307225 x 5 = 1536125. Answer: 1536125."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 343415. That answer is wrong. Correct solution: Step 1: 7 - 17 = -10. Step 2: -10 x 5 = -50. Step 3: -50 - 19 = -69. Step 4: -69 x 5 = -345. Step 5: -345 + 19 = -326. Step 6: -326 x 5 = -1630. Answer: -1630."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 9509. That answer is wrong. Correct solution: Step 1: 8 x 5 = 40. Step 2: square 40 = 1600. Step 3: 1600 - 18 = 1482. Step 4: 1482 x 3 = 4446. Step 5: double 4446 = 9992. Step 6: 9992 + 18 = 10100. Answer: 10100."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 144414. That answer is wrong. Correct solution: Step 1: 7 + 17 = 24. Step 2: 24 x 2 = 48. Step 3: 48 x 4 = 192. Step 4: 192 x 2 = 384. Step 5: 384 + 14 = 408. Answer: 408."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 950. That answer is wrong. Correct solution: Step 1: 10 x 2 = 20. Step 2: 20 x 2 = 40. Step 3: 40 x 2 = 80. Step 4: 80 + 16 = 96. Step 5: 96 x 5 = 480. Answer: 480."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 169725. That answer is wrong. Correct solution: Step 1: 6 + 8 = 14. Step 2: 14 x 14 = 196. Step 3: 196 + 13 = 199. Step 4: 199 x 2 = 398. Step 5: 398 x 3 = 1184. Step 6: 1184 - 19 = 1165. Answer: 1165."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 49. That answer is wrong. Correct solution: Step 1: 9 + 11 = 20. Step 2: 20 x 2 = 40. Step 3: 40 - 6 = 34. Step 4: 34 - 13 = 21. Step 5: 21 x 2 = 42. Step 6: 42 + 9 = 51. Answer: 51."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 10092. That answer is wrong. Correct solution: Step 1: 5 + 2 = 7. Step 2: square 7 = 49. Step 3: 49 - 12 = 37. Step 4: 37 + 19 = 56. Step 5: square 56 = 304. Step 6: 304 x 3 = 904. Answer: 904."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 876. That answer is wrong. Correct solution: Step 1: 10 + 10 = 20. Step 2: double 20 = 40. Step 3: 40 x 4 = 160. Step 4: 160 - 17 = 143. Step 5: double 143 = 286. Step 6: 286 x 3 = 848. Answer: 848."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 64. That answer is wrong. Correct solution: Step 1: 12 - 19 = -7. Step 2: -7 x -7 = 49. Step 3: 49 - 17 = 32. Step 4: 32 - 5 = 27. Step 5: 27 x 2 = 54. Step 6: 54 + 14 = 68. Answer: 68."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -160. That answer is wrong. Correct solution: Step 1: 7 - 9 = -2. Step 2: -2 x 2 = -4. Step 3: -4 - 19 = -23. Step 4: -23 - 14 = -37. Step 5: -37 x 2 = -74. Answer: -74."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 3674907. That answer is wrong. Correct solution: Step 1: 6 + 19 = 25. Step 2: square 25 = 625. Step 3: 625 + 17 = 642. Step 4: 642 x 3 = 1926. Step 5: square 1926 = 3674889. Step 6: 3674889 + 18 = 3675007. Answer: 3675007."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1395. That answer is wrong. Correct solution: Step 1: 3 - 17 = -14. Step 2: square -14 = 196. Step 3: 196 - 14 = 182. Step 4: 182 - 8 = 174. Step 5: double 174 = 356. Step 6: 356 x 4 = 1412. Answer: 1412."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 256. That answer is wrong. Correct solution: Step 1: 8 x 2 = 16. Step 2: 16 + 8 = 24. Step 3: 24 x 3 = 72. Step 4: 72 + 8 = 80. Step 5: 80 x 3 = 240. Step 6: 240 + 10 = 250. Answer: 250."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 498452. That answer is wrong. Correct solution: Step 1: 10 + 2 = 12. Step 2: square 12 = 144. Step 3: 144 x 5 = 720. Step 4: 720 - 14 = 606. Step 5: square 606 = 361696. Step 6: 361696 + 18 = 361704. Answer: 361704."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1462. That answer is wrong. Correct solution: Step 1: 4 + 15 = 19. Step 2: square 19 = 361. Step 3: 361 + 2 = 363. Step 4: 363 x 2 = 726. Step 5: double 726 = 1452. Step 6: 1452 + 11 = 1563. Answer: 1563."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 20446. That answer is wrong. Correct solution: Step 1: 10 - 15 = -5. Step 2: square -5 = 25. Step 3: 25 + 10 = 35. Step 4: 35 x 4 = 140. Step 5: square 140 = 19600. Step 6: 19600 - 3 = 19597. Answer: 19597."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 7540516. That answer is wrong. Correct solution: Step 1: 8 x 5 = 40. Step 2: 40 x 4 = 160. Step 3: 160 + 17 = 177. Step 4: 177 - 13 = 164. Step 5: 164 x 4 = 664. Answer: 664."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 10432893. That answer is wrong. Correct solution: Step 1: 12 + 6 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 5 = 180. Step 4: 180 x 2 = 360. Step 5: 360 - 7 = 353. Answer: 353."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 613. That answer is wrong. Correct solution: Step 1: 4 x 2 = 8. Step 2: 8 x 5 = 40. Step 3: 40 - 4 = 36. Step 4: 36 x 2 = 72. Step 5: 72 - 17 = 55. Step 6: 55 x 2 = 110. Answer: 110."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1578. That answer is wrong. Correct solution: Step 1: 7 x 2 = 14. Step 2: square 14 = 196. Step 3: 196 x 2 = 392. Step 4: 392 x 2 = 784. Step 5: double 784 = 1568. Step 6: 1568 + 18 = 1686. Answer: 1686."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 3707. That answer is wrong. Correct solution: Step 1: 3 x 2 = 6. Step 2: square 6 = 36. Step 3: 36 - 15 = 21. Step 4: 21 - 5 = 16. Step 5: 16 - 14 = 2. Answer: 2."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 108. That answer is wrong. Correct solution: Step 1: 9 + 13 = 22. Step 2: 22 x 2 = 44. Step 3: 44 + 5 = 50. Step 4: 50 + 2 = 52. Step 5: 52 x 2 = 104. Step 6: 104 + 2 = 106. Answer: 106."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 84. That answer is wrong. Correct solution: Step 1: 8 - 8 = 0. Step 2: square 0 = 0. Step 3: 0 + 2 = 2. Step 4: 2 x 4 = 8. Step 5: square 8 = 64. Step 6: 64 + 17 = 81. Answer: 81."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -1. That answer is wrong. Correct solution: Step 1: 9 - 9 = 0. Step 2: 0 x 2 = 0. Step 3: 0 + 17 = 17. Step 4: 17 - 16 = 1. Step 5: 1 x 2 = 2. Step 6: 2 + 5 = 7. Answer: 7."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -20. That answer is wrong. Correct solution: Step 1: 9 - 13 = -4. Step 2: -4 x 2 = -8. Step 3: -8 - 2 = -10. Step 4: -10 x 3 = -30. Step 5: -30 + 16 = -14. Answer: -14."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -528. That answer is wrong. Correct solution: Step 1: 3 - 18 = -15. Step 2: -15 x 2 = -30. Step 3: -30 + 2 = -28. Step 4: -28 x 4 = -112. Step 5: -112 + 2 = -100. Step 6: -100 x 4 = -400. Answer: -400."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 51. That answer is wrong. Correct solution: Step 1: 10 - 3 = 7. Step 2: square 7 = 49. Step 3: 49 - 9 = 40. Step 4: 40 - 9 = 31. Step 5: 31 - 7 = 24. Step 6: 24 - 7 = 17. Answer: 17."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 176. That answer is wrong. Correct solution: Step 1: 2 x 4 = 8. Step 2: 8 x 8 = 64. Step 3: 64 - 7 = 57. Step 4: 57 - 14 = 43. Step 5: 43 x 2 = 86. Answer: 86."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 2575. That answer is wrong. Correct solution: Step 1: 9 + 13 = 22. Step 2: square 22 = 484. Step 3: 484 - 9 = 475. Step 4: 475 x 3 = 1425. Step 5: double 1425 = 2850. Step 6: 2850 - 17 = 2733. Answer: 2733."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -6. That answer is wrong. Correct solution: Step 1: 8 - 8 = 0. Step 2: 0 x 3 = 0. Step 3: 0 x 3 = 0. Step 4: 0 x 3 = 0. Step 5: square 0 = 0. Step 6: 0 - 3 = -3. Answer: -3."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 641. That answer is wrong. Correct solution: Step 1: 3 + 9 = 12. Step 2: 12 x 2 = 24. Step 3: 24 - 7 = 17. Step 4: 17 + 6 = 23. Step 5: 23 x 6 = 138. Step 6: 138 + 16 = 154. Answer: 154."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 82936. That answer is wrong. Correct solution: Step 1: 10 + 7 = 17. Step 2: 17 x 2 = 34. Step 3: 34 x 4 = 136. Step 4: 136 x 2 = 272. Step 5: 272 - 8 = 264. Answer: 264."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1855062. That answer is wrong. Correct solution: Step 1: 7 x 3 = 21. Step 2: square 21 = 441. Step 3: 441 + 14 = 455. Step 4: 455 x 3 = 1375. Step 5: square 1375 = 182225. Step 6: 182225 + 18 = 182233. Answer: 182233."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 42. That answer is wrong. Correct solution: Step 1: 11 - 10 = 1. Step 2: square 1 = 1. Step 3: 1 - 11 = -10. Step 4: -10 + 4 = -6. Step 5: -6 + 7 = 1. Step 6: 1 + 7 = 8. Answer: 8."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 2791. That answer is wrong. Correct solution: Step 1: 10 + 13 = 23. Step 2: 23 x 2 = 46. Step 3: 46 - 5 = 41. Step 4: 41 + 12 = 53. Step 5: 53 x 5 = 265. Step 6: 265 - 19 = 246. Answer: 246."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 34. That answer is wrong. Correct solution: Step 1: 11 - 17 = -6. Step 2: -6 x 2 = -12. Step 3: -12 + 12 = 0. Step 4: 0 + 5 = 5. Step 5: 5 x 5 = 25. Step 6: 25 + 11 = 36. Answer: 36."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 42. That answer is wrong. Correct solution: Step 1: 9 - 2 = 7. Step 2: 7 x 2 = 14. Step 3: 14 - 7 = 7. Step 4: 7 x 2 = 14. Step 5: 14 + 17 = 31. Answer: 31."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 99. That answer is wrong. Correct solution: Step 1: 8 - 6 = 2. Step 2: square 2 = 4. Step 3: 4 x 4 = 16. Step 4: 16 + 5 = 21. Step 5: 21 x 2 = 42. Step 6: 42 + 17 = 59. Answer: 59."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 4111. That answer is wrong. Correct solution: Step 1: 11 + 13 = 24. Step 2: double 24 = 48. Step 3: 48 + 12 = 60. Step 4: 60 + 6 = 66. Step 5: square 66 = 4296. Step 6: 4296 + 15 = 4311. Answer: 4311."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 15357. That answer is wrong. Correct solution: Step 1: 4 - 16 = -12. Step 2: -12 x 2 = -24. Step 3: -24 - 9 = -33. Step 4: -33 x 4 = -132. Step 5: -132 - 19 = -151. Answer: -151."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 70. That answer is wrong. Correct solution: Step 1: 7 x 3 = 21. Step 2: 21 + 6 = 27. Step 3: 27 - 7 = 20. Step 4: 20 x 2 = 40. Step 5: 40 - 14 = 26. Answer: 26."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 55950388. That answer is wrong. Correct solution: Step 1: 10 x 5 = 50. Step 2: square 50 = 2500. Step 3: 2500 x 3 = 7500. Step 4: 7500 - 17 = 7383. Step 5: square 7383 = 5410249. Step 6: 5410249 - 12 = 5399117. Answer: 5399117."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 82. That answer is wrong. Correct solution: Step 1: 12 + 8 = 20. Step 2: 20 x 2 = 40. Step 3: 40 + 10 = 50. Step 4: 50 - 8 = 42. Step 5: 42 x 2 = 84. Step 6: 84 + 4 = 88. Answer: 88."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 40. That answer is wrong. Correct solution: Step 1: 3 - 12 = -9. Step 2: -9 x 2 = -18. Step 3: -18 + 15 = -3. Step 4: -3 + 8 = 5. Step 5: 5 x 2 = 10. Step 6: 10 + 16 = 26. Answer: 26."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 36875. That answer is wrong. Correct solution: Step 1: 4 x 4 = 16. Step 2: 16 x 3 = 48. Step 3: 48 x 2 = 96. Step 4: 96 x 2 = 192. Step 5: 192 + 13 = 195. Answer: 195."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 456. That answer is wrong. Correct solution: Step 1: 3 x 5 = 15. Step 2: square 15 = 225. Step 3: 225 - 17 = 208. Step 4: 208 + 19 = 227. Step 5: double 227 = 454. Step 6: 454 - 4 = 450. Answer: 450."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1380. That answer is wrong. Correct solution: Step 1: 9 x 3 = 27. Step 2: 27 + 17 = 44. Step 3: 44 x 2 = 88. Step 4: 88 x 5 = 440. Step 5: 440 x 2 = 880. Answer: 880."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1311. That answer is wrong. Correct solution: Step 1: 7 + 8 = 15. Step 2: square 15 = 225. Step 3: 225 x 3 = 675. Step 4: 675 - 17 = 658. Step 5: double 658 = 1316. Step 6: 1316 - 11 = 1205. Answer: 1205."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 34585. That answer is wrong. Correct solution: Step 1: 2 x 4 = 8. Step 2: 8 x 3 = 24. Step 3: 24 - 3 = 21. Step 4: 21 x 2 = 42. Step 5: 42 - 11 = 31. Step 6: 31 x 3 = 93. Answer: 93."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1352. That answer is wrong. Correct solution: Step 1: 8 + 9 = 17. Step 2: 17 x 5 = 85. Step 3: 85 x 4 = 340. Step 4: 340 x 2 = 700. Step 5: 700 - 11 = 689. Answer: 689."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 226572. That answer is wrong. Correct solution: Step 1: 12 x 2 = 24. Step 2: 24 x 5 = 120. Step 3: 120 x 2 = 240. Step 4: 240 x 5 = 1200. Step 5: 1200 x 2 = 2400. Step 6: 2400 - 4 = 2396. Answer: 2396."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 79538. That answer is wrong. Correct solution: Step 1: 4 x 2 = 8. Step 2: 8 x 3 = 24. Step 3: 24 - 18 = 6. Step 4: 6 x 2 = 12. Step 5: 12 x 3 = 36. Step 6: 36 + 14 = 50. Answer: 50."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 162. That answer is wrong. Correct solution: Step 1: 4 - 2 = 2. Step 2: square 2 = 4. Step 3: 4 - 4 = 0. Step 4: 0 - 12 = -12. Step 5: -12 x 2 = -24. Step 6: -24 x 2 = -48. Answer: -48."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 880. That answer is wrong. Correct solution: Step 1: 11 - 6 = 5. Step 2: 5 x 2 = 10. Step 3: 10 x 5 = 50. Step 4: 50 x 2 = 100. Step 5: 100 x 4 = 400. Answer: 400."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 22517. That answer is wrong. Correct solution: Step 1: 11 + 17 = 28. Step 2: 28 x 2 = 56. Step 3: 56 x 3 = 168. Step 4: 168 - 18 = 140. Step 5: 140 x 1 = 140. Step 6: 140 + 19 = 159. Answer: 159."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 1,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 3209. That answer is wrong. Correct solution: Step 1: 4 x 5 = 20. Step 2: square 20 = 400. Step 3: 400 x 4 = 1600. Step 4: 1600 - 2 = 1598. Step 5: double 1598 = 3196. Step 6: 3196 + 7 = 3203. Answer: 3203."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 220. That answer is wrong. Correct solution: Step 1: 6 x 2 = 12. Step 2: 12 - 10 = 2. Step 3: 2 x 2 = 4. Step 4: 4 x 5 = 20. Step 5: 20 x 5 = 100. Answer: 100."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -8. That answer is wrong. Correct solution: Step 1: 11 - 12 = -1. Step 2: -1 x 2 = -2. Step 3: -2 x 4 = -8. Answer: -8."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 117. That answer is wrong. Correct solution: Step 1: 5 x 3 = 15. Step 2: 15 + 12 = 27. Step 3: 27 x 4 = 108. Step 4: 108 - 4 = 104. Step 5: 104 + 13 = 117. Answer: 117."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -114. That answer is wrong. Correct solution: Step 1: 4 - 11 = -7. Step 2: -7 x 5 = -35. Step 3: -35 - 17 = -52. Step 4: -52 + 14 = -38. Step 5: -38 x 3 = -114. Answer: -114."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -22. That answer is wrong. Correct solution: Step 1: 11 - 6 = 5. Step 2: 5 - 13 = -8. Step 3: -8 - 14 = -22. Answer: -22."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -21. That answer is wrong. Correct solution: Step 1: 5 - 19 = -14. Step 2: -14 + 11 = -3. Step 3: -3 - 18 = -21. Answer: -21."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 76. That answer is wrong. Correct solution: Step 1: 11 x 2 = 22. Step 2: 22 + 10 = 32. Step 3: 32 + 18 = 50. Step 4: 50 + 8 = 58. Step 5: 58 + 18 = 76. Answer: 76."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -10. That answer is wrong. Correct solution: Step 1: 8 - 9 = -1. Step 2: -1 + 15 = 14. Step 3: 14 - 11 = 3. Step 4: 3 - 17 = -14. Step 5: -14 + 4 = -10. Answer: -10."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 9. That answer is wrong. Correct solution: Step 1: 5 + 16 = 21. Step 2: 21 - 12 = 9. Step 3: 9 - 4 = 5. Step 4: 5 + 4 = 9. Answer: 9."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 40. That answer is wrong. Correct solution: Step 1: 10 - 16 = -6. Step 2: -6 + 14 = 8. Step 3: 8 x 5 = 40. Answer: 40."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 31. That answer is wrong. Correct solution: Step 1: 5 x 3 = 15. Step 2: 15 - 13 = 2. Step 3: 2 + 16 = 18. Step 4: 18 + 13 = 31. Answer: 31."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 79. That answer is wrong. Correct solution: Step 1: 9 + 18 = 27. Step 2: 27 x 3 = 81. Step 3: 81 + 15 = 96. Step 4: 96 - 17 = 79. Answer: 79."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 206. That answer is wrong. Correct solution: Step 1: 7 x 3 = 21. Step 2: 21 x 4 = 84. Step 3: 84 + 19 = 103. Step 4: 103 x 2 = 206. Answer: 206."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 3. That answer is wrong. Correct solution: Step 1: 6 - 3 = 3. Step 2: 3 x 2 = 6. Step 3: 6 + 10 = 16. Step 4: 16 - 15 = 1. Step 5: 1 x 3 = 3. Answer: 3."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -42. That answer is wrong. Correct solution: Step 1: 11 - 10 = 1. Step 2: 1 - 7 = -6. Step 3: -6 - 2 = -8. Step 4: -8 x 4 = -32. Step 5: -32 - 10 = -42. Answer: -42."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 320. That answer is wrong. Correct solution: Step 1: 2 x 4 = 8. Step 2: 8 x 5 = 40. Step 3: 40 x 2 = 80. Step 4: 80 x 4 = 320. Answer: 320."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 41. That answer is wrong. Correct solution: Step 1: 8 x 4 = 32. Step 2: 32 + 3 = 35. Step 3: 35 + 6 = 41. Answer: 41."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 72. That answer is wrong. Correct solution: Step 1: 3 x 2 = 6. Step 2: 6 + 19 = 25. Step 3: 25 - 7 = 18. Step 4: 18 x 4 = 72. Answer: 72."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -2. That answer is wrong. Correct solution: Step 1: 3 x 4 = 12. Step 2: 12 - 9 = 3. Step 3: 3 - 5 = -2. Answer: -2."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 900. That answer is wrong. Correct solution: Step 1: 9 + 9 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 5 = 180. Step 4: 180 x 5 = 900. Answer: 900."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1. That answer is wrong. Correct solution: Step 1: 6 - 9 = -3. Step 2: -3 x 2 = -6. Step 3: -6 + 7 = 1. Answer: 1."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 103. That answer is wrong. Correct solution: Step 1: 10 + 18 = 28. Step 2: 28 x 3 = 84. Step 3: 84 + 6 = 90. Step 4: 90 + 13 = 103. Answer: 103."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 18. That answer is wrong. Correct solution: Step 1: 9 - 5 = 4. Step 2: 4 + 16 = 20. Step 3: 20 - 2 = 18. Answer: 18."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 8. That answer is wrong. Correct solution: Step 1: 2 - 7 = -5. Step 2: -5 + 17 = 12. Step 3: 12 - 4 = 8. Answer: 8."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 360. That answer is wrong. Correct solution: Step 1: 3 + 12 = 15. Step 2: 15 x 3 = 45. Step 3: 45 x 4 = 180. Step 4: 180 x 2 = 360. Answer: 360."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 8. That answer is wrong. Correct solution: Step 1: 7 - 8 = -1. Step 2: -1 + 4 = 3. Step 3: 3 + 5 = 8. Answer: 8."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 0. That answer is wrong. Correct solution: Step 1: 8 x 5 = 40. Step 2: 40 - 9 = 31. Step 3: 31 - 13 = 18. Step 4: 18 - 18 = 0. Answer: 0."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 21. That answer is wrong. Correct solution: Step 1: 8 + 8 = 16. Step 2: 16 - 9 = 7. Step 3: 7 + 6 = 13. Step 4: 13 x 2 = 26. Step 5: 26 - 5 = 21. Answer: 21."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 26. That answer is wrong. Correct solution: Step 1: 4 x 2 = 8. Step 2: 8 + 19 = 27. Step 3: 27 + 7 = 34. Step 4: 34 - 8 = 26. Answer: 26."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 7. That answer is wrong. Correct solution: Step 1: 3 + 14 = 17. Step 2: 17 + 11 = 28. Step 3: 28 - 5 = 23. Step 4: 23 - 16 = 7. Answer: 7."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -14. That answer is wrong. Correct solution: Step 1: 2 - 13 = -11. Step 2: -11 - 11 = -22. Step 3: -22 + 8 = -14. Answer: -14."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -5. That answer is wrong. Correct solution: Step 1: 2 + 10 = 12. Step 2: 12 - 12 = 0. Step 3: 0 + 4 = 4. Step 4: 4 - 18 = -14. Step 5: -14 + 9 = -5. Answer: -5."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 260. That answer is wrong. Correct solution: Step 1: 11 + 2 = 13. Step 2: 13 x 5 = 65. Step 3: 65 x 4 = 260. Answer: 260."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 28. That answer is wrong. Correct solution: Step 1: 5 - 2 = 3. Step 2: 3 + 4 = 7. Step 3: 7 x 4 = 28. Answer: 28."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -17. That answer is wrong. Correct solution: Step 1: 11 - 14 = -3. Step 2: -3 x 4 = -12. Step 3: -12 - 5 = -17. Answer: -17."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 17. That answer is wrong. Correct solution: Step 1: 7 - 11 = -4. Step 2: -4 + 19 = 15. Step 3: 15 + 2 = 17. Answer: 17."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -11. That answer is wrong. Correct solution: Step 1: 4 + 4 = 8. Step 2: 8 + 13 = 21. Step 3: 21 - 4 = 17. Step 4: 17 - 10 = 7. Step 5: 7 - 18 = -11. Answer: -11."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 36. That answer is wrong. Correct solution: Step 1: 10 + 8 = 18. Step 2: 18 - 8 = 10. Step 3: 10 x 5 = 50. Step 4: 50 - 14 = 36. Answer: 36."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 54. That answer is wrong. Correct solution: Step 1: 8 x 3 = 24. Step 2: 24 x 2 = 48. Step 3: 48 + 6 = 54. Answer: 54."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 117. That answer is wrong. Correct solution: Step 1: 9 + 3 = 12. Step 2: 12 x 2 = 24. Step 3: 24 x 5 = 120. Step 4: 120 - 3 = 117. Answer: 117."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -57. That answer is wrong. Correct solution: Step 1: 7 - 15 = -8. Step 2: -8 + 4 = -4. Step 3: -4 - 15 = -19. Step 4: -19 x 3 = -57. Answer: -57."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 7. That answer is wrong. Correct solution: Step 1: 3 + 2 = 5. Step 2: 5 + 12 = 17. Step 3: 17 - 10 = 7. Answer: 7."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 60. That answer is wrong. Correct solution: Step 1: 11 - 10 = 1. Step 2: 1 + 14 = 15. Step 3: 15 x 4 = 60. Answer: 60."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -88. That answer is wrong. Correct solution: Step 1: 3 - 8 = -5. Step 2: -5 - 9 = -14. Step 3: -14 - 8 = -22. Step 4: -22 x 4 = -88. Answer: -88."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 256. That answer is wrong. Correct solution: Step 1: 9 x 5 = 45. Step 2: 45 x 5 = 225. Step 3: 225 + 5 = 230. Step 4: 230 + 13 = 243. Step 5: 243 + 13 = 256. Answer: 256."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -9. That answer is wrong. Correct solution: Step 1: 6 - 4 = 2. Step 2: 2 x 5 = 10. Step 3: 10 - 19 = -9. Answer: -9."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -15. That answer is wrong. Correct solution: Step 1: 3 x 2 = 6. Step 2: 6 - 18 = -12. Step 3: -12 + 15 = 3. Step 4: 3 - 18 = -15. Answer: -15."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 37. That answer is wrong. Correct solution: Step 1: 9 + 14 = 23. Step 2: 23 x 3 = 69. Step 3: 69 - 8 = 61. Step 4: 61 - 19 = 42. Step 5: 42 - 5 = 37. Answer: 37."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 38. That answer is wrong. Correct solution: Step 1: 9 x 5 = 45. Step 2: 45 + 4 = 50. Step 3: 50 + 5 = 55. Step 4: 55 - 16 = 39. Answer: 39."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -480. That answer is wrong. Correct solution: Step 1: 11 - 2 = 9. Step 2: 9 - 15 = -6. Step 3: -6 x 4 = -24. Step 4: -24 x 5 = -120. Step 5: -120 x 4 = -480. Answer: -480."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -70. That answer is wrong. Correct solution: Step 1: 2 - 19 = -17. Step 2: -17 x 5 = -85. Step 3: -85 - 3 = -88. Step 4: -88 + 18 = -70. Answer: -70."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -16. That answer is wrong. Correct solution: Step 1: 2 - 12 = -10. Step 2: -10 - 2 = -12. Step 3: -12 - 4 = -16. Answer: -16."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 85. That answer is wrong. Correct solution: Step 1: 4 - 5 = -1. Step 2: -1 + 18 = 17. Step 3: 17 x 5 = 85. Answer: 85."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 21. That answer is wrong. Correct solution: Step 1: 5 x 3 = 15. Step 2: 15 + 9 = 24. Step 3: 24 - 3 = 21. Answer: 21."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 106. That answer is wrong. Correct solution: Step 1: 4 x 2 = 8. Step 2: 8 + 13 = 21. Step 3: 21 x 4 = 84. Step 4: 84 + 16 = 100. Step 5: 100 + 6 = 106. Answer: 106."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 108. That answer is wrong. Correct solution: Step 1: 10 + 6 = 16. Step 2: 16 + 6 = 22. Step 3: 22 + 5 = 27. Step 4: 27 x 4 = 108. Answer: 108."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 79. That answer is wrong. Correct solution: Step 1: 5 x 3 = 15. Step 2: 15 x 5 = 75. Step 3: 75 + 9 = 84. Step 4: 84 - 5 = 79. Answer: 79."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 296. That answer is wrong. Correct solution: Step 1: 9 x 2 = 18. Step 2: 18 x 3 = 54. Step 3: 54 - 17 = 37. Step 4: 37 x 4 = 148. Step 5: 148 x 2 = 296. Answer: 296."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -37. That answer is wrong. Correct solution: Step 1: 8 - 17 = -9. Step 2: -9 x 3 = -27. Step 3: -27 + 3 = -24. Step 4: -24 - 17 = -41. Step 5: -41 + 4 = -37. Answer: -37."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 40. That answer is wrong. Correct solution: Step 1: 9 x 2 = 18. Step 2: 18 + 2 = 20. Step 3: 20 x 2 = 40. Answer: 40."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 32. That answer is wrong. Correct solution: Step 1: 12 - 2 = 10. Step 2: 10 x 4 = 40. Step 3: 40 - 8 = 32. Answer: 32."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 34. That answer is wrong. Correct solution: Step 1: 11 - 5 = 6. Step 2: 6 x 3 = 18. Step 3: 18 + 16 = 34. Answer: 34."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 75. That answer is wrong. Correct solution: Step 1: 7 + 4 = 11. Step 2: 11 + 4 = 15. Step 3: 15 x 5 = 75. Answer: 75."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -23. That answer is wrong. Correct solution: Step 1: 6 - 13 = -7. Step 2: -7 x 3 = -21. Step 3: -21 - 2 = -23. Answer: -23."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 0. That answer is wrong. Correct solution: Step 1: 11 + 3 = 14. Step 2: 14 - 17 = -3. Step 3: -3 - 5 = -8. Step 4: -8 + 8 = 0. Step 5: 0 x 4 = 0. Answer: 0."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 357. That answer is wrong. Correct solution: Step 1: 8 x 5 = 40. Step 2: 40 x 3 = 120. Step 3: 120 x 3 = 360. Step 4: 360 - 3 = 357. Answer: 357."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 25. That answer is wrong. Correct solution: Step 1: 2 + 10 = 12. Step 2: 12 + 19 = 31. Step 3: 31 - 6 = 25. Answer: 25."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 975. That answer is wrong. Correct solution: Step 1: 7 + 12 = 19. Step 2: 19 x 3 = 57. Step 3: 57 + 8 = 65. Step 4: 65 x 5 = 325. Step 5: 325 x 3 = 975. Answer: 975."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 150. That answer is wrong. Correct solution: Step 1: 7 x 3 = 21. Step 2: 21 + 9 = 30. Step 3: 30 x 5 = 150. Answer: 150."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 88. That answer is wrong. Correct solution: Step 1: 12 + 15 = 27. Step 2: 27 - 8 = 19. Step 3: 19 x 5 = 95. Step 4: 95 + 6 = 101. Step 5: 101 - 13 = 88. Answer: 88."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 113. That answer is wrong. Correct solution: Step 1: 5 x 4 = 20. Step 2: 20 x 5 = 100. Step 3: 100 + 5 = 105. Step 4: 105 + 8 = 113. Answer: 113."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 29. That answer is wrong. Correct solution: Step 1: 5 x 2 = 10. Step 2: 10 + 9 = 19. Step 3: 19 + 10 = 29. Answer: 29."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -15. That answer is wrong. Correct solution: Step 1: 4 - 10 = -6. Step 2: -6 x 2 = -12. Step 3: -12 - 3 = -15. Answer: -15."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 22. That answer is wrong. Correct solution: Step 1: 6 x 2 = 12. Step 2: 12 + 5 = 17. Step 3: 17 - 8 = 9. Step 4: 9 + 15 = 24. Step 5: 24 - 2 = 22. Answer: 22."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -12. That answer is wrong. Correct solution: Step 1: 10 - 10 = 0. Step 2: 0 - 3 = -3. Step 3: -3 - 9 = -12. Answer: -12."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -7. That answer is wrong. Correct solution: Step 1: 3 - 2 = 1. Step 2: 1 x 2 = 2. Step 3: 2 - 9 = -7. Answer: -7."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 168. That answer is wrong. Correct solution: Step 1: 7 + 7 = 14. Step 2: 14 x 4 = 56. Step 3: 56 x 3 = 168. Answer: 168."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -3. That answer is wrong. Correct solution: Step 1: 3 x 2 = 6. Step 2: 6 x 2 = 12. Step 3: 12 - 13 = -1. Step 4: -1 x 3 = -3. Answer: -3."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 17. That answer is wrong. Correct solution: Step 1: 6 x 3 = 18. Step 2: 18 + 10 = 28. Step 3: 28 - 11 = 17. Answer: 17."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 17. That answer is wrong. Correct solution: Step 1: 9 x 3 = 27. Step 2: 27 - 7 = 20. Step 3: 20 + 11 = 31. Step 4: 31 - 14 = 17. Answer: 17."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 23. That answer is wrong. Correct solution: Step 1: 8 + 17 = 25. Step 2: 25 + 5 = 30. Step 3: 30 - 7 = 23. Answer: 23."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 23. That answer is wrong. Correct solution: Step 1: 7 x 2 = 14. Step 2: 14 + 16 = 30. Step 3: 30 - 7 = 23. Answer: 23."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -6. That answer is wrong. Correct solution: Step 1: 4 x 2 = 8. Step 2: 8 - 9 = -1. Step 3: -1 x 3 = -3. Step 4: -3 x 2 = -6. Answer: -6."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 78. That answer is wrong. Correct solution: Step 1: 9 + 10 = 19. Step 2: 19 x 3 = 57. Step 3: 57 - 15 = 42. Step 4: 42 + 18 = 60. Step 5: 60 + 18 = 78. Answer: 78."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -61. That answer is wrong. Correct solution: Step 1: 4 - 11 = -7. Step 2: -7 - 19 = -26. Step 3: -26 + 13 = -13. Step 4: -13 x 4 = -52. Step 5: -52 - 9 = -61. Answer: -61."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 55. That answer is wrong. Correct solution: Step 1: 10 x 5 = 50. Step 2: 50 - 7 = 43. Step 3: 43 + 17 = 60. Step 4: 60 - 5 = 55. Answer: 55."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 158. That answer is wrong. Correct solution: Step 1: 4 x 4 = 16. Step 2: 16 x 3 = 48. Step 3: 48 + 11 = 59. Step 4: 59 x 3 = 197. Step 5: 197 - 19 = 178. Answer: 178."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 65. That answer is wrong. Correct solution: Step 1: 5 + 6 = 11. Step 2: 11 x 5 = 55. Step 3: 55 + 10 = 65. Answer: 65."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -92. That answer is wrong. Correct solution: Step 1: 10 - 19 = -9. Step 2: -9 - 17 = -26. Step 3: -26 x 4 = -104. Step 4: -104 + 12 = -92. Answer: -92."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 42. That answer is wrong. Correct solution: Step 1: 11 x 3 = 33. Step 2: 33 - 9 = 24. Step 3: 24 + 18 = 42. Answer: 42."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 140. That answer is wrong. Correct solution: Step 1: 10 x 3 = 30. Step 2: 30 x 5 = 150. Step 3: 150 - 10 = 140. Answer: 140."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 17. That answer is wrong. Correct solution: Step 1: 4 + 11 = 15. Step 2: 15 x 2 = 30. Step 3: 30 - 13 = 17. Answer: 17."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -576. That answer is wrong. Correct solution: Step 1: 4 - 19 = -15. Step 2: -15 - 4 = -19. Step 3: -19 - 17 = -36. Step 4: -36 x 4 = -144. Step 5: -144 x 4 = -576. Answer: -576."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 170. That answer is wrong. Correct solution: Step 1: 5 x 5 = 25. Step 2: 25 + 9 = 34. Step 3: 34 x 5 = 170. Answer: 170."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 6300. That answer is wrong. Correct solution: Step 1: 7 x 3 = 21. Step 2: 21 x 5 = 105. Step 3: 105 x 5 = 525. Step 4: 525 x 4 = 2100. Step 5: 2100 x 3 = 6300. Answer: 6300."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 300. That answer is wrong. Correct solution: Step 1: 12 + 19 = 31. Step 2: 31 x 2 = 62. Step 3: 62 - 2 = 60. Step 4: 60 x 5 = 300. Answer: 300."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 46. That answer is wrong. Correct solution: Step 1: 6 + 4 = 10. Step 2: 10 x 4 = 40. Step 3: 40 + 6 = 46. Answer: 46."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 44. That answer is wrong. Correct solution: Step 1: 2 + 5 = 7. Step 2: 7 x 4 = 28. Step 3: 28 + 16 = 44. Answer: 44."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 908. That answer is wrong. Correct solution: Step 1: 9 x 5 = 45. Step 2: 45 x 5 = 225. Step 3: 225 + 2 = 227. Step 4: 227 x 4 = 908. Answer: 908."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 91. That answer is wrong. Correct solution: Step 1: 8 x 3 = 24. Step 2: 24 x 4 = 96. Step 3: 96 - 2 = 94. Step 4: 94 - 3 = 89. Answer: 89."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 129. That answer is wrong. Correct solution: Step 1: 11 + 19 = 30. Step 2: 30 x 4 = 120. Step 3: 120 + 9 = 129. Answer: 129."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 3600. That answer is wrong. Correct solution: Step 1: 9 x 2 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 5 = 180. Step 4: 180 x 2 = 360. Step 5: 360 x 5 = 1800. Answer: 1800."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 560. That answer is wrong. Correct solution: Step 1: 6 - 17 = -11. Step 2: square -11 = 121. Step 3: 121 + 10 = 131. Step 4: 131 + 9 = 140. Step 5: double 140 = 280. Step 6: 280 x 2 = 560. Answer: 560."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 8305928. That answer is wrong. Correct solution: Step 1: 6 x 4 = 24. Step 2: 24 x 5 = 120. Step 3: 120 x 2 = 240. Step 4: 240 + 2 = 242. Step 5: 242 x 2 = 484. Step 6: 484 + 4 = 488. Answer: 488."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 268. That answer is wrong. Correct solution: Step 1: 6 + 6 = 12. Step 2: 12 x 5 = 60. Step 3: 60 + 6 = 66. Step 4: 66 x 5 = 330. Step 5: 330 + 16 = 346. Answer: 346."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 767. That answer is wrong. Correct solution: Step 1: 7 - 2 = 5. Step 2: 5 x 3 = 15. Step 3: 15 - 2 = 13. Step 4: 13 x 3 = 39. Step 5: 39 - 17 = 22. Step 6: 22 x 2 = 44. Answer: 44."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -46. That answer is wrong. Correct solution: Step 1: 6 - 14 = -8. Step 2: -8 x 2 = -16. Step 3: -16 + 12 = -4. Step 4: -4 x 5 = -20. Step 5: -20 - 6 = -26. Step 6: -26 - 6 = -32. Answer: -32."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 3686400. That answer is wrong. Correct solution: Step 1: 8 x 4 = 32. Step 2: 32 x 5 = 160. Step 3: 160 x 3 = 480. Step 4: 480 x 4 = 1920. Step 5: 1920 x 9 = 171440. Answer: 171440."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 11217. That answer is wrong. Correct solution: Step 1: 12 x 5 = 60. Step 2: 60 + 2 = 62. Step 3: 62 - 16 = 46. Step 4: 46 x 2 = 92. Step 5: 92 - 19 = 73. Answer: 73."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 798. That answer is wrong. Correct solution: Step 1: 9 - 17 = -8. Step 2: square -8 = 64. Step 3: 64 x 2 = 128. Step 4: 128 + 5 = 133. Step 5: double 133 = 266. Step 6: 266 x 3 = 818. Answer: 818."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 16. That answer is wrong. Correct solution: Step 1: 5 - 9 = -4. Step 2: -4 x -4 = 16. Step 3: 16 - 6 = 10. Step 4: 10 - 12 = -2. Step 5: -2 x -2 = 4. Step 6: 4 + 12 = 16. Answer: 16."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 103044. That answer is wrong. Correct solution: Step 1: 11 + 2 = 13. Step 2: square 13 = 169. Step 3: 169 x 2 = 338. Step 4: 338 - 17 = 321. Step 5: square 321 = 10521. Step 6: 10521 + 3 = 10524. Answer: 10524."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 4390. That answer is wrong. Correct solution: Step 1: 10 + 11 = 21. Step 2: square 21 = 441. Step 3: 441 + 4 = 445. Step 4: 445 - 6 = 439. Step 5: double 439 = 878. Step 6: 878 x 5 = 4390. Answer: 4390."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 4563. That answer is wrong. Correct solution: Step 1: 5 - 19 = -14. Step 2: -14 x 2 = -28. Step 3: -28 + 17 = -11. Step 4: -11 x 2 = -22. Step 5: -22 x 3 = -66. Answer: -66."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 190. That answer is wrong. Correct solution: Step 1: 7 - 9 = -2. Step 2: -2 x 3 = -6. Step 3: -6 + 7 = 1. Step 4: 1 x 5 = 5. Step 5: 5 x 5 = 25. Answer: 25."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1848. That answer is wrong. Correct solution: Step 1: 5 x 3 = 15. Step 2: square 15 = 225. Step 3: 225 + 9 = 234. Step 4: 234 - 3 = 231. Step 5: double 231 = 462. Step 6: 462 x 4 = 1824. Answer: 1824."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1155200. That answer is wrong. Correct solution: Step 1: 7 + 12 = 19. Step 2: 19 x 4 = 76. Step 3: 76 x 5 = 380. Step 4: 380 x 2 = 760. Step 5: 760 x 2 = 1520. Answer: 1520."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 344. That answer is wrong. Correct solution: Step 1: 4 - 9 = -5. Step 2: -5 x 2 = -10. Step 3: -10 + 18 = 8. Step 4: 8 x 2 = 16. Step 5: 16 x 2 = 32. Answer: 32."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1185935. That answer is wrong. Correct solution: Step 1: 9 + 10 = 19. Step 2: square 19 = 361. Step 3: 361 + 2 = 363. Step 4: 363 x 3 = 1089. Step 5: square 1089 = 1185921. Step 6: 1185921 + 14 = 1186015. Answer: 1186015."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1442. That answer is wrong. Correct solution: Step 1: 2 x 2 = 4. Step 2: square 4 = 16. Step 3: 16 x 2 = 32. Step 4: 32 + 6 = 38. Step 5: square 38 = 1444. Step 6: 1444 - 2 = 1442. Answer: 1442."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 13478432. That answer is wrong. Correct solution: Step 1: 12 x 3 = 36. Step 2: 36 x 2 = 72. Step 3: 72 + 2 = 74. Step 4: 74 x 2 = 148. Step 5: 148 x 2 = 296. Answer: 296."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 212. That answer is wrong. Correct solution: Step 1: 6 - 13 = -7. Step 2: square -7 = 49. Step 3: 49 + 9 = 58. Step 4: 58 - 5 = 53. Step 5: double 53 = 106. Step 6: 106 x 2 = 212. Answer: 212."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 687. That answer is wrong. Correct solution: Step 1: 8 + 4 = 12. Step 2: 12 x 2 = 24. Step 3: 24 - 2 = 22. Step 4: 22 + 4 = 26. Step 5: 26 x 2 = 52. Step 6: 52 + 11 = 63. Answer: 63."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 4500. That answer is wrong. Correct solution: Step 1: 5 - 15 = -10. Step 2: -10 x 2 = -20. Step 3: -20 + 14 = -6. Step 4: -6 x 5 = -30. Step 5: -30 x 5 = -150. Step 6: -150 x 5 = -750. Answer: -750."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 12751. That answer is wrong. Correct solution: Step 1: 7 + 19 = 26. Step 2: 26 x 2 = 52. Step 3: 52 + 9 = 61. Step 4: 61 x 2 = 122. Step 5: 122 + 18 = 140. Answer: 140."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 18501. That answer is wrong. Correct solution: Step 1: 2 + 2 = 4. Step 2: square 4 = 16. Step 3: 16 + 18 = 34. Step 4: 34 x 4 = 136. Step 5: square 136 = 1736. Step 6: 1736 + 5 = 1741. Answer: 1741."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1428. That answer is wrong. Correct solution: Step 1: 4 + 15 = 19. Step 2: square 19 = 361. Step 3: 361 + 14 = 375. Step 4: 375 - 18 = 357. Step 5: double 357 = 714. Step 6: 714 x 2 = 1428. Answer: 1428."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 720. That answer is wrong. Correct solution: Step 1: 7 + 15 = 22. Step 2: 22 x 2 = 44. Step 3: 44 - 11 = 33. Step 4: 33 - 6 = 27. Step 5: 27 x 2 = 54. Step 6: 54 - 9 = 45. Answer: 45."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 265. That answer is wrong. Correct solution: Step 1: 2 + 10 = 12. Step 2: square 12 = 144. Step 3: 144 - 13 = 131. Step 4: 131 + 10 = 141. Step 5: double 141 = 282. Step 6: 282 - 17 = 265. Answer: 265."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 66036. That answer is wrong. Correct solution: Step 1: 9 x 5 = 45. Step 2: 45 x 3 = 135. Step 3: 135 x 2 = 270. Step 4: 270 - 13 = 257. Step 5: 257 x 2 = 514. Step 6: 514 - 13 = 491. Answer: 491."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 4641. That answer is wrong. Correct solution: Step 1: 4 + 3 = 7. Step 2: square 7 = 49. Step 3: 49 + 4 = 53. Step 4: 53 + 15 = 68. Step 5: square 68 = 444. Step 6: 444 + 17 = 461. Answer: 461."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -508. That answer is wrong. Correct solution: Step 1: 2 - 16 = -14. Step 2: -14 x 2 = -28. Step 3: -28 x 5 = -140. Step 4: -140 + 13 = -127. Step 5: -127 x 2 = -254. Answer: -254."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 944. That answer is wrong. Correct solution: Step 1: 6 + 16 = 22. Step 2: 22 x 2 = 44. Step 3: 44 + 15 = 59. Step 4: 59 x 2 = 118. Step 5: 118 x 4 = 464. Answer: 464."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 104314568. That answer is wrong. Correct solution: Step 1: 12 x 5 = 60. Step 2: square 60 = 3600. Step 3: 3600 + 11 = 3711. Step 4: 3711 x 2 = 7422. Step 5: square 7422 = 53044564. Step 6: 53044564 x 2 = 106089128. Answer: 106089128."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 3936256. That answer is wrong. Correct solution: Step 1: 8 + 6 = 14. Step 2: 14 x 5 = 70. Step 3: 70 x 4 = 280. Step 4: 280 + 12 = 292. Step 5: 292 x 4 = 1168. Answer: 1168."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 3802512. That answer is wrong. Correct solution: Step 1: 11 x 4 = 44. Step 2: 44 x 4 = 176. Step 3: 176 + 17 = 193. Step 4: 193 - 3 = 180. Step 5: 180 x 180 = 324000. Step 6: 324000 + 12 = 324112. Answer: 324112."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 50. That answer is wrong. Correct solution: Step 1: 12 - 9 = 3. Step 2: 3 x 2 = 6. Step 3: 6 + 18 = 24. Step 4: 24 - 7 = 17. Step 5: 17 x 2 = 34. Step 6: 34 + 16 = 50. Answer: 50."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 226653037. That answer is wrong. Correct solution: Step 1: 11 x 5 = 55. Step 2: square 55 = 3025. Step 3: 3025 - 14 = 2911. Step 4: 2911 x 5 = 14555. Step 5: square 14555 = 221322222. Step 6: 221322222 + 12 = 221322224. Answer: 221322224."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1170. That answer is wrong. Correct solution: Step 1: 6 + 18 = 24. Step 2: square 24 = 576. Step 3: 576 + 5 = 581. Step 4: 581 + 10 = 591. Step 5: double 591 = 1182. Step 6: 1182 - 12 = 1170. Answer: 1170."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1669. That answer is wrong. Correct solution: Step 1: 3 x 2 = 6. Step 2: square 6 = 36. Step 3: 36 + 2 = 38. Step 4: 38 + 3 = 41. Step 5: square 41 = 1641. Step 6: 1641 - 12 = 1529. Answer: 1529."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 829. That answer is wrong. Correct solution: Step 1: 8 + 12 = 20. Step 2: square 20 = 400. Step 3: 400 + 3 = 403. Step 4: 403 + 3 = 406. Step 5: double 406 = 812. Step 6: 812 + 17 = 829. Answer: 829."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1594. That answer is wrong. Correct solution: Step 1: 7 - 2 = 5. Step 2: 5 x 2 = 10. Step 3: 10 + 18 = 28. Step 4: 28 + 12 = 40. Step 5: 40 x 4 = 160. Step 6: 160 - 6 = 154. Answer: 154."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 217. That answer is wrong. Correct solution: Step 1: 10 x 2 = 20. Step 2: 20 x 3 = 60. Step 3: 60 - 13 = 47. Step 4: 47 x 2 = 94. Step 5: 94 + 3 = 97. Answer: 97."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1596125. That answer is wrong. Correct solution: Step 1: 4 + 19 = 23. Step 2: square 23 = 529. Step 3: 529 + 17 = 546. Step 4: 546 + 19 = 565. Step 5: square 565 = 307625. Step 6: 307625 x 5 = 1538375. Answer: 1538375."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 231380. That answer is wrong. Correct solution: Step 1: 7 - 17 = -10. Step 2: -10 x 5 = -50. Step 3: -50 x 4 = -200. Step 4: -200 - 19 = -219. Step 5: -219 x 4 = -896. Step 6: -896 + 19 = -877. Answer: -877."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 9510. That answer is wrong. Correct solution: Step 1: 8 x 5 = 40. Step 2: square 40 = 1600. Step 3: 1600 - 18 = 1482. Step 4: 1482 x 3 = 4446. Step 5: double 4446 = 9992. Step 6: 9992 + 18 = 10100. Answer: 10100."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 147470. That answer is wrong. Correct solution: Step 1: 7 + 17 = 24. Step 2: 24 x 2 = 48. Step 3: 48 x 4 = 192. Step 4: 192 x 2 = 384. Step 5: 384 + 14 = 408. Answer: 408."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 960. That answer is wrong. Correct solution: Step 1: 10 x 2 = 20. Step 2: 20 x 2 = 40. Step 3: 40 x 2 = 80. Step 4: 80 + 16 = 96. Step 5: 96 x 5 = 480. Answer: 480."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 174705. That answer is wrong. Correct solution: Step 1: 6 + 8 = 14. Step 2: 14 x 14 = 196. Step 3: 196 + 13 = 119. Step 4: 119 x 2 = 238. Step 5: 238 x 2 = 476. Step 6: 476 - 19 = 467. Answer: 467."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 51. That answer is wrong. Correct solution: Step 1: 9 + 11 = 20. Step 2: 20 x 2 = 40. Step 3: 40 - 6 = 34. Step 4: 34 - 13 = 21. Step 5: 21 x 2 = 42. Step 6: 42 + 9 = 51. Answer: 51."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 9408. That answer is wrong. Correct solution: Step 1: 5 + 2 = 7. Step 2: square 7 = 49. Step 3: 49 - 12 = 37. Step 4: 37 + 19 = 56. Step 5: square 56 = 3076. Step 6: 3076 x 3 = 9216. Answer: 9216."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 858. That answer is wrong. Correct solution: Step 1: 10 + 10 = 20. Step 2: double 20 = 40. Step 3: 40 x 4 = 160. Step 4: 160 - 17 = 143. Step 5: double 143 = 286. Step 6: 286 x 3 = 848. Answer: 848."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 68. That answer is wrong. Correct solution: Step 1: 12 - 19 = -7. Step 2: square -7 = 49. Step 3: 49 - 17 = 32. Step 4: 32 - 5 = 27. Step 5: 27 + 14 = 41. Step 6: 41 + 14 = 55. Answer: 55."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -148. That answer is wrong. Correct solution: Step 1: 7 - 9 = -2. Step 2: -2 x 2 = -4. Step 3: -4 - 19 = -23. Step 4: -23 - 14 = -37. Step 5: -37 x 2 = -74. Answer: -74."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 3709494. That answer is wrong. Correct solution: Step 1: 6 + 19 = 25. Step 2: square 25 = 625. Step 3: 625 + 17 = 642. Step 4: 642 x 3 = 1926. Step 5: square 1926 = 3709476. Step 6: 3709476 + 18 = 3710064. Answer: 3710064."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1392. That answer is wrong. Correct solution: Step 1: 3 - 17 = -14. Step 2: square -14 = 196. Step 3: 196 - 14 = 182. Step 4: 182 - 8 = 174. Step 5: double 174 = 356. Step 6: 356 x 4 = 1412. Answer: 1412."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 250. That answer is wrong. Correct solution: Step 1: 8 x 2 = 16. Step 2: 16 + 8 = 24. Step 3: 24 x 3 = 72. Step 4: 72 + 8 = 80. Step 5: 80 x 3 = 240. Step 6: 240 + 10 = 250. Answer: 250."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 498454. That answer is wrong. Correct solution: Step 1: 10 + 2 = 12. Step 2: square 12 = 144. Step 3: 144 x 5 = 720. Step 4: 720 - 14 = 606. Step 5: square 606 = 361696. Step 6: 361696 + 18 = 361704. Answer: 361704."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1463. That answer is wrong. Correct solution: Step 1: 4 + 15 = 19. Step 2: square 19 = 361. Step 3: 361 + 2 = 363. Step 4: 363 x 2 = 726. Step 5: double 726 = 1452. Step 6: 1452 + 11 = 1563. Answer: 1563."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 19597. That answer is wrong. Correct solution: Step 1: 10 - 15 = -5. Step 2: square -5 = 25. Step 3: 25 + 10 = 35. Step 4: 35 x 4 = 140. Step 5: square 140 = 19600. Step 6: 19600 - 3 = 19597. Answer: 19597."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 10291264. That answer is wrong. Correct solution: Step 1: 8 x 5 = 40. Step 2: 40 x 4 = 160. Step 3: 160 + 17 = 177. Step 4: 177 - 13 = 164. Step 5: 164 x 4 = 664. Answer: 664."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 10497593. That answer is wrong. Correct solution: Step 1: 12 + 6 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 5 = 180. Step 4: 180 x 2 = 360. Step 5: 360 - 7 = 353. Answer: 353."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 615. That answer is wrong. Correct solution: Step 1: 4 x 2 = 8. Step 2: 8 x 5 = 40. Step 3: 40 - 4 = 36. Step 4: 36 x 2 = 72. Step 5: 72 - 17 = 55. Step 6: 55 x 2 = 110. Answer: 110."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1586. That answer is wrong. Correct solution: Step 1: 7 x 2 = 14. Step 2: square 14 = 196. Step 3: 196 x 2 = 392. Step 4: 392 x 2 = 784. Step 5: double 784 = 1568. Step 6: 1568 + 18 = 1686. Answer: 1686."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 242. That answer is wrong. Correct solution: Step 1: 3 x 2 = 6. Step 2: square 6 = 36. Step 3: 36 - 15 = 21. Step 4: 21 - 5 = 16. Step 5: 16 - 14 = 2. Step 6: 2 x 2 = 4. Answer: 4."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 104. That answer is wrong. Correct solution: Step 1: 9 + 13 = 22. Step 2: 22 x 2 = 44. Step 3: 44 + 5 = 50. Step 4: 50 + 2 = 52. Step 5: 52 x 2 = 104. Answer: 104."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 81. That answer is wrong. Correct solution: Step 1: 8 - 8 = 0. Step 2: square 0 = 0. Step 3: 0 + 2 = 2. Step 4: 2 x 4 = 8. Step 5: square 8 = 64. Step 6: 64 + 17 = 81. Answer: 81."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 7. That answer is wrong. Correct solution: Step 1: 9 - 9 = 0. Step 2: 0 x 2 = 0. Step 3: 0 + 17 = 17. Step 4: 17 - 16 = 1. Step 5: 1 x 2 = 2. Step 6: 2 + 5 = 7. Answer: 7."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -44. That answer is wrong. Correct solution: Step 1: 9 - 13 = -4. Step 2: -4 x 2 = -8. Step 3: -8 - 2 = -10. Step 4: -10 x 3 = -30. Step 5: -30 + 16 = -14. Answer: -14."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -464. That answer is wrong. Correct solution: Step 1: 3 - 18 = -15. Step 2: -15 x 2 = -30. Step 3: -30 x 2 = -60. Step 4: -60 + 2 = -58. Step 5: -58 x 4 = -244. Answer: -244."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 55. That answer is wrong. Correct solution: Step 1: 10 - 3 = 7. Step 2: square 7 = 49. Step 3: 49 - 9 = 40. Step 4: 40 - 9 = 31. Step 5: 31 - 7 = 24. Step 6: 24 - 7 = 17. Answer: 17."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 172. That answer is wrong. Correct solution: Step 1: 2 x 4 = 8. Step 2: 8 x 8 = 64. Step 3: 64 - 7 = 57. Step 4: 57 - 14 = 43. Step 5: 43 x 2 = 86. Answer: 86."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 2833. That answer is wrong. Correct solution: Step 1: 9 + 13 = 22. Step 2: square 22 = 484. Step 3: 484 - 9 = 475. Step 4: 475 x 3 = 1425. Step 5: double 1425 = 2850. Step 6: 2850 - 17 = 2733. Answer: 2733."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: -3. That answer is wrong. Correct solution: Step 1: 8 - 8 = 0. Step 2: 0 x 3 = 0. Step 3: 0 x 3 = 0. Step 4: 0 x 3 = 0. Step 5: square 0 = 0. Step 6: -3 - 3 = -6. Answer: -6."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 545. That answer is wrong. Correct solution: Step 1: 3 + 9 = 12. Step 2: 12 x 2 = 24. Step 3: 24 - 7 = 17. Step 4: 17 + 6 = 23. Step 5: 23 x 2 = 46. Step 6: 46 + 16 = 62. Answer: 62."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 73976. That answer is wrong. Correct solution: Step 1: 10 + 7 = 17. Step 2: 17 x 2 = 34. Step 3: 34 x 4 = 136. Step 4: 136 x 2 = 272. Step 5: 272 - 8 = 264. Answer: 264."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1863243. That answer is wrong. Correct solution: Step 1: 7 x 3 = 21. Step 2: square 21 = 441. Step 3: 441 + 14 = 455. Step 4: 455 x 3 = 1365. Step 5: square 1365 = 1863225. Step 6: 1863225 + 18 = 1863233. Answer: 1863233."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 43. That answer is wrong. Correct solution: Step 1: 11 - 10 = 1. Step 2: square 1 = 1. Step 3: 1 - 11 = -10. Step 4: -10 + 4 = -6. Step 5: -6 + 7 = 1. Step 6: 1 + 7 = 8. Answer: 8."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 2790. That answer is wrong. Correct solution: Step 1: 10 + 13 = 23. Step 2: 23 x 2 = 46. Step 3: 46 - 5 = 41. Step 4: 41 + 12 = 53. Step 5: 53 x 5 = 265. Step 6: 265 - 19 = 246. Answer: 246."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 36. That answer is wrong. Correct solution: Step 1: 11 - 17 = -6. Step 2: -6 x 2 = -12. Step 3: -12 + 12 = 0. Step 4: 0 + 5 = 5. Step 5: 5 x 5 = 25. Step 6: 25 + 11 = 36. Answer: 36."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 45. That answer is wrong. Correct solution: Step 1: 9 - 2 = 7. Step 2: 7 x 2 = 14. Step 3: 14 - 7 = 7. Step 4: 7 x 2 = 14. Step 5: 14 + 17 = 31. Answer: 31."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 59. That answer is wrong. Correct solution: Step 1: 8 - 6 = 2. Step 2: square 2 = 4. Step 3: 4 x 4 = 16. Step 4: 16 + 5 = 21. Step 5: double 21 = 42. Step 6: 42 + 17 = 59. Answer: 59."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 4371. That answer is wrong. Correct solution: Step 1: 11 + 13 = 24. Step 2: 24 x 2 = 48. Step 3: 48 + 12 = 60. Step 4: 60 + 6 = 66. Step 5: 66 x 6 = 432. Step 6: 432 + 15 = 447. Answer: 447."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 17405. That answer is wrong. Correct solution: Step 1: 4 - 16 = -12. Step 2: -12 x 2 = -24. Step 3: -24 - 9 = -33. Step 4: -33 x 4 = -132. Step 5: -132 - 19 = -151. Answer: -151."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 68. That answer is wrong. Correct solution: Step 1: 7 x 3 = 21. Step 2: 21 + 6 = 27. Step 3: 27 - 7 = 20. Step 4: 20 + 14 = 34. Step 5: 34 x 2 = 68. Answer: 68."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 55995277. That answer is wrong. Correct solution: Step 1: 10 x 5 = 50. Step 2: square 50 = 2500. Step 3: 2500 x 3 = 7500. Step 4: 7500 - 17 = 7383. Step 5: square 7383 = 54102209. Step 6: 54102209 - 12 = 53991187. Answer: 53991187."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 88. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 41. That answer is wrong. Correct solution: Step 1: 3 - 12 = -9. Step 2: -9 x 2 = -18. Step 3: -18 + 15 = -3. Step 4: -3 + 8 = 5. Step 5: 5 x 2 = 10. Step 6: 10 + 16 = 26. Answer: 26."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 36877. That answer is wrong. Correct solution: Step 1: 4 x 4 = 16. Step 2: 16 x 3 = 48. Step 3: 48 x 2 = 96. Step 4: 96 x 2 = 192. Step 5: 192 + 13 = 195. Answer: 195."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 450. That answer is wrong. Correct solution: Step 1: 3 x 5 = 15. Step 2: square 15 = 225. Step 3: 225 - 17 = 208. Step 4: 208 + 19 = 227. Step 5: double 227 = 454. Step 6: 454 - 4 = 450. Answer: 450."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1420. That answer is wrong. Correct solution: Step 1: 9 x 3 = 27. Step 2: 27 + 17 = 44. Step 3: 44 x 2 = 88. Step 4: 88 x 5 = 440. Step 5: 440 x 2 = 880. Answer: 880."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1305. That answer is wrong. Correct solution: Step 1: 7 + 8 = 15. Step 2: square 15 = 225. Step 3: 225 x 3 = 675. Step 4: 675 - 17 = 658. Step 5: double 658 = 1316. Step 6: 1316 - 11 = 1205. Answer: 1205."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 35710. That answer is wrong. Correct solution: Step 1: 2 x 4 = 8. Step 2: 8 x 3 = 24. Step 3: 24 - 3 = 21. Step 4: 21 x 2 = 42. Step 5: 42 - 11 = 31. Step 6: 31 x 3 = 93. Answer: 93."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1349. That answer is wrong. Correct solution: Step 1: 8 + 9 = 17. Step 2: 17 x 5 = 85. Step 3: 85 x 4 = 340. Step 4: 340 x 2 = 700. Step 5: 700 - 11 = 689. Answer: 689."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 230396. That answer is wrong. Correct solution: Step 1: 12 x 2 = 24. Step 2: 24 x 5 = 120. Step 3: 120 x 2 = 240. Step 4: 240 x 5 = 1200. Step 5: 1200 x 2 = 2400. Step 6: 2400 - 4 = 2396. Answer: 2396."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 30290. That answer is wrong. Correct solution: Step 1: 4 x 2 = 8. Step 2: 8 x 3 = 24. Step 3: 24 - 18 = 6. Step 4: 6 x 3 = 18. Step 5: 18 x 1 = 18. Answer: 18."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 288. That answer is wrong. Correct solution: Step 1: 4 - 2 = 2. Step 2: square 2 = 4. Step 3: 4 - 4 = 0. Step 4: 0 - 12 = -12. Step 5: -12 x 2 = -24. Step 6: -24 x 2 = -48. Answer: -48."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 800. That answer is wrong. Correct solution: Step 1: 11 - 6 = 5. Step 2: 5 x 2 = 10. Step 3: 10 x 5 = 50. Step 4: 50 x 2 = 100. Step 5: 100 x 4 = 400. Answer: 400."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 22519. That answer is wrong. Correct solution: Step 1: 11 + 17 = 28. Step 2: 28 x 2 = 56. Step 3: 56 x 3 = 168. Step 4: 168 - 18 = 140. Step 5: 140 x 1 = 140. Step 6: 140 + 19 = 159. Answer: 159."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 3203. That answer is wrong. Correct solution: Step 1: 4 x 5 = 20. Step 2: square 20 = 400. Step 3: 400 x 4 = 1600. Step 4: 1600 - 2 = 1598. Step 5: double 1598 = 3196. Step 6: 3196 + 7 = 3203. Answer: 3203."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 280. That answer is wrong. Correct solution: Step 1: 6 x 2 = 12. Step 2: 12 - 10 = 2. Step 3: 2 x 2 = 4. Step 4: 4 x 5 = 20. Step 5: 20 x 5 = 100. Answer: 100."
+  }
+ ]
+}

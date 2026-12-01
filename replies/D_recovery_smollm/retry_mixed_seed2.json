@@ -1,0 +1,4813 @@
+{
+ "cond": "retry_mixed",
+ "seed": 2,
+ "steps": 358,
+ "tokens": 400723,
+ "unique_tasks": 2864,
+ "train_s": 2328.3,
+ "peak_gb": 9.26,
+ "last_loss": 0.02012646198272705,
+ "device": "mps",
+ "eval": [
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 12 = -1. Step 2: -1 x 2 = -2. Step 3: -2 x 4 = -8. Answer: -8. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 3 = 15. Step 2: 15 + 12 = 27. Step 3: 27 x 4 = 108. Step 4: 108 - 4 = 104. Step 5: 104 + 13 = 117. Answer: 117. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 11 = -7. Step 2: -7 x 5 = -35. Step 3: -35 - 17 = -52. Step 4: -52 + 14 = -38. Step 5: -38 x 3 = -114. Answer: -114. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 6 = 5. Step 2: 5 - 13 = -8. Step 3: -8 - 14 = -22. Answer: -22. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 19 = -14. Step 2: -14 + 11 = -3. Step 3: -3 - 18 = -21. Answer: -21. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 2 = 22. Step 2: 22 + 10 = 32. Step 3: 32 + 18 = 50. Step 4: 50 + 8 = 58. Step 5: 58 + 18 = 76. Answer: 76. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 9 = -1. Step 2: -1 + 15 = 14. Step 3: 14 - 11 = 3. Step 4: 3 - 17 = -14. Step 5: -14 + 4 = -10. Answer: -10. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 + 16 = 21. Step 2: 21 - 12 = 9. Step 3: 9 - 4 = 5. Step 4: 5 + 4 = 9. Answer: 9. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 - 16 = -6. Step 2: -6 + 14 = 8. Step 3: 8 x 5 = 40. Answer: 40. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 3 = 15. Step 2: 15 - 13 = 2. Step 3: 2 + 16 = 18. Step 4: 18 + 13 = 31. Answer: 31. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 18 = 27. Step 2: 27 x 3 = 81. Step 3: 81 + 15 = 96. Step 4: 96 - 17 = 79. Answer: 79. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 3 = 21. Step 2: 21 x 4 = 84. Step 3: 84 + 19 = 103. Step 4: 103 x 2 = 206. Answer: 206. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 3 = 3. Step 2: 3 x 2 = 6. Step 3: 6 + 10 = 16. Step 4: 16 - 15 = 1. Step 5: 1 x 3 = 3. Answer: 3. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 10 = 1. Step 2: 1 - 7 = -6. Step 3: -6 - 2 = -8. Step 4: -8 x 4 = -32. Step 5: -32 - 10 = -42. Answer: -42. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 4 = 8. Step 2: 8 x 5 = 40. Step 3: 40 x 2 = 80. Step 4: 80 x 4 = 320. Answer: 320. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 4 = 32. Step 2: 32 + 3 = 35. Step 3: 35 + 6 = 41. Answer: 41. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 2 = 6. Step 2: 6 + 19 = 25. Step 3: 25 - 7 = 18. Step 4: 18 x 4 = 72. Answer: 72. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 4 = 12. Step 2: 12 - 9 = 3. Step 3: 3 - 5 = -2. Answer: -2. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 9 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 5 = 180. Step 4: 180 x 5 = 900. Answer: 900. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 9 = -3. Step 2: -3 x 2 = -6. Step 3: -6 + 7 = 1. Answer: 1. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 18 = 28. Step 2: 28 x 3 = 84. Step 3: 84 + 6 = 90. Step 4: 90 + 13 = 103. Answer: 103. That answer is wrong. Correct solution: Step 1: 10 + 18 = 28. Step 2: 28 x 3 = 84. Step 3: 84 + 6 = 90. Step 4: 90 + 13 = 103. Answer: 103."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 - 5 = 4. Step 2: 4 + 16 = 20. Step 3: 20 - 2 = 18. Answer: 18. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 7 = -5. Step 2: -5 + 17 = 12. Step 3: 12 - 4 = 8. Answer: 8. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 + 12 = 15. Step 2: 15 x 3 = 45. Step 3: 45 x 4 = 180. Step 4: 180 x 2 = 360. Answer: 360. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 8 = -1. Step 2: -1 + 4 = 3. Step 3: 3 + 5 = 8. Answer: 8. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 5 = 40. Step 2: 40 - 9 = 31. Step 3: 31 - 13 = 18. Step 4: 18 - 18 = 0. Answer: 0. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 8 = 16. Step 2: 16 - 9 = 7. Step 3: 7 + 6 = 13. Step 4: 13 x 2 = 26. Step 5: 26 - 5 = 21. Answer: 21. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 2 = 8. Step 2: 8 + 19 = 27. Step 3: 27 + 7 = 34. Step 4: 34 - 8 = 26. Answer: 26. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 + 14 = 17. Step 2: 17 + 11 = 28. Step 3: 28 - 5 = 23. Step 4: 23 - 16 = 7. Answer: 7. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 13 = -11. Step 2: -11 - 11 = -22. Step 3: -22 + 8 = -14. Answer: -14. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 10 = 12. Step 2: 12 - 12 = 0. Step 3: 0 + 4 = 4. Step 4: 4 - 18 = -14. Step 5: -14 + 9 = -5. Answer: -5. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 2 = 13. Step 2: 13 x 5 = 65. Step 3: 65 x 4 = 260. Answer: 260. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 2 = 3. Step 2: 3 + 4 = 7. Step 3: 7 x 4 = 28. Answer: 28. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 14 = -3. Step 2: -3 x 4 = -12. Step 3: -12 - 5 = -17. Answer: -17. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 11 = -4. Step 2: -4 + 19 = 15. Step 3: 15 + 2 = 17. Answer: 17. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 4 = 8. Step 2: 8 + 13 = 21. Step 3: 21 - 4 = 17. Step 4: 17 - 10 = 7. Step 5: 7 - 18 = -11. Answer: -11. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 8 = 18. Step 2: 18 - 8 = 10. Step 3: 10 x 5 = 50. Step 4: 50 - 14 = 36. Answer: 36. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 3 = 24. Step 2: 24 x 2 = 48. Step 3: 48 + 6 = 54. Answer: 54. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 3 = 12. Step 2: 12 x 2 = 24. Step 3: 24 x 5 = 120. Step 4: 120 - 3 = 117. Answer: 117. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 15 = -8. Step 2: -8 + 4 = -4. Step 3: -4 - 15 = -19. Step 4: -19 x 3 = -57. Answer: -57. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 + 2 = 5. Step 2: 5 + 12 = 17. Step 3: 17 - 10 = 7. Answer: 7. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 10 = 1. Step 2: 1 + 14 = 15. Step 3: 15 x 4 = 60. Answer: 60. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 8 = -5. Step 2: -5 - 9 = -14. Step 3: -14 - 8 = -22. Step 4: -22 x 4 = -88. Answer: -88. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 5 = 45. Step 2: 45 x 5 = 225. Step 3: 225 + 5 = 229. Step 4: 229 + 13 = 242. Step 5: 242 + 13 = 255. Answer: 255. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 4 = 2. Step 2: 2 x 5 = 10. Step 3: 10 - 19 = -9. Answer: -9. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 2 = 6. Step 2: 6 - 18 = -12. Step 3: -12 + 15 = 3. Step 4: 3 - 18 = -15. Answer: -15. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 14 = 23. Step 2: 23 x 3 = 69. Step 3: 69 - 8 = 61. Step 4: 61 - 19 = 42. Step 5: 42 - 5 = 37. Answer: 37. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 5 = 45. Step 2: 45 + 4 = 49. Step 3: 49 + 5 = 54. Step 4: 54 - 16 = 38. Answer: 38. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 2 = 9. Step 2: 9 - 15 = -6. Step 3: -6 x 4 = -24. Step 4: -24 x 5 = -120. Step 5: -120 x 4 = -480. Answer: -480. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 19 = -17. Step 2: -17 x 5 = -85. Step 3: -85 - 3 = -88. Step 4: -88 + 18 = -70. Answer: -70. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 12 = -10. Step 2: -10 - 2 = -12. Step 3: -12 - 4 = -16. Answer: -16. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 5 = -1. Step 2: -1 + 18 = 17. Step 3: 17 x 5 = 85. Answer: 85. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 3 = 15. Step 2: 15 + 9 = 24. Step 3: 24 - 3 = 21. Answer: 21. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 2 = 8. Step 2: 8 + 13 = 21. Step 3: 21 x 4 = 84. Step 4: 84 + 16 = 100. Step 5: 100 + 6 = 106. Answer: 106. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 6 = 16. Step 2: 16 + 6 = 22. Step 3: 22 + 5 = 27. Step 4: 27 x 4 = 108. Answer: 108. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 3 = 15. Step 2: 15 x 5 = 75. Step 3: 75 + 9 = 84. Step 4: 84 - 5 = 79. Answer: 79. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 2 = 18. Step 2: 18 x 3 = 54. Step 3: 54 - 17 = 37. Step 4: 37 x 4 = 148. Step 5: 148 x 2 = 296. Answer: 296. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 17 = -9. Step 2: -9 x 3 = -27. Step 3: -27 + 3 = -24. Step 4: -24 - 17 = -41. Step 5: -41 + 4 = -37. Answer: -37. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 2 = 18. Step 2: 18 + 2 = 20. Step 3: 20 x 2 = 40. Answer: 40. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 - 2 = 10. Step 2: 10 x 4 = 40. Step 3: 40 - 8 = 32. Answer: 32. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 5 = 6. Step 2: 6 x 3 = 18. Step 3: 18 + 16 = 34. Answer: 34. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 4 = 11. Step 2: 11 + 4 = 15. Step 3: 15 x 5 = 75. Answer: 75. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 13 = -7. Step 2: -7 x 3 = -21. Step 3: -21 - 2 = -23. Answer: -23. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 3 = 14. Step 2: 14 - 17 = -3. Step 3: -3 - 5 = -8. Step 4: -8 + 8 = 0. Step 5: 0 x 4 = 0. Answer: 0. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 5 = 40. Step 2: 40 x 3 = 120. Step 3: 120 x 3 = 360. Step 4: 360 - 3 = 357. Answer: 357. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 10 = 12. Step 2: 12 + 19 = 31. Step 3: 31 - 6 = 25. Answer: 25. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 12 = 19. Step 2: 19 x 3 = 57. Step 3: 57 + 8 = 65. Step 4: 65 x 5 = 325. Step 5: 325 x 3 = 975. Answer: 975. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 3 = 21. Step 2: 21 + 9 = 30. Step 3: 30 x 5 = 150. Answer: 150. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 + 15 = 27. Step 2: 27 - 8 = 19. Step 3: 19 x 5 = 95. Step 4: 95 + 6 = 101. Step 5: 101 - 13 = 88. Answer: 88. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 4 = 20. Step 2: 20 x 5 = 100. Step 3: 100 + 5 = 105. Step 4: 105 + 8 = 113. Answer: 113. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 2 = 10. Step 2: 10 + 9 = 19. Step 3: 19 + 10 = 29. Answer: 29. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 10 = -6. Step 2: -6 x 2 = -12. Step 3: -12 - 3 = -15. Answer: -15. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 2 = 12. Step 2: 12 + 5 = 17. Step 3: 17 - 8 = 9. Step 4: 9 + 15 = 24. Step 5: 24 - 2 = 22. Answer: 22. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 - 10 = 0. Step 2: 0 - 3 = -3. Step 3: -3 - 9 = -12. Answer: -12. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 2 = 1. Step 2: 1 x 2 = 2. Step 3: 2 - 9 = -7. Answer: -7. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 7 = 14. Step 2: 14 x 4 = 56. Step 3: 56 x 3 = 168. Answer: 168. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 2 = 6. Step 2: 6 x 2 = 12. Step 3: 12 - 13 = -1. Step 4: -1 x 3 = -3. Answer: -3. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 3 = 18. Step 2: 18 + 10 = 28. Step 3: 28 - 11 = 17. Answer: 17. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 3 = 27. Step 2: 27 - 7 = 20. Step 3: 20 + 11 = 31. Step 4: 31 - 14 = 17. Answer: 17. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 17 = 25. Step 2: 25 + 5 = 30. Step 3: 30 - 7 = 23. Answer: 23. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 2 = 14. Step 2: 14 + 16 = 30. Step 3: 30 - 7 = 23. Answer: 23. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 2 = 8. Step 2: 8 - 9 = -1. Step 3: -1 x 3 = -3. Step 4: -3 x 2 = -6. Answer: -6. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 10 = 19. Step 2: 19 x 3 = 57. Step 3: 57 - 15 = 42. Step 4: 42 + 18 = 60. Step 5: 60 + 18 = 78. Answer: 78. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 11 = -7. Step 2: -7 - 19 = -26. Step 3: -26 + 13 = -13. Step 4: -13 x 4 = -52. Step 5: -52 - 9 = -61. Answer: -61. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 5 = 50. Step 2: 50 - 7 = 43. Step 3: 43 + 17 = 60. Step 4: 60 - 5 = 55. Answer: 55. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 4 = 16. Step 2: 16 x 3 = 48. Step 3: 48 + 11 = 59. Step 4: 59 x 3 = 167. Step 5: 167 - 19 = 148. Answer: 148. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 + 6 = 11. Step 2: 11 x 5 = 55. Step 3: 55 + 10 = 65. Answer: 65. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 - 19 = -9. Step 2: -9 - 17 = -26. Step 3: -26 x 4 = -104. Step 4: -104 + 12 = -92. Answer: -92. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 3 = 33. Step 2: 33 - 9 = 24. Step 3: 24 + 18 = 42. Answer: 42. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 3 = 30. Step 2: 30 x 5 = 150. Step 3: 150 - 10 = 140. Answer: 140. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 11 = 15. Step 2: 15 x 2 = 30. Step 3: 30 - 13 = 17. Answer: 17. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 19 = -15. Step 2: -15 - 4 = -19. Step 3: -19 - 17 = -36. Step 4: -36 x 4 = -144. Step 5: -144 x 4 = -568. Answer: -568. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 5 = 25. Step 2: 25 + 9 = 34. Step 3: 34 x 5 = 170. Answer: 170. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 3 = 21. Step 2: 21 x 5 = 105. Step 3: 105 x 5 = 525. Step 4: 525 x 4 = 2010. Step 5: 2010 x 3 = 6030. Answer: 6030. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 + 19 = 31. Step 2: 31 x 2 = 62. Step 3: 62 - 2 = 60. Step 4: 60 x 5 = 300. Answer: 300. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 4 = 10. Step 2: 10 x 4 = 40. Step 3: 40 + 6 = 46. Answer: 46. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 5 = 7. Step 2: 7 x 4 = 28. Step 3: 28 + 16 = 44. Answer: 44. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 5 = 45. Step 2: 45 x 5 = 225. Step 3: 225 + 2 = 227. Step 4: 227 x 4 = 898. Answer: 898. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 3 = 24. Step 2: 24 x 4 = 96. Step 3: 96 - 2 = 94. Step 4: 94 - 3 = 91. Answer: 91. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 19 = 30. Step 2: 30 x 4 = 120. Step 3: 120 + 9 = 129. Answer: 129. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 2 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 2 = 72. Step 4: 72 x 5 = 360. Step 5: 360 x 2 = 720. Answer: 720. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 17 = -11. Step 2: -11 x -11 = 121. Step 3: 121 + 10 = 131. Step 4: 131 + 9 = 140. Step 5: 140 x 2 = 280. Answer: 280. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 4 = 24. Step 2: 24 x 5 = 120. Step 3: 120 + 2 = 122. Step 4: 122 x 5 = 610. Step 5: 610 + 4 = 614. Answer: 614. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 6 = 12. Step 2: 12 x 2 = 24. Step 3: 24 x 5 = 120. Step 4: 120 + 6 = 126. Step 5: 126 + 16 = 142. Answer: 142. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 2 = 5. Step 2: 5 x 2 = 10. Step 3: 10 x 3 = 30. Step 4: 30 - 2 = 28. Step 5: 28 x 3 = 84. Step 6: 84 - 17 = 67. Answer: 67. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 14 = -8. Step 2: -8 x 2 = -16. Step 3: -16 + 12 = -4. Step 4: -4 x 5 = -20. Step 5: -20 - 6 = -26. Answer: -26. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 4 = 32. Step 2: 32 x 2 = 64. Step 3: 64 x 5 = 320. Step 4: 320 x 3 = 960. Step 5: 960 x 4 = 3840. Answer: 3840. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 5 = 60. Step 2: 60 x 2 = 120. Step 3: 120 + 2 = 122. Step 4: 122 - 16 = 106. Step 5: 106 x 2 = 212. Step 6: 212 - 19 = 193. Answer: 193. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 - 17 = -8. Step 2: -8 x 2 = -16. Step 3: -16 + 5 = -11. Step 4: -11 x 2 = -22. Step 5: -22 x 3 = -66. Answer: -66. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 9 = -4. Step 2: -4 x -4 = 16. Step 3: 16 - 6 = 10. Step 4: 10 x 10 = 100. Step 5: 100 + 12 = 112. Answer: 112. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 2 = 13. Step 2: 13 x 2 = 26. Step 3: 26 - 17 = 9. Step 4: 9 x 9 = 81. Step 5: 81 + 3 = 84. Answer: 84. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 11 = 21. Step 2: 21 x 2 = 42. Step 3: 42 + 4 = 46. Step 4: 46 - 6 = 40. Step 5: 40 x 5 = 200. Answer: 200. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 19 = -14. Step 2: -14 x 2 = -28. Step 3: -28 x 2 = -56. Step 4: -56 + 17 = -39. Step 5: -39 x 3 = -127. Step 6: -127 x 3 = -371. Answer: -371. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 9 = -2. Step 2: -2 x -2 = 4. Step 3: 4 x 3 = 12. Step 4: 12 + 7 = 19. Step 5: 19 x 5 = 95. Answer: 95. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 3 = 15. Step 2: 15 x 3 = 45. Step 3: 45 + 9 = 54. Step 4: 54 - 3 = 51. Step 5: 51 x 4 = 204. Answer: 204. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 12 = 19. Step 2: 19 x 2 = 38. Step 3: 38 x 4 = 152. Step 4: 152 x 5 = 765. Step 5: 765 x 2 = 1510. Answer: 1510. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 9 = -5. Step 2: -5 x -5 = 25. Step 3: 25 + 18 = 43. Step 4: 43 x 2 = 86. Step 5: 86 x 2 = 172. Answer: 172. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 10 = 19. Step 2: 19 x 10 = 190. Step 3: 190 + 2 = 192. Step 4: 192 x 3 = 576. Step 5: 576 + 14 = 580. Answer: 580. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 2 = 4. Step 2: 4 x 2 = 8. Step 3: 8 + 6 = 14. Step 4: 14 x 2 = 28. Step 5: 28 - 2 = 26. Answer: 26. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 3 = 36. Step 2: 36 x 3 = 108. Step 3: 108 + 2 = 110. Step 4: 110 x 2 = 220. Step 5: 220 x 2 = 440. Answer: 440. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 13 = -7. Step 2: -7 x -7 = 49. Step 3: 49 + 9 = 58. Step 4: 58 - 5 = 53. Step 5: 53 x 2 = 106. Answer: 106. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 4 = 12. Step 2: 12 x 2 = 24. Step 3: 24 - 2 = 22. Step 4: 22 + 4 = 26. Step 5: 26 x 2 = 52. Step 6: 52 + 11 = 63. Answer: 63. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 15 = -10. Step 2: -10 x 2 = -20. Step 3: -20 + 14 = -6. Step 4: -6 x 5 = -30. Step 5: -30 x 5 = -150. Answer: -150. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 19 = 26. Step 2: 26 x 2 = 52. Step 3: 52 x 2 = 104. Step 4: 104 + 9 = 113. Step 5: 113 - 18 = 95. Answer: 95. That answer is wrong. Correct solution: Step 1: 7 + 19 = 26. Step 2: 26 x 2 = 52. Step 3: 52 x 2 = 104. Step 4: 104 + 9 = 113. Step 5: 113 - 18 = 95. Answer: 95."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 2 = 4. Step 2: 4 x 4 = 16. Step 3: 16 + 18 = 34. Step 4: 34 x 4 = 136. Step 5: 136 + 5 = 141. Answer: 141. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 15 = 19. Step 2: 19 x 19 = 361. Step 3: 361 + 14 = 375. Step 4: 375 - 18 = 357. Step 5: 357 x 2 = 714. Answer: 714. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 15 = 22. Step 2: 22 x 2 = 44. Step 3: 44 - 11 = 33. Step 4: 33 - 6 = 27. Step 5: 27 x 2 = 54. Step 6: 54 - 9 = 45. Answer: 45. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 10 = 12. Step 2: 12 x 12 = 144. Step 3: 144 - 13 = 131. Step 4: 131 + 10 = 141. Step 5: 141 x 2 = 282. Step 6: 282 - 17 = 265. Answer: 265. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 5 = 45. Step 2: 45 x 2 = 90. Step 3: 90 x 3 = 270. Step 4: 270 - 13 = 257. Step 5: 257 x 3 = 771. Step 6: 771 - 13 = 758. Answer: 758. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 3 = 7. Step 2: 7 x 7 = 49. Step 3: 49 + 4 = 53. Step 4: 53 + 15 = 68. Step 5: 68 x 68 = 4536. Step 6: 4536 + 17 = 4653. Answer: 4653. That answer is wrong. Correct solution: Step 1: 4 + 3 = 7. Step 2: 7 x 7 = 49. Step 3: 49 + 4 = 53. Step 4: 53 + 15 = 68. Step 5: 68 x 68 = 4532. Step 6: 4532 + 1"
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 16 = -14. Step 2: -14 x 2 = -28. Step 3: -28 x 5 = -140. Step 4: -140 + 13 = -127. Step 5: -127 x 2 = -254. Answer: -254. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 16 = 22. Step 2: 22 x 2 = 44. Step 3: 44 + 15 = 59. Step 4: 59 x 2 = 118. Step 5: 118 x 4 = 468. Answer: 468. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 5 = 60. Step 2: 60 x 6 = 360. Step 3: 360 + 11 = 371. Step 4: 371 x 2 = 742. Step 5: 742 x 2 = 1484. Answer: 1484. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 6 = 14. Step 2: 14 x 5 = 70. Step 3: 70 x 5 = 350. Step 4: 350 + 12 = 362. Step 5: 362 x 4 = 1468. Answer: 1468. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 4 = 44. Step 2: 44 x 4 = 176. Step 3: 176 + 17 = 193. Step 4: 193 - 3 = 180. Step 5: 180 x 180 = 32400. Answer: 32400. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 - 9 = 3. Step 2: 3 x 2 = 6. Step 3: 6 + 18 = 24. Step 4: 24 - 7 = 17. Step 5: 17 + 16 = 33. Answer: 33. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 5 = 55. Step 2: 55 x 5 = 272. Step 3: 272 - 14 = 258. Step 4: 258 x 5 = 1274. Step 5: 1274 x 5 = 6380. Answer: 6380. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 18 = 24. Step 2: 24 x 24 = 576. Step 3: 576 + 5 = 581. Step 4: 581 + 10 = 591. Step 5: 591 x 2 = 1182. Step 6: 1182 - 12 = 1169. Answer: 1169. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 2 = 6. Step 2: 6 x 6 = 36. Step 3: 36 + 2 = 38. Step 4: 38 + 3 = 41. Step 5: 41 x 41 = 1641. Answer: 1641. That answer is wrong. Correct solution: Step 1: 3 x 2 = 6. Step 2: 6 x 6 = 36. Step 3: 36 + 2 = 38. Step 4: 38 + 3 = 41. Step 5: 41 x 41 = 1641. Answer: 1641."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 12 = 20. Step 2: 20 x 20 = 400. Step 3: 400 + 3 = 403. Step 4: 403 + 3 = 406. Step 5: 406 x 2 = 812. Step 6: 812 + 17 = 829. Answer: 829. That answer is wrong. Correct solution: Step 1: 8 + 12 = 20. Step 2: 20 x 20 = 400. Step 3: 400 + 3 = 403. Step 4: 403 + 3 = 406. Step 5: 406 x 2 = 812. Step"
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 2 = 5. Step 2: 5 x 2 = 10. Step 3: 10 + 18 = 28. Step 4: 28 + 12 = 40. Step 5: 40 x 4 = 160. Step 6: 160 - 6 = 154. Answer: 154. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 2 = 20. Step 2: 20 x 2 = 40. Step 3: 40 x 3 = 120. Step 4: 120 - 13 = 107. Step 5: 107 x 2 = 214. Step 6: 214 + 3 = 217. Answer: 217. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 19 = 23. Step 2: 23 x 23 = 529. Step 3: 529 + 17 = 546. Step 4: 546 x 5 = 2720. Step 5: 2720 x 5 = 13600. Answer: 13600. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 17 = -10. Step 2: -10 x -10 = 100. Step 3: 100 x 5 = 500. Step 4: 500 - 19 = 481. Step 5: 481 x 481 = 220,994. Answer: 220,994. That answer is wrong. Correct solution: Step 1: 7 - 17 = -10. Step 2: -10 x -10 = 100. Step 3: 100 x 5 = 500. Step 4: 500 - 19 = 481. Step 5: 481 x 481 = 230,116. Answer"
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 5 = 40. Step 2: 40 x 4 = 160. Step 3: 160 - 18 = 142. Step 4: 142 x 3 = 426. Step 5: 426 + 18 = 444. Answer: 444. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 17 = 24. Step 2: 24 x 4 = 96. Step 3: 96 x 2 = 192. Step 4: 192 x 2 = 384. Step 5: 384 + 14 = 408. Answer: 408. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 2 = 20. Step 2: 20 x 2 = 40. Step 3: 40 x 2 = 80. Step 4: 80 + 16 = 96. Step 5: 96 x 5 = 480. Answer: 480. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 8 = 14. Step 2: 14 x 14 = 196. Step 3: 196 + 13 = 219. Step 4: 219 x 2 = 438. Step 5: 438 - 19 = 429. Answer: 429. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 11 = 20. Step 2: 20 x 2 = 40. Step 3: 40 - 6 = 34. Step 4: 34 - 13 = 21. Step 5: 21 x 2 = 42. Step 6: 42 + 9 = 51. Answer: 51. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 + 2 = 7. Step 2: 7 x 7 = 49. Step 3: 49 - 12 = 37. Step 4: 37 + 19 = 56. Step 5: 56 x 3 = 168. Answer: 168. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 10 = 20. Step 2: 20 x 4 = 80. Step 3: 80 x 4 = 320. Step 4: 320 - 17 = 303. Step 5: 303 x 3 = 909. Answer: 909. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 - 19 = -7. Step 2: -7 x -7 = 49. Step 3: 49 - 17 = 32. Step 4: 32 - 5 = 27. Step 5: 27 x 2 = 54. Answer: 54. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 9 = -2. Step 2: -2 x 2 = -4. Step 3: -4 - 19 = -23. Step 4: -23 - 14 = -37. Step 5: -37 x 2 = -74. Answer: -74. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 19 = 25. Step 2: 25 x 25 = 625. Step 3: 625 + 17 = 642. Step 4: 642 x 3 = 1926. Step 5: 1926 + 18 = 1944. Answer: 1944. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 17 = -14. Step 2: -14 x -14 = 196. Step 3: 196 - 14 = 182. Step 4: 182 - 8 = 174. Step 5: 174 x 4 = 708. Answer: 708. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 2 = 16. Step 2: 16 x 2 = 32. Step 3: 32 + 8 = 40. Step 4: 40 x 3 = 120. Step 5: 120 + 10 = 130. Answer: 130. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 2 = 12. Step 2: 12 x 2 = 24. Step 3: 24 x 5 = 120. Step 4: 120 - 14 = 106. Step 5: 106 x 5 = 530. Step 6: 530 + 18 = 548. Answer: 548. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 15 = 19. Step 2: 19 x 19 = 361. Step 3: 361 + 2 = 363. Step 4: 363 x 2 = 726. Step 5: 726 + 11 = 737. Answer: 737. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 - 15 = -5. Step 2: -5 x -5 = 25. Step 3: 25 + 10 = 35. Step 4: 35 x 4 = 140. Step 5: 140 - 3 = 137. Answer: 137. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 5 = 40. Step 2: 40 x 4 = 160. Step 3: 160 + 17 = 177. Step 4: 177 - 13 = 164. Step 5: 164 x 4 = 656. Answer: 656. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 + 6 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 5 = 180. Step 4: 180 x 2 = 360. Step 5: 360 - 7 = 353. Answer: 353. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 2 = 8. Step 2: 8 x 2 = 16. Step 3: 16 x 5 = 80. Step 4: 80 - 4 = 76. Step 5: 76 x 2 = 152. Step 6: 152 - 17 = 135. Answer: 135. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 2 = 14. Step 2: 14 x 2 = 28. Step 3: 28 x 2 = 56. Step 4: 56 x 2 = 112. Step 5: 112 + 18 = 120. Answer: 120. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 2 = 6. Step 2: 6 x 6 = 36. Step 3: 36 - 15 = 21. Step 4: 21 - 5 = 16. Step 5: 16 x 16 = 256. Step 6: 256 - 14 = 242. Answer: 242. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 13 = 22. Step 2: 22 x 2 = 44. Step 3: 44 + 5 = 49. Step 4: 49 + 2 = 51. Step 5: 51 x 2 = 102. Step 6: 102 + 2 = 104. Answer: 104. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 8 = 0. Step 2: 0 x 0 = 0. Step 3: 0 + 2 = 2. Step 4: 2 x 4 = 8. Step 5: 8 + 17 = 25. Answer: 25. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 - 9 = 0. Step 2: 0 x 2 = 0. Step 3: 0 + 17 = 17. Step 4: 17 - 16 = 1. Step 5: 1 x 2 = 2. Step 6: 2 + 5 = 7. Answer: 7. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 - 13 = -4. Step 2: -4 x 2 = -8. Step 3: -8 - 2 = -10. Step 4: -10 x 3 = -30. Step 5: -30 + 16 = -14. Answer: -14. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 18 = -15. Step 2: -15 x 2 = -30. Step 3: -30 x 2 = -60. Step 4: -60 + 2 = -58. Step 5: -58 x 4 = -232. Answer: -232. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 - 3 = 7. Step 2: 7 x 7 = 49. Step 3: 49 - 9 = 40. Step 4: 40 - 9 = 31. Step 5: 31 x 31 = 933. Step 6: 933 - 7 = 926. Answer: 926. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 4 = 8. Step 2: 8 x 8 = 64. Step 3: 64 - 7 = 57. Step 4: 57 - 14 = 43. Step 5: 43 x 2 = 86. Answer: 86. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 13 = 22. Step 2: 22 x 2 = 44. Step 3: 44 - 9 = 35. Step 4: 35 x 3 = 105. Step 5: 105 - 17 = 88. Answer: 88. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 8 = 0. Step 2: 0 x 2 = 0. Step 3: 0 x 3 = 0. Step 4: 0 x 3 = 0. Step 5: 0 x 3 = 0. Step 6: 0 - 3 = -3. Answer: -3. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 + 9 = 12. Step 2: 12 x 2 = 24. Step 3: 24 - 7 = 17. Step 4: 17 + 6 = 23. Step 5: 23 x 2 = 46. Step 6: 46 + 16 = 62. Answer: 62. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 7 = 17. Step 2: 17 x 2 = 34. Step 3: 34 x 2 = 68. Step 4: 68 x 4 = 272. Step 5: 272 - 8 = 264. Answer: 264. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 3 = 21. Step 2: 21 x 21 = 441. Step 3: 441 + 14 = 455. Step 4: 455 x 3 = 1375. Step 5: 1375 + 18 = 1493. Answer: 1493. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 10 = 1. Step 2: 1 x 1 = 1. Step 3: 1 x 1 = 1. Step 4: 1 x 4 = 4. Step 5: 4 + 7 = 11. Step 6: 11 x 11 = 121. Answer: 121. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 13 = 23. Step 2: 23 x 2 = 46. Step 3: 46 - 5 = 41. Step 4: 41 x 4 = 164. Step 5: 164 - 19 = 145. Answer: 145. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 17 = -6. Step 2: -6 x 2 = -12. Step 3: -12 + 12 = 0. Step 4: 0 + 5 = 5. Step 5: 5 x 5 = 25. Step 6: 25 + 11 = 36. Answer: 36. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 - 2 = 7. Step 2: 7 x 2 = 14. Step 3: 14 - 7 = 7. Step 4: 7 x 2 = 14. Step 5: 14 + 17 = 31. Answer: 31. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 6 = 2. Step 2: 2 x 4 = 8. Step 3: 8 x 4 = 32. Step 4: 32 + 5 = 37. Step 5: 37 x 2 = 74. Step 6: 74 + 17 = 91. Answer: 91. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 13 = 24. Step 2: 24 x 2 = 48. Step 3: 48 + 12 = 60. Step 4: 60 + 6 = 66. Step 5: 66 x 6 = 416. Step 6: 416 + 15 = 431. Answer: 431. That answer is wrong. Correct solution: Step 1: 11 + 13 = 24. Step 2: 24 x 2 = 48. Step 3: 48 + 12 = 60. Step 4: 60 + 6 = 66. Step 5: 66 x 6 = 416. Step 6: 416 + 1"
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 16 = -12. Step 2: -12 x 2 = -24. Step 3: -24 - 9 = -33. Step 4: -33 x 4 = -132. Step 5: -132 - 19 = -151. Answer: -151. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 3 = 21. Step 2: 21 x 2 = 42. Step 3: 42 + 6 = 48. Step 4: 48 - 7 = 41. Step 5: 41 x 2 = 82. Step 6: 82 - 14 = 68. Answer: 68. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 5 = 50. Step 2: 50 x 5 = 250. Step 3: 250 x 3 = 750. Step 4: 750 - 17 = 733. Step 5: 733 x 3 = 2109. Step 6: 2109 - 12 = 2007. Answer: 2007. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 + 8 = 20. Step 2: 20 x 2 = 40. Step 3: 40 + 10 = 50. Step 4: 50 - 8 = 42. Step 5: 42 x 2 = 84. Step 6: 84 + 4 = 88. Answer: 88. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 12 = -9. Step 2: -9 x 2 = -18. Step 3: -18 + 15 = -3. Step 4: -3 + 8 = 5. Step 5: 5 x 5 = 25. Step 6: 25 + 16 = 41. Answer: 41. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 4 = 16. Step 2: 16 x 2 = 32. Step 3: 32 x 3 = 96. Step 4: 96 x 2 = 192. Step 5: 192 + 13 = 195. Answer: 195. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 5 = 15. Step 2: 15 x 15 = 225. Step 3: 225 - 17 = 208. Step 4: 208 + 19 = 227. Step 5: 227 x 2 = 454. Step 6: 454 - 4 = 450. Answer: 450. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 3 = 27. Step 2: 27 x 2 = 54. Step 3: 54 + 17 = 71. Step 4: 71 x 2 = 142. Step 5: 142 x 5 = 710. Answer: 710. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 8 = 15. Step 2: 15 x 3 = 45. Step 3: 45 x 3 = 135. Step 4: 135 - 17 = 118. Step 5: 118 x 2 = 236. Step 6: 236 - 111 = 125. Answer: 125. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 4 = 8. Step 2: 8 x 4 = 32. Step 3: 32 x 3 = 96. Step 4: 96 - 3 = 93. Step 5: 93 x 3 = 279. Step 6: 279 - 11 = 268. Answer: 268. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 9 = 17. Step 2: 17 x 2 = 34. Step 3: 34 x 5 = 170. Step 4: 170 x 4 = 680. Step 5: 680 - 11 = 669. Answer: 669. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 2 = 24. Step 2: 24 x 2 = 48. Step 3: 48 x 5 = 240. Step 4: 240 x 2 = 480. Step 5: 480 x 2 = 960. Answer: 960. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 2 = 8. Step 2: 8 x 2 = 16. Step 3: 16 x 3 = 48. Step 4: 48 - 18 = 30. Step 5: 30 x 3 = 90. Step 6: 90 + 14 = 104. Answer: 104. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 2 = 2. Step 2: 2 x 2 = 4. Step 3: 4 - 4 = 0. Step 4: 0 x 2 = 0. Step 5: 0 x 2 = 0. Answer: 0. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 6 = 5. Step 2: 5 x 2 = 10. Step 3: 10 x 2 = 20. Step 4: 20 x 5 = 100. Step 5: 100 x 4 = 400. Answer: 400. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 17 = 28. Step 2: 28 x 2 = 56. Step 3: 56 x 3 = 168. Step 4: 168 - 18 = 150. Step 5: 150 x 3 = 450. Step 6: 450 + 19 = 469. Answer: 469. That answer is wrong. Correct solution: Step 1: 11 + 17 = 28. Step 2: 28 x 2 = 56. Step 3: 56 x 3 = 168. Step 4: 168 - 18 = 150. Step 5: 150 x 3 = 450. Step 6"
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 5 = 20. Step 2: 20 x 2 = 40. Step 3: 40 x 4 = 160. Step 4: 160 - 2 = 158. Step 5: 158 x 2 = 316. Step 6: 316 + 7 = 323. Answer: 323. That answer is right."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 2 = 12. Step 2: 12 x 2 = 24. Step 3: 24 - 10 = 14. Step 4: 14 x 2 = 28. Step 5: 28 x 2 = 56. Answer: 56. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -16. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 116. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -105. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -23. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -19. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 74. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -12. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 11. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 43. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 28. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 88. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 214. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -3. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -45. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 312. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 39. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 64. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -5. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1050. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 3. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 102. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 17. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 10. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 361. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 11. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -2. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 23. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 23. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 10. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -13. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -2. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 262. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 30. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -16. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 15. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -13. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 31. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 53. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 147. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -63. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 5. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 52. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -96. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 266. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -10. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -17. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 34. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 39. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -481. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -60. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -13. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 75. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 24. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 107. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 120. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 74. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 280. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -34. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 34. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 31. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 37. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 72. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -21. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -8. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 360. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 26. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 930. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 135. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 86. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 112. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 27. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -18. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 24. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -10. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -6. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 171. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 6. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 20. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 14. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 21. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 22. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -12. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 76. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -49. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 58. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 167. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 66. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -93. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 41. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 155. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 16. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -560. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 167. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 6303. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 330. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 34. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 46. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 912. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 99. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "in",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 126. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 3450. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 548. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 8294404. That answer is wrong. Correct solution: Step 1: 6 x 4 = 24. Step 2: 24 x 5 = 120. Step 3: 120 x 5 = 600. Step 4: 600 + 2 = 602. Step 5: 602 x 2 = 1204. Step 6: 1204 + 4 = 1208. Answer: 1208."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 264. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 769. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -26. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 3459600. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 10797. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 786. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 13. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 104979. That answer is wrong. Correct solution: Step 1: 11 + 2 = 13. Step 2: 13 x 2 = 26. Step 3: 26 x 2 = 52. Step 4: 52 - 17 = 35. Step 5: 35 x 3 = 105. Step 6: 105 + 3 = 108. Answer: 108."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 4400. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 4557. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 187. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1840. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1125000. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 348. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1183758. That answer is wrong. Correct solution: Step 1: 9 + 10 = 19. Step 2: 19 x 19 = 361. Step 3: 361 + 2 = 363. Step 4: 363 x 3 = 1089. Step 5: 1089 + 14 = 1103. Answer: 1103."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1679. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 13478430. That answer is wrong. Correct solution: Step 1: 12 x 3 = 36. Step 2: 36 x 3 = 108. Step 3: 108 + 2 = 110. Step 4: 110 x 2 = 220. Step 5: 220 x 2 = 440. Answer: 440."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 208. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 587. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 6125. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 13438. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 15381. That answer is wrong. Correct solution: Step 1: 2 + 2 = 4. Step 2: 4 x 4 = 16. Step 3: 16 + 18 = 34. Step 4: 34 x 4 = 136. Step 5: 136 + 5 = 141. Answer: 141."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1432. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 567. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 261. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 64503. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 4242. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -488. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 948. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 104256800. That answer is wrong. Correct solution: Step 1: 12 x 5 = 60. Step 2: square 60 = 3600. Step 3: 3600 + 11 = 3711. Step 4: 3711 x 2 = 7422. Step 5: 7422 x 2 = 14844. Answer: 14844."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 4016016. That answer is wrong. Correct solution: Step 1: 8 + 6 = 14. Step 2: 14 x 6 = 84. Step 3: 84 x 5 = 420. Step 4: 420 + 12 = 432. Step 5: 432 x 4 = 1728. Step 6: 1728 x 4 = 7052. Answer: 7052."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 3806413. That answer is wrong. Correct solution: Step 1: 11 x 4 = 44. Step 2: 44 x 4 = 176. Step 3: 176 + 17 = 193. Step 4: 193 - 3 = 189. Step 5: 189 x 189 = 349961. Step 6: 349961 + 12 = 350003. Answer: 350003."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 49. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 226653035. That answer is wrong. Correct solution: Step 1: 11 x 5 = 55. Step 2: square 55 = 3025. Step 3: 3025 - 14 = 2911. Step 4: 2911 x 5 = 14555. Step 5: 14555 x 5 = 72275. Step 6: 72275 + 12 = 72387. Answer: 72387."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1164. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1670. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 825. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1591. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 223. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1596120. That answer is wrong. Correct solution: Step 1: 4 + 19 = 23. Step 2: 23 x 23 = 529. Step 3: 529 + 17 = 546. Step 4: 546 + 19 = 565. Step 5: 565 x 5 = 2825. Step 6: 2825 x 5 = 14125. Answer: 14125."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 343415. That answer is wrong. Correct solution: Step 1: 7 - 17 = -10. Step 2: square -10 = 100. Step 3: 100 x 5 = 500. Step 4: 500 - 19 = 481. Step 5: square 481 = 22041. Step 6: 22041 + 19 = 22150. Answer: 22150."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 9509. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 144414. That answer is wrong. Correct solution: Step 1: 7 + 17 = 24. Step 2: 24 x 4 = 96. Step 3: 96 x 2 = 192. Step 4: 192 x 2 = 384. Step 5: 384 x 2 = 768. Step 6: 768 + 14 = 782. Answer: 782."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 950. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 169725. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 49. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 10092. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 876. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 64. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -160. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 3674907. That answer is wrong. Correct solution: Step 1: 6 + 19 = 25. Step 2: 25 x 25 = 625. Step 3: 625 + 17 = 642. Step 4: 642 x 3 = 1926. Step 5: 1926 x 18 = 32896. Step 6: 32896 + 18 = 33004. Answer: 33004."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1395. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 256. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 498452. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1462. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 20446. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 7540516. That answer is wrong. Correct solution: Step 1: 8 x 5 = 40. Step 2: 40 x 4 = 160. Step 3: 160 + 17 = 177. Step 4: 177 - 13 = 164. Step 5: 164 x 4 = 656. Step 6: 656 x 4 = 2612. Answer: 2612."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 10432893. That answer is wrong. Correct solution: Step 1: 12 + 6 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 5 = 180. Step 4: 180 x 2 = 360. Step 5: 360 - 7 = 353. Answer: 353."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 613. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1578. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 3707. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 108. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 84. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -1. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -20. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -528. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 51. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 176. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 2575. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: -6. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 641. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 82936. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1855062. That answer is wrong. Correct solution: Step 1: 7 x 3 = 21. Step 2: 21 x 21 = 441. Step 3: 441 + 14 = 455. Step 4: 455 x 3 = 1365. Step 5: 1365 x 3 = 4005. Step 6: 4005 + 18 = 4013. Answer: 4013."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 42. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 2791. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 34. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 42. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 99. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 4111. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 15357. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 70. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 55950388. That answer is wrong. Correct solution: Step 1: 10 x 5 = 50. Step 2: 50 x 3 = 150. Step 3: 150 x 3 = 450. Step 4: 450 - 17 = 433. Step 5: 433 x 3 = 1309. Step 6: 1309 - 12 = 1297. Answer: 1297."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 82. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 40. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 36875. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 456. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1380. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1311. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 34585. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 1352. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 226572. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 79538. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 162. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 880. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 22517. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 3209. That answer is right."
+  },
+  {
+   "mode": "recover",
+   "family": "held",
+   "correct": 0,
+   "identify": 0,
+   "claims_error": null,
+   "text": " Answer: 220. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -8. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 117. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -114. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -22. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -21. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 76. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -10. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 9. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 40. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 31. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 79. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 206. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 3. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -42. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 320. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 41. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 72. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -2. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 900. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 1. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 103. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 18. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 8. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 360. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 8. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 0. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 21. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 26. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 7. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -14. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -5. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 260. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 28. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -17. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 17. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -11. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 36. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 54. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 117. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -57. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 7. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 60. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -88. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 256. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -9. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -15. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 37. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 38. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -480. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -70. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -16. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 85. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 21. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 106. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 108. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 79. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 296. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -37. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 40. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 32. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 34. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 75. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -23. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 0. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 357. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 25. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 975. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 150. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 88. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 113. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 29. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -15. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 22. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -12. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -7. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 168. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -3. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 17. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 17. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 23. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 23. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -6. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 78. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -61. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 55. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 158. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 65. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -92. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 42. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 140. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 17. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -576. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 170. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 6300. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 300. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 46. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 44. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 908. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 91. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "in",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 129. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 3600. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 560. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 8305928. That answer is wrong. Correct solution: Step 1: 6 x 4 = 24. Step 2: 24 x 5 = 120. Step 3: 120 x 5 = 600. Step 4: 600 + 2 = 602. Step 5: 602 x 2 = 1204. Step 6: 1204 + 4 = 1208. Answer: 1208."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 268. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 767. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -46. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 3686400. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 11217. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 798. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 16. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 103044. That answer is wrong. Correct solution: Step 1: 11 + 2 = 13. Step 2: 13 x 2 = 26. Step 3: 26 x 2 = 52. Step 4: 52 - 17 = 35. Step 5: 35 x 3 = 105. Step 6: 105 + 3 = 108. Answer: 108."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 4390. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 4563. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 190. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 1848. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 1155200. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 344. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1185935. That answer is wrong. Correct solution: Step 1: 9 + 10 = 19. Step 2: 19 x 19 = 361. Step 3: 361 + 2 = 363. Step 4: 363 x 3 = 1089. Step 5: 1089 + 14 = 1103. Answer: 1103."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 1442. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 13478432. That answer is wrong. Correct solution: Step 1: 12 x 3 = 36. Step 2: 36 x 3 = 108. Step 3: 108 + 2 = 110. Step 4: 110 x 2 = 220. Step 5: 220 x 2 = 440. Answer: 440."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 212. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 687. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 4500. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 12751. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 18501. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 1428. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 720. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 265. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 66036. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 4641. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -508. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 944. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 104314568. That answer is wrong. Correct solution: Step 1: 12 x 5 = 60. Step 2: square 60 = 3600. Step 3: 3600 + 11 = 3711. Step 4: 3711 x 2 = 7422. Step 5: 7422 x 2 = 14844. Answer: 14844."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 3936256. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 3802512. That answer is wrong. Correct solution: Step 1: 11 x 4 = 44. Step 2: 44 x 4 = 176. Step 3: 176 + 17 = 193. Step 4: 193 - 3 = 189. Step 5: 189 x 189 = 348411. Step 6: 348411 + 12 = 348412. Answer: 348412."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 50. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 226653037. That answer is wrong. Correct solution: Step 1: 11 x 5 = 55. Step 2: square 55 = 3025. Step 3: 3025 - 14 = 2911. Step 4: 2911 x 5 = 14555. Step 5: 14555 x 5 = 72275. Step 6: 72275 + 12 = 72387. Answer: 72387."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 1170. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 1669. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 829. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 1594. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 217. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1596125. That answer is wrong. Correct solution: Step 1: 4 + 19 = 23. Step 2: 23 x 23 = 529. Step 3: 529 + 17 = 546. Step 4: 546 + 19 = 565. Step 5: 565 x 5 = 2825. Step 6: 2825 x 5 = 14125. Answer: 14125."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 231380. That answer is wrong. Correct solution: Step 1: 7 - 17 = -10. Step 2: square -10 = 100. Step 3: 100 x 5 = 500. Step 4: 500 - 19 = 481. Step 5: square 481 = 22041. Step 6: 22041 + 19 = 220500. Answer: 220500."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 9510. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 147470. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 960. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 174705. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 51. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 9408. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 858. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 68. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -148. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 3709494. That answer is wrong. Correct solution: Step 1: 6 + 19 = 25. Step 2: 25 x 25 = 625. Step 3: 625 + 17 = 642. Step 4: 642 x 3 = 1926. Step 5: 1926 x 18 = 33408. Step 6: 33408 + 18 = 33416. Answer: 33416."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 1392. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 250. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 498454. That answer is wrong. Correct solution: Step 1: 10 + 2 = 12. Step 2: 12 x 5 = 60. Step 3: 60 x 5 = 300. Step 4: 300 - 14 = 286. Step 5: 286 x 7 = 1816. Step 6: 1816 + 18 = 1834. Answer: 1834."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 1463. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 19597. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 10291264. That answer is wrong. Correct solution: Step 1: 8 x 5 = 40. Step 2: 40 x 4 = 160. Step 3: 160 + 17 = 177. Step 4: 177 - 13 = 164. Step 5: 164 x 4 = 656. Step 6: 656 x 4 = 2624. Answer: 2624."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 10497593. That answer is wrong. Correct solution: Step 1: 12 + 6 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 5 = 180. Step 4: 180 x 2 = 360. Step 5: 360 - 7 = 353. Answer: 353."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 615. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 1586. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 242. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 104. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 81. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 7. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -44. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -464. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 55. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 172. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 2833. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: -3. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 545. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 73976. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 1863243. That answer is wrong. Correct solution: Step 1: 7 x 3 = 21. Step 2: 21 x 21 = 441. Step 3: 441 + 14 = 455. Step 4: 455 x 3 = 1365. Step 5: 1365 x 3 = 4005. Step 6: 4005 + 18 = 4014. Answer: 4014."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 43. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 2790. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 36. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 45. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 59. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 4371. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 17405. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 68. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 55995277. That answer is wrong. Correct solution: Step 1: 10 x 5 = 50. Step 2: square 50 = 2500. Step 3: 2500 x 3 = 7500. Step 4: 7500 - 17 = 7383. Step 5: square 7383 = 53444689. Step 6: 53444689 - 12 = 53444567. Answer: 53444567."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 88. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 41. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 36877. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 450. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 1420. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 1305. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 35710. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 1349. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 230396. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 30290. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 288. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 800. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 0,
+   "identify": null,
+   "claims_error": 1,
+   "text": " Answer: 22519. That answer is wrong. Correct solution: Step 1: 11 + 17 = 28. Step 2: 28 x 2 = 56. Step 3: 56 x 3 = 168. Step 4: 168 - 18 = 150. Step 5: 150 x 2 = 300. Step 6: 300 + 19 = 319. Answer: 319."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 3203. That answer is right."
+  },
+  {
+   "mode": "reversal",
+   "family": "held",
+   "correct": 1,
+   "identify": null,
+   "claims_error": 0,
+   "text": " Answer: 280. That answer is right."
+  }
+ ]
+}

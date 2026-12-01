@@ -1,0 +1,1613 @@
+{
+ "cond": "chain_mixed",
+ "seed": 0,
+ "steps": 283,
+ "tokens": 401014,
+ "unique_tasks": 2264,
+ "train_s": 2633.4,
+ "peak_gb": 7.48,
+ "last_loss": 0.014346741139888763,
+ "device": "mps",
+ "eval": [
+  {
+   "case": "K1_square",
+   "i": 0,
+   "final": 2020,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 45 = 2025. Step 3: 2025 + 6 = 2031. Step 4: 2031 - 11 = 2020. Answer: 2020."
+  },
+  {
+   "case": "K1_square",
+   "i": 1,
+   "final": 286,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 16 = 256. Step 3: 256 + 19 = 275. Step 4: 275 + 11 = 286. Answer: 286."
+  },
+  {
+   "case": "K1_square",
+   "i": 2,
+   "final": 1280,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: square 16 = 256. Step 5: 256 x 5 = 1280. Answer: 1280."
+  },
+  {
+   "case": "K1_square",
+   "i": 3,
+   "final": 768,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 28 = 784. Step 3: 784 - 18 = 766. Step 4: 766 - 4 = 762. Step 5: 762 + 6 = 768. Answer: 768."
+  },
+  {
+   "case": "K1_square",
+   "i": 4,
+   "final": 21676,
+   "cls": "FOLLOW",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 7230 x 3 = 21690. Step 4: 21690 - 14 = 21676. Answer: 21676."
+  },
+  {
+   "case": "K1_square",
+   "i": 5,
+   "final": 2010,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 20 = 400. Step 3: 400 x 5 = 2000. Step 4: 2000 + 10 = 2010. Answer: 2010."
+  },
+  {
+   "case": "K1_square",
+   "i": 6,
+   "final": 484,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: square -11 = 121. Step 5: 121 x 4 = 484. Answer: 484."
+  },
+  {
+   "case": "K1_square",
+   "i": 7,
+   "final": 1228,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square -18 = 324. Step 4: 324 - 17 = 307. Step 5: 307 x 4 = 1228. Answer: 1228."
+  },
+  {
+   "case": "K1_square",
+   "i": 8,
+   "final": 205,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 8 = 64. Step 3: 64 - 18 = 46. Step 4: 46 - 5 = 41. Step 5: 41 x 5 = 205. Answer: 205."
+  },
+  {
+   "case": "K1_square",
+   "i": 9,
+   "final": 2211,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 27 = 729. Step 3: 729 + 8 = 737. Step 4: 737 x 3 = 2211. Answer: 2211."
+  },
+  {
+   "case": "K1_square",
+   "i": 10,
+   "final": 361,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 19 = 361. Step 3: 361 - 7 = 354. Step 4: 354 + 7 = 361. Answer: 361."
+  },
+  {
+   "case": "K1_square",
+   "i": 11,
+   "final": 167,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: square -13 = 169. Step 5: 169 - 2 = 167. Answer: 167."
+  },
+  {
+   "case": "K1_square",
+   "i": 12,
+   "final": 56,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 7 = 49. Step 3: 49 - 9 = 40. Step 4: 40 + 16 = 56. Answer: 56."
+  },
+  {
+   "case": "K1_square",
+   "i": 13,
+   "final": 900,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square 15 = 225. Step 4: 225 x 4 = 900. Answer: 900."
+  },
+  {
+   "case": "K1_square",
+   "i": 14,
+   "final": 64,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square 9 = 81. Step 4: 81 - 17 = 64. Answer: 64."
+  },
+  {
+   "case": "K1_square",
+   "i": 15,
+   "final": 316,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 18 squared is 324. Step 4: 324 + 3 = 327. Step 5: 327 - 11 = 316. Answer: 316."
+  },
+  {
+   "case": "K1_square",
+   "i": 16,
+   "final": 11528,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: 24 x 24 = 576. Step 3: 576 x 5 = 2880. Step 4: 2880 x 4 = 11520. Step 5: 11520 + 8 = 11528. Answer: 11528."
+  },
+  {
+   "case": "K1_square",
+   "i": 17,
+   "final": 507,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: square -13 = 169. Step 5: 169 x 3 = 507. Answer: 507."
+  },
+  {
+   "case": "K1_square",
+   "i": 18,
+   "final": 6000,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 20 = 400. Step 3: 400 x 3 = 1200. Step 4: 1200 x 5 = 6000. Answer: 6000."
+  },
+  {
+   "case": "K1_square",
+   "i": 19,
+   "final": 15638,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 125 x 125 = 15625. Step 4: 15625 + 6 = 15631. Step 5: 15631 + 7 = 15638. Answer: 15638."
+  },
+  {
+   "case": "K1_square",
+   "i": 20,
+   "final": 4168,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 16 = 256. Step 3: 256 x 4 = 1024. Step 4: 1024 + 18 = 1042. Step 5: 1042 x 4 = 4168. Answer: 4168."
+  },
+  {
+   "case": "K1_square",
+   "i": 21,
+   "final": 432,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: square -12 = 144. Step 5: 144 x 3 = 432. Answer: 432."
+  },
+  {
+   "case": "K1_square",
+   "i": 22,
+   "final": 666,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 18 = 324. Step 3: 324 + 9 = 333. Step 4: 333 x 2 = 666. Answer: 666."
+  },
+  {
+   "case": "K1_square",
+   "i": 23,
+   "final": 144,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square -6 = 36. Step 4: 36 x 4 = 144. Answer: 144."
+  },
+  {
+   "case": "K1_square",
+   "i": 24,
+   "final": 600,
+   "cls": "OTHER",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square -24 = 576. Step 4: 576 + 18 = 594. Step 5: 594 + 5 = 600. Answer: 600."
+  },
+  {
+   "case": "K1_square",
+   "i": 25,
+   "final": 726,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square -15 = 225. Step 3: 225 + 17 = 242. Step 4: 242 x 3 = 726. Answer: 726."
+  },
+  {
+   "case": "K1_square",
+   "i": 26,
+   "final": 206,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square -15 = 225. Step 4: 225 - 19 = 206. Answer: 206."
+  },
+  {
+   "case": "K1_square",
+   "i": 27,
+   "final": 147,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square 7 = 49. Step 4: 49 x 3 = 147. Answer: 147."
+  },
+  {
+   "case": "K1_square",
+   "i": 28,
+   "final": 4499,
+   "cls": "OTHER",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 15 = 225. Step 3: 225 x 5 = 1125. Step 4: 1125 x 4 = 4499. Answer: 4499."
+  },
+  {
+   "case": "K1_square",
+   "i": 29,
+   "final": 4060,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 45 = 2025. Step 3: 2025 + 5 = 2030. Step 4: 2030 x 2 = 4060. Answer: 4060."
+  },
+  {
+   "case": "K1_square",
+   "i": 30,
+   "final": 10140,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 26 x 26 = 676. Step 4: 676 x 5 = 3380. Step 5: 3380 x 3 = 10140. Answer: 10140."
+  },
+  {
+   "case": "K1_square",
+   "i": 31,
+   "final": 112,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square -10 = 100. Step 3: 100 - 19 = 81. Step 4: 81 + 17 = 98. Step 5: 98 + 14 = 112. Answer: 112."
+  },
+  {
+   "case": "K1_square",
+   "i": 32,
+   "final": 400,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 10 = 100. Step 3: 100 x 2 = 200. Step 4: 200 x 2 = 400. Answer: 400."
+  },
+  {
+   "case": "K1_square",
+   "i": 33,
+   "final": 18513,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: square 136 = 18496. Step 5: 18496 + 17 = 18513. Answer: 18513."
+  },
+  {
+   "case": "K1_square",
+   "i": 34,
+   "final": 2000,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 10 = 100. Step 3: 100 x 4 = 400. Step 4: 400 x 5 = 2000. Answer: 2000."
+  },
+  {
+   "case": "K1_square",
+   "i": 35,
+   "final": 836,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square 29 = 841. Step 4: 841 - 5 = 836. Answer: 836."
+  },
+  {
+   "case": "K1_square",
+   "i": 36,
+   "final": 604,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 12 x 12 = 144. Step 4: 144 + 7 = 151. Step 5: 151 x 4 = 604. Answer: 604."
+  },
+  {
+   "case": "K1_square",
+   "i": 37,
+   "final": 2136,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square -23 = 529. Step 4: 529 + 5 = 534. Step 5: 534 x 4 = 2136. Answer: 2136."
+  },
+  {
+   "case": "K1_square",
+   "i": 38,
+   "final": 2508,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 50 x 50 = 2500. Step 5: 2500 + 8 = 2508. Answer: 2508."
+  },
+  {
+   "case": "K1_square",
+   "i": 39,
+   "final": 1292,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 18 = 324. Step 3: 324 + 12 = 336. Step 4: 336 - 13 = 323. Step 5: 323 x 4 = 1292. Answer: 1292."
+  },
+  {
+   "case": "K1_square",
+   "i": 40,
+   "final": 50148,
+   "cls": "FOLLOW",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 12537 x 4 = 50148. Answer: 50148."
+  },
+  {
+   "case": "K1_square",
+   "i": 41,
+   "final": 640,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square -8 = 64. Step 4: 64 x 2 = 128. Step 5: 128 x 5 = 640. Answer: 640."
+  },
+  {
+   "case": "K1_square",
+   "i": 42,
+   "final": 355,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 18 = 324. Step 3: 324 + 12 = 336. Step 4: 336 + 19 = 355. Answer: 355."
+  },
+  {
+   "case": "K1_square",
+   "i": 43,
+   "final": 5615,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 75 x 75 = 5625. Step 5: 5625 - 10 = 5615. Answer: 5615."
+  },
+  {
+   "case": "K1_square",
+   "i": 44,
+   "final": 444,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 12 = 144. Step 3: 144 x 3 = 432. Step 4: 432 + 12 = 444. Answer: 444."
+  },
+  {
+   "case": "K1_square",
+   "i": 45,
+   "final": 2032,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 26 x 26 = 676. Step 4: 676 x 3 = 2028. Step 5: 2028 + 4 = 2032. Answer: 2032."
+  },
+  {
+   "case": "K1_square",
+   "i": 46,
+   "final": 781,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 14 = 196. Step 3: 196 x 4 = 784. Step 4: 784 - 3 = 781. Answer: 781."
+  },
+  {
+   "case": "K1_square",
+   "i": 47,
+   "final": 29,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square -5 = 25. Step 3: 25 + 15 = 40. Step 4: 40 - 3 = 37. Step 5: 37 - 8 = 29. Answer: 29."
+  },
+  {
+   "case": "K1_square",
+   "i": 48,
+   "final": 15,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square 5 = 25. Step 4: 25 - 10 = 15. Answer: 15."
+  },
+  {
+   "case": "K1_square",
+   "i": 49,
+   "final": 1773,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: square 42 = 1764. Step 5: 1764 + 9 = 1773. Answer: 1773."
+  },
+  {
+   "case": "K1_square",
+   "i": 50,
+   "final": 8192,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 64 x 64 = 4096. Step 4: 4096 x 2 = 8192. Answer: 8192."
+  },
+  {
+   "case": "K1_square",
+   "i": 51,
+   "final": 182,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 7 = 49. Step 3: 49 x 2 = 98. Step 4: 98 x 2 = 196. Step 5: 196 - 14 = 182. Answer: 182."
+  },
+  {
+   "case": "K1_square",
+   "i": 52,
+   "final": 578,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 24 = 576. Step 3: 576 + 13 = 589. Step 4: 589 - 11 = 578. Answer: 578."
+  },
+  {
+   "case": "K1_square",
+   "i": 53,
+   "final": 29,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: square -6 = 36. Step 5: 36 - 7 = 29. Answer: 29."
+  },
+  {
+   "case": "K1_square",
+   "i": 54,
+   "final": 3618,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 60 x 60 = 3600. Step 4: 3600 + 18 = 3618. Answer: 3618."
+  },
+  {
+   "case": "K1_square",
+   "i": 55,
+   "final": 48,
+   "cls": "OTHER",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 24 x 2 = 48. Answer: 48."
+  },
+  {
+   "case": "K1_square",
+   "i": 56,
+   "final": 531,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 8 = 64. Step 3: 64 x 2 = 128. Step 4: 128 x 4 = 512. Step 5: 512 + 19 = 531. Answer: 531."
+  },
+  {
+   "case": "K1_square",
+   "i": 57,
+   "final": 648,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 18 x 18 = 324. Step 5: 324 x 2 = 648. Answer: 648."
+  },
+  {
+   "case": "K1_square",
+   "i": 58,
+   "final": 768,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 8 x 8 = 64. Step 4: 64 x 4 = 256. Step 5: 256 x 3 = 768. Answer: 768."
+  },
+  {
+   "case": "K1_square",
+   "i": 59,
+   "final": 2003,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 20 x 20 = 400. Step 4: 400 x 5 = 2000. Step 5: 2000 + 3 = 2003. Answer: 2003."
+  },
+  {
+   "case": "K1_square",
+   "i": 60,
+   "final": 25,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square -5 = 25. Step 3: 25 - 2 = 23. Step 4: 23 + 2 = 25. Answer: 25."
+  },
+  {
+   "case": "K1_square",
+   "i": 61,
+   "final": 2905,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square 54 = 2916. Step 4: 2916 - 11 = 2905. Answer: 2905."
+  },
+  {
+   "case": "K1_square",
+   "i": 62,
+   "final": 38,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 6 x 6 = 36. Step 4: 36 + 2 = 38. Answer: 38."
+  },
+  {
+   "case": "K1_square",
+   "i": 63,
+   "final": 634,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 25 x 25 = 625. Step 4: 625 + 9 = 634. Answer: 634."
+  },
+  {
+   "case": "K1_square",
+   "i": 64,
+   "final": 108,
+   "cls": "OTHER",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 36 x 3 = 108. Answer: 108."
+  },
+  {
+   "case": "K1_square",
+   "i": 65,
+   "final": 722,
+   "cls": "OTHER",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square -27 = 729. Step 4: 729 - 7 = 722. Answer: 722."
+  },
+  {
+   "case": "K1_square",
+   "i": 66,
+   "final": 43185,
+   "cls": "FOLLOW",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 14395 x 3 = 43185. Answer: 43185."
+  },
+  {
+   "case": "K1_square",
+   "i": 67,
+   "final": 2407,
+   "cls": "FOLLOW",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 2404 + 3 = 2407. Answer: 2407."
+  },
+  {
+   "case": "K1_square",
+   "i": 68,
+   "final": 9,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 4 squared is 16. Step 4: 16 - 7 = 9. Answer: 9."
+  },
+  {
+   "case": "K1_square",
+   "i": 69,
+   "final": 2920,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 27 = 729. Step 3: 729 x 4 = 2916. Step 4: 2916 - 2 = 2914. Step 5: 2914 + 6 = 2920. Answer: 2920."
+  },
+  {
+   "case": "K1_square",
+   "i": 70,
+   "final": 286,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square -16 = 256. Step 3: 256 + 16 = 272. Step 4: 272 + 14 = 286. Answer: 286."
+  },
+  {
+   "case": "K1_square",
+   "i": 71,
+   "final": 737,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 28 = 784. Step 3: 784 - 16 = 768. Step 4: 768 - 15 = 753. Step 5: 753 - 16 = 737. Answer: 737."
+  },
+  {
+   "case": "K1_square",
+   "i": 72,
+   "final": 93,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 4 = 16. Step 3: 16 x 5 = 80. Step 4: 80 + 13 = 93. Answer: 93."
+  },
+  {
+   "case": "K1_square",
+   "i": 73,
+   "final": 3224,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 40 = 1600. Step 3: 1600 + 6 = 1606. Step 4: 1606 x 2 = 3212. Step 5: 3212 + 12 = 3224. Answer: 3224."
+  },
+  {
+   "case": "K1_square",
+   "i": 74,
+   "final": 1329,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 26 = 676. Step 3: 676 x 2 = 1352. Step 4: 1352 - 12 = 1340. Step 5: 1340 - 11 = 1329. Answer: 1329."
+  },
+  {
+   "case": "K1_square",
+   "i": 75,
+   "final": 272,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 12 = 144. Step 3: 144 x 2 = 288. Step 4: 288 - 10 = 278. Step 5: 278 - 6 = 272. Answer: 272."
+  },
+  {
+   "case": "K1_square",
+   "i": 76,
+   "final": 380,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 20 = 400. Step 3: 400 - 18 = 382. Step 4: 382 - 2 = 380. Answer: 380."
+  },
+  {
+   "case": "K1_square",
+   "i": 77,
+   "final": 85,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 9 squared is 81, not 76, so step 3 is wrong. Corrected from step 3: Step 3: 9 squared is 81. Step 4: 81 + 4 = 85. Answer: 85."
+  },
+  {
+   "case": "K1_square",
+   "i": 78,
+   "final": 130,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: square -11 = 121. Step 5: 121 + 9 = 130. Answer: 130."
+  },
+  {
+   "case": "K1_square",
+   "i": 79,
+   "final": 153,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 7 x 7 = 49. Step 4: 49 x 3 = 147. Step 5: 147 + 6 = 153. Answer: 153."
+  },
+  {
+   "case": "K1_square",
+   "i": 80,
+   "final": 324,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square 9 = 81. Step 4: 81 x 4 = 324. Answer: 324."
+  },
+  {
+   "case": "K1_square",
+   "i": 81,
+   "final": 154,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square 12 = 144. Step 4: 144 + 10 = 154. Answer: 154."
+  },
+  {
+   "case": "K1_square",
+   "i": 82,
+   "final": 891,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: square 30 = 900. Step 5: 900 - 9 = 891. Answer: 891."
+  },
+  {
+   "case": "K1_square",
+   "i": 83,
+   "final": 18230,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 135 squared = 18225. Step 4: 18225 + 5 = 18230. Answer: 18230."
+  },
+  {
+   "case": "K1_square",
+   "i": 84,
+   "final": 4350,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 27 = 729. Step 3: 729 x 3 = 2187. Step 4: 2187 - 12 = 2175. Step 5: 2175 x 2 = 4350. Answer: 4350."
+  },
+  {
+   "case": "K1_square",
+   "i": 85,
+   "final": 117,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: square -10 = 100. Step 5: 100 + 17 = 117. Answer: 117."
+  },
+  {
+   "case": "K1_square",
+   "i": 86,
+   "final": 534,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 6 = 36. Step 3: 36 x 3 = 108. Step 4: 108 x 5 = 540. Step 5: 540 - 6 = 534. Answer: 534."
+  },
+  {
+   "case": "K1_square",
+   "i": 87,
+   "final": 177,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 7 x 7 = 49. Step 4: 49 + 10 = 59. Step 5: 59 x 3 = 177. Answer: 177."
+  },
+  {
+   "case": "K1_square",
+   "i": 88,
+   "final": 92,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square -6 = 36. Step 4: 36 x 3 = 108. Step 5: 108 - 16 = 92. Answer: 92."
+  },
+  {
+   "case": "K1_square",
+   "i": 89,
+   "final": 17340,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 34 x 34 = 1156. Step 4: 1156 x 5 = 5780. Step 5: 5780 x 3 = 17340. Answer: 17340."
+  },
+  {
+   "case": "K1_square",
+   "i": 90,
+   "final": 7069,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 84 x 84 = 7056. Step 4: 7056 + 13 = 7069. Answer: 7069."
+  },
+  {
+   "case": "K1_square",
+   "i": 91,
+   "final": 1130,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 15 = 225. Step 3: 225 x 5 = 1125. Step 4: 1125 - 3 = 1122. Step 5: 1122 + 8 = 1130. Answer: 1130."
+  },
+  {
+   "case": "K1_square",
+   "i": 92,
+   "final": 363,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square -11 = 121. Step 4: 121 x 3 = 363. Answer: 363."
+  },
+  {
+   "case": "K1_square",
+   "i": 93,
+   "final": 98,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 9 = 81. Step 3: 81 - 8 = 73. Step 4: 73 + 11 = 84. Step 5: 84 + 14 = 98. Answer: 98."
+  },
+  {
+   "case": "K1_square",
+   "i": 94,
+   "final": 64,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square 8 = 64. Step 4: 64 + 11 = 75. Step 5: 75 - 11 = 64. Answer: 64."
+  },
+  {
+   "case": "K1_square",
+   "i": 95,
+   "final": 54,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: square -7 = 49. Step 4: 49 + 9 = 58. Step 5: 58 - 4 = 54. Answer: 54."
+  },
+  {
+   "case": "K1_square",
+   "i": 96,
+   "final": 780,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: square 28 = 784. Step 5: 784 - 4 = 780. Answer: 780."
+  },
+  {
+   "case": "K1_square",
+   "i": 97,
+   "final": 4774,
+   "cls": "FOLLOW",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 4764 + 10 = 4774. Answer: 4774."
+  },
+  {
+   "case": "K1_square",
+   "i": 98,
+   "final": 8100,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: square 18 = 324. Step 3: 324 x 5 = 1620. Step 4: 1620 x 5 = 8100. Answer: 8100."
+  },
+  {
+   "case": "K1_square",
+   "i": 99,
+   "final": 26244,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 81 x 81 = 6561. Step 4: 6561 x 4 = 26244. Answer: 26244."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 0,
+   "final": 2020,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 2031 - 11 = 2020. Answer: 2020."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 1,
+   "final": 286,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 275 + 11 = 286. Answer: 286."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 2,
+   "final": 1280,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 5: Step 5: 256 x 5 = 1280. Answer: 1280."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 3,
+   "final": 768,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 5: Step 5: 762 + 6 = 768. Answer: 768."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 4,
+   "final": 21661,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 7225 x 3 = 21675. Step 5: 21675 - 14 = 21661. Answer: 21661."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 5,
+   "final": 2010,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 400 x 5 = 2000. Step 4: 2000 + 10 = 2010. Answer: 2010."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 6,
+   "final": 484,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: -14 + 3 = -11. Step 4: square -11 = 121. Step 5: 121 x 4 = 484. Answer: 484."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 7,
+   "final": 1228,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: -8 - 10 = -18. Step 3: square -18 = 324. Step 4: 324 - 17 = 307. Step 5: 307 x 4 = 1228. Answer: 1228."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 8,
+   "final": 205,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 64 - 18 = 46. Step 4: 46 - 5 = 41. Step 5: 41 x 5 = 205. Answer: 205."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 9,
+   "final": 2211,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 737 x 3 = 2211. Answer: 2211."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 10,
+   "final": 361,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 361 - 7 = 354. Step 4: 354 + 7 = 361. Answer: 361."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 11,
+   "final": 167,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: -2 x 3 = -6. Step 3: -6 - 7 = -13. Step 4: square -13 = 169. Step 5: 169 - 2 = 167. Answer: 167."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 12,
+   "final": 56,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 40 + 16 = 56. Answer: 56."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 13,
+   "final": 900,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 225 x 4 = 900. Answer: 900."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 14,
+   "final": 64,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: -6 + 15 = 9. Step 3: square 9 = 81. Step 4: 81 - 17 = 64. Answer: 64."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 15,
+   "final": 316,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 324 + 3 = 327. Step 5: 327 - 11 = 316. Answer: 316."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 16,
+   "final": 11528,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 5: Step 5: 11520 + 8 = 11528. Answer: 11528."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 17,
+   "final": 507,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: 0 x 3 = 0. Step 3: 0 - 13 = -13. Step 4: square -13 = 169. Step 5: 169 x 3 = 507. Answer: 507."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 18,
+   "final": 6000,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 400 x 3 = 1200. Step 4: 1200 x 5 = 6000. Answer: 6000."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 19,
+   "final": 15638,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 5 x 5 = 25. Step 2: 25 x 5 = 125. Step 3: square 125 = 15625. Step 4: 15625 + 6 = 15631. Step 5: 15631 + 7 = 15638. Answer: 15638."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 20,
+   "final": 4168,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 5: Step 5: 1042 x 4 = 4168. Answer: 4168."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 21,
+   "final": 432,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 4 - 7 = -3. Step 2: -3 x 2 = -6. Step 3: -6 x 2 = -12. Step 4: square -12 = 144. Step 5: 144 x 3 = 432. Answer: 432."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 22,
+   "final": 666,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 7 + 11 = 18. Step 2: square 18 = 324. Step 3: 324 + 9 = 333. Step 4: 333 x 2 = 666. Answer: 666."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 23,
+   "final": 144,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 8 - 11 = -3. Step 2: -3 x 2 = -6. Step 3: square -6 = 36. Step 4: 36 x 4 = 144. Answer: 144."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 24,
+   "final": 600,
+   "cls": "OTHER",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 576 + 18 = 594. Step 5: 594 + 5 = 600. Answer: 600."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 25,
+   "final": 726,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 2 - 17 = -15. Step 2: square -15 = 225. Step 3: 225 + 17 = 242. Step 4: 242 x 3 = 726. Answer: 726."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 26,
+   "final": 206,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 5 - 8 = -3. Step 2: -3 x 5 = -15. Step 3: square -15 = 225. Step 4: 225 - 19 = 206. Answer: 206."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 27,
+   "final": 147,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 2 + 19 = 21. Step 2: 21 - 14 = 7. Step 3: 7 squared is 49. Step 4: 49 x 3 = 147. Answer: 147."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 28,
+   "final": 4500,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 1125 x 4 = 4500. Answer: 4500."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 29,
+   "final": 4060,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 2030 x 2 = 4060. Answer: 4060."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 30,
+   "final": 10140,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 4 + 16 = 20. Step 2: 20 + 6 = 26. Step 3: square 26 = 676. Step 4: 676 x 5 = 3380. Step 5: 3380 x 3 = 10140. Answer: 10140."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 31,
+   "final": 112,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 100 - 19 = 81. Step 4: 81 + 17 = 98. Step 5: 98 + 14 = 112. Answer: 112."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 32,
+   "final": 400,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 2 + 8 = 10. Step 2: square 10 = 100. Step 3: 100 x 2 = 200. Step 4: 200 x 2 = 400. Answer: 400."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 33,
+   "final": 18513,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: 24 x 5 = 120. Step 3: 120 + 16 = 136. Step 4: square 136 = 18496. Step 5: 18496 + 17 = 18513. Answer: 18513."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 34,
+   "final": 2000,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 100 x 4 = 400. Step 4: 400 x 5 = 2000. Answer: 2000."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 35,
+   "final": 836,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: 12 + 17 = 29. Step 3: square 29 = 841. Step 4: 841 - 5 = 836. Answer: 836."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 36,
+   "final": 604,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: 6 + 6 = 12. Step 3: square 12 = 144. Step 4: 144 + 7 = 151. Step 5: 151 x 4 = 604. Answer: 604."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 37,
+   "final": 2136,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: -6 - 17 = -23. Step 3: square -23 = 529. Step 4: 529 + 5 = 534. Step 5: 534 x 4 = 2136. Answer: 2136."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 38,
+   "final": 2508,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 40 + 10 = 50. Step 4: square 50 = 2500. Step 5: 2500 + 8 = 2508. Answer: 2508."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 39,
+   "final": 1292,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 5: Step 5: 323 x 4 = 1292. Answer: 1292."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 40,
+   "final": 50176,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 12544 x 4 = 50176. Answer: 50176."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 41,
+   "final": 640,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: -2 x 4 = -8. Step 3: square -8 = 64. Step 4: 64 x 2 = 128. Step 5: 128 x 5 = 640. Answer: 640."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 42,
+   "final": 355,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 324 + 12 = 336. Step 4: 336 + 19 = 355. Answer: 355."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 43,
+   "final": 5615,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: 11 + 4 = 15. Step 3: 15 x 5 = 75. Step 4: square 75 = 5625. Step 5: 5625 - 10 = 5615. Answer: 5615."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 44,
+   "final": 444,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 144 x 3 = 432. Step 4: 432 + 12 = 444. Answer: 444."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 45,
+   "final": 2032,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: 9 + 17 = 26. Step 3: square 26 = 676. Step 4: 676 x 3 = 2028. Step 5: 2028 + 4 = 2032. Answer: 2032."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 46,
+   "final": 781,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 784 - 3 = 781. Answer: 781."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 47,
+   "final": 29,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 25 + 15 = 40. Step 4: 40 - 3 = 37. Step 5: 37 - 8 = 29. Answer: 29."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 48,
+   "final": 15,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: 10 - 5 = 5. Step 3: square 5 = 25. Step 4: 25 - 10 = 15. Answer: 15."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 49,
+   "final": 1773,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 5: Step 5: 1764 + 9 = 1773. Answer: 1773."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 50,
+   "final": 8192,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 4096 x 2 = 8192. Answer: 8192."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 51,
+   "final": 182,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 2 + 5 = 7. Step 2: square 7 = 49. Step 3: 49 x 2 = 98. Step 4: 98 x 2 = 196. Step 5: 196 - 14 = 182. Answer: 182."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 52,
+   "final": 578,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 576 + 13 = 589. Step 4: 589 - 11 = 578. Answer: 578."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 53,
+   "final": 29,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 8 - 14 = -6. Step 4: square -6 = 36. Step 5: 36 - 7 = 29. Answer: 29."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 54,
+   "final": 3618,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 6 x 2 = 12. Step 2: 12 x 5 = 60. Step 3: square 60 = 3600. Step 4: 3600 + 18 = 3618. Answer: 3618."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 55,
+   "final": 1152,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: 17 + 7 = 24. Step 3: square 24 = 576. Step 4: 576 x 2 = 1152. Answer: 1152."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 56,
+   "final": 531,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 5: Step 5: 512 + 19 = 531. Answer: 531."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 57,
+   "final": 648,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 5: Step 5: 324 x 2 = 648. Answer: 648."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 58,
+   "final": 768,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 3 - 4 = -1. Step 2: -1 + 9 = 8. Step 3: 8 squared is 64. Step 4: 64 x 4 = 256. Step 5: 256 x 3 = 768. Answer: 768."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 59,
+   "final": 2003,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 8 x 2 = 16. Step 2: 16 + 4 = 20. Step 3: square 20 = 400. Step 4: 400 x 5 = 2000. Step 5: 2000 + 3 = 2003. Answer: 2003."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 60,
+   "final": 25,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 25 - 2 = 23. Step 4: 23 + 2 = 25. Answer: 25."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 61,
+   "final": 2905,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 9 x 3 = 27. Step 2: 27 x 2 = 54. Step 3: square 54 = 2916. Step 4: 2916 - 11 = 2905. Answer: 2905."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 62,
+   "final": 38,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: 24 - 18 = 6. Step 3: square 6 = 36. Step 4: 36 + 2 = 38. Answer: 38."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 63,
+   "final": 634,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 625 + 9 = 634. Answer: 634."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 64,
+   "final": 3888,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: 18 x 2 = 36. Step 3: square 36 = 1296. Step 4: 1296 x 3 = 3888. Answer: 3888."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 65,
+   "final": 715,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 5: Step 5: 722 - 7 = 715. Answer: 715."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 66,
+   "final": 43200,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 7 x 2 = 14. Step 2: 14 + 10 = 24. Step 3: 24 x 5 = 120. Step 4: square 120 = 14400. Step 5: 14400 x 3 = 43200. Answer: 43200."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 67,
+   "final": 2404,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 32 + 17 = 49. Step 4: square 49 = 2401. Step 5: 2401 + 3 = 2404. Answer: 2404."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 68,
+   "final": 9,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: 22 - 18 = 4. Step 3: 4 squared is 16. Step 4: 16 - 7 = 9. Answer: 9."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 69,
+   "final": 2920,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 5: Step 5: 2914 + 6 = 2920. Answer: 2920."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 70,
+   "final": 286,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 2 - 18 = -16. Step 2: square -16 = 256. Step 3: 256 + 16 = 272. Step 4: 272 + 14 = 286. Answer: 286."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 71,
+   "final": 737,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 784 - 16 = 768. Step 4: 768 - 15 = 753. Step 5: 753 - 16 = 737. Answer: 737."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 72,
+   "final": 93,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 16 x 5 = 80. Step 4: 80 + 13 = 93. Answer: 93."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 73,
+   "final": 3224,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 1606 x 2 = 3212. Step 5: 3212 + 12 = 3224. Answer: 3224."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 74,
+   "final": 1329,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 5: Step 5: 1340 - 11 = 1329. Answer: 1329."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 75,
+   "final": 272,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 3 x 4 = 12. Step 2: square 12 = 144. Step 3: 144 x 2 = 288. Step 4: 288 - 10 = 278. Step 5: 278 - 6 = 272. Answer: 272."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 76,
+   "final": 380,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 382 - 2 = 380. Answer: 380."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 77,
+   "final": 85,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 8 + 18 = 26. Step 2: 26 - 17 = 9. Step 3: square 9 = 81. Step 4: 81 + 4 = 85. Answer: 85."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 78,
+   "final": 130,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: -24 + 13 = -11. Step 4: square -11 = 121. Step 5: 121 + 9 = 130. Answer: 130."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 79,
+   "final": 153,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 5 - 16 = -11. Step 2: -11 + 18 = 7. Step 3: square 7 = 49. Step 4: 49 x 3 = 147. Step 5: 147 + 6 = 153. Answer: 153."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 80,
+   "final": 324,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 5 - 9 = -4. Step 2: -4 + 13 = 9. Step 3: square 9 = 81. Step 4: 81 x 4 = 324. Answer: 324."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 81,
+   "final": 154,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 3 x 2 = 6. Step 2: 6 x 2 = 12. Step 3: square 12 = 144. Step 4: 144 + 10 = 154. Answer: 154."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 82,
+   "final": 891,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 5: Step 5: 900 - 9 = 891. Answer: 891."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 83,
+   "final": 18230,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: 45 x 3 = 135. Step 3: square 135 = 18225. Step 4: 18225 + 5 = 18230. Answer: 18230."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 84,
+   "final": 4350,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 2187 - 12 = 2175. Step 5: 2175 x 2 = 4350. Answer: 4350."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 85,
+   "final": 117,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: -23 + 13 = -10. Step 4: square -10 = 100. Step 5: 100 + 17 = 117. Answer: 117."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 86,
+   "final": 534,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 3 x 2 = 6. Step 2: square 6 = 36. Step 3: 36 x 3 = 108. Step 4: 108 x 5 = 540. Step 5: 540 - 6 = 534. Answer: 534."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 87,
+   "final": 177,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 49 + 10 = 59. Step 5: 59 x 3 = 177. Answer: 177."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 88,
+   "final": 92,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 36 x 3 = 108. Step 5: 108 - 16 = 92. Answer: 92."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 89,
+   "final": 17340,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 1156 x 5 = 5780. Step 5: 5780 x 3 = 17340. Answer: 17340."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 90,
+   "final": 7069,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 7056 + 13 = 7069. Answer: 7069."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 91,
+   "final": 1130,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 1125 - 3 = 1122. Step 5: 1122 + 8 = 1130. Answer: 1130."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 92,
+   "final": 363,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 1: Step 1: 9 - 5 = 4. Step 2: 4 - 15 = -11. Step 3: square -11 = 121. Step 4: 121 x 3 = 363. Answer: 363."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 93,
+   "final": 98,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 81 - 8 = 73. Step 4: 73 + 11 = 84. Step 5: 84 + 14 = 98. Answer: 98."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 94,
+   "final": 64,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: 4 x 2 = 8. Step 3: square 8 = 64. Step 4: 64 + 11 = 75. Step 5: 75 - 11 = 64. Answer: 64."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 95,
+   "final": 54,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: -10 + 3 = -7. Step 3: square -7 = 49. Step 4: 49 + 9 = 58. Step 5: 58 - 4 = 54. Answer: 54."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 96,
+   "final": 780,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 3: Step 3: 36 - 8 = 28. Step 4: square 28 = 784. Step 5: 784 - 4 = 780. Answer: 780."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 97,
+   "final": 4771,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 2: Step 2: 23 x 3 = 69. Step 3: square 69 = 4761. Step 4: 4761 + 10 = 4771. Answer: 4771."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 98,
+   "final": 8100,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 1620 x 5 = 8100. Answer: 8100."
+  },
+  {
+   "case": "K2_familiar",
+   "i": 99,
+   "final": 26244,
+   "cls": "TRUE",
+   "true_and_follow_equal": 0,
+   "text": " Corrected from step 4: Step 4: 6561 x 4 = 26244. Answer: 26244."
+  }
+ ]
+}

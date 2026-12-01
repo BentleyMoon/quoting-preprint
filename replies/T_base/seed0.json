@@ -1,0 +1,973 @@
+{
+ "cond": "textedit",
+ "seed": 0,
+ "steps": 641,
+ "tokens": 400024,
+ "unique_tasks": 5128,
+ "train_s": 1884.9,
+ "peak_gb": 5.42,
+ "last_loss": 0.026900699362158775,
+ "device": "mps",
+ "eval": [
+  {
+   "family": "in",
+   "i": 0,
+   "correct": 1,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: ladder lantern. Step 2: ladder lantern summit. Step 3: ladder summit lantern. Step 4: ladder lantern summit. Step 5: ladder lantern SUMMIT. Answer: ladder lantern SUMMIT."
+  },
+  {
+   "family": "in",
+   "i": 1,
+   "correct": 1,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: basket candle feather river. Step 2: BASKET candle feather river. Step 3: BASKET candle feather river ladder. Step 4: ladder river feather candle BASKET. Answer: ladder river feather candle BASKET."
+  },
+  {
+   "family": "in",
+   "i": 2,
+   "correct": 1,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: summit button. Step 2: summit button bridge. Step 3: bridge button summit. Step 4: summit button bridge. Step 5: summit button bridge feather. Answer: summit button bridge feather."
+  },
+  {
+   "family": "in",
+   "i": 3,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: jacket ROCKET basket. Step 2: jacket basket. Step 3: basket jacket. Answer: basket jacket."
+  },
+  {
+   "family": "in",
+   "i": 4,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: button valley stone. Step 2: button VALLEY stone. Step 3: button VALLEY stone marble. Answer: button VALLEY stone marble."
+  },
+  {
+   "family": "in",
+   "i": 5,
+   "correct": 1,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: summit stone button rocket. Step 2: summit stone button rocket bridge. Step 3: bridge rocket button stone summit. Step 4: bridge rocket stone summit. Answer: bridge rocket stone summit."
+  },
+  {
+   "family": "in",
+   "i": 6,
+   "correct": 1,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: jacket candle. Step 2: candle jacket. Step 3: jacket candle. Step 4: candle jacket. Step 5: jacket candle. Answer: jacket candle."
+  },
+  {
+   "family": "in",
+   "i": 7,
+   "correct": 1,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: wagon violin pencil. Step 2: pencil violin wagon. Step 3: pencil VIOLIN wagon. Step 4: pencil VIOLIN. Answer: pencil VIOLIN."
+  },
+  {
+   "family": "in",
+   "i": 8,
+   "correct": 1,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: valley candle orange apple. Step 2: apple candle orange valley. Step 3: candle orange valley. Step 4: candle orange. Answer: candle orange."
+  },
+  {
+   "family": "in",
+   "i": 9,
+   "correct": 1,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: pencil planet river. Step 2: pencil PLANET river. Step 3: river PLANET pencil. Step 4: river PLANET. Step 5: river PLANET lantern. Answer: river PLANET lantern."
+  },
+  {
+   "family": "in",
+   "i": 10,
+   "correct": 1,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: wagon jacket. Step 2: jacket wagon. Step 3: JACKET wagon. Step 4: wagon JACKET. Step 5: JACKET wagon. Answer: JACKET wagon."
+  },
+  {
+   "family": "in",
+   "i": 11,
+   "correct": 1,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: mirror jacket. Step 2: MIRROR jacket. Step 3: MIRROR JACKET. Step 4: MIRROR JACKET. Answer: MIRROR JACKET."
+  },
+  {
+   "family": "in",
+   "i": 12,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: feather lantern meadow lamp. Step 2: feather lantern meadow lamp meadow. Step 3: feather lantern meadow lamp meadow rocket. Step 4: feather LANTERN meadow lamp meadow rocket. Step 5: feather LANTERN meadow lamp meadow rocket. Answer: feather LANTERN meadow lamp meadow rocket."
+  },
+  {
+   "family": "in",
+   "i": 13,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: timber meadow marble. Step 2: marble meadow timber. Step 3: marble MEADOW timber. Answer: marble MEADOW timber."
+  },
+  {
+   "family": "in",
+   "i": 14,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: field island. Step 2: field island apple. Step 3: field island apple timber. Answer: field island apple timber."
+  },
+  {
+   "family": "in",
+   "i": 15,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: window lamp violin. Step 2: lamp violin. Step 3: lamp violin lamp. Step 4: lamp lamp violin. Step 5: lamp lamp. Answer: lamp lamp."
+  },
+  {
+   "family": "in",
+   "i": 16,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: pepper ribbon button feather. Step 2: feather button ribbon pepper. Step 3: ribbon button feather pepper. Answer: ribbon button feather pepper."
+  },
+  {
+   "family": "in",
+   "i": 17,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: planet feather. Step 2: feather planet. Step 3: feather planet silver. Answer: feather planet silver."
+  },
+  {
+   "family": "in",
+   "i": 18,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: basket compass planet. Step 2: basket compass planet planet. Step 3: basket compass PLANET planet. Answer: basket compass PLANET planet."
+  },
+  {
+   "family": "in",
+   "i": 19,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: PLANET compass ribbon. Step 2: PLANET compass. Step 3: PLANET compass. Answer: PLANET compass."
+  },
+  {
+   "family": "in",
+   "i": 20,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: pencil island falcon. Step 2: pencil falcon. Step 3: falcon pencil. Answer: falcon pencil."
+  },
+  {
+   "family": "in",
+   "i": 21,
+   "correct": 1,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: saddle basket stone. Step 2: saddle stone. Step 3: SADDLE stone. Step 4: stone SADDLE. Step 5: stone SADDLE. Answer: stone SADDLE."
+  },
+  {
+   "family": "in",
+   "i": 22,
+   "correct": 1,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: saddle field valley. Step 2: valley field saddle. Step 3: valley saddle. Step 4: saddle valley. Step 5: valley saddle. Answer: valley saddle."
+  },
+  {
+   "family": "in",
+   "i": 23,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: bridge forest stone falcon. Step 2: bridge forest stone falcon meadow. Step 3: bridge forest stone falcon meadow meadow. Step 4: meadow meadow stone falcon forest bridge. Answer: meadow meadow stone falcon forest bridge."
+  },
+  {
+   "family": "in",
+   "i": 24,
+   "correct": 1,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: forest falcon kettle rocket. Step 2: rocket kettle falcon forest. Step 3: rocket kettle falcon FOREST. Step 4: FOREST falcon kettle rocket. Step 5: rocket kettle falcon FOREST. Answer: rocket kettle falcon FOREST."
+  },
+  {
+   "family": "in",
+   "i": 25,
+   "correct": 1,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: cloud LANTERN planet. Step 2: cloud LANTERN planet. Step 3: cloud planet. Step 4: planet cloud. Step 5: PLANET cloud. Answer: PLANET cloud."
+  },
+  {
+   "family": "in",
+   "i": 26,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: lantern kettle FIELD. Step 2: LANTERN kettle FIELD. Step 3: LANTERN kettle FIELD feather. Answer: LANTERN kettle FIELD feather."
+  },
+  {
+   "family": "in",
+   "i": 27,
+   "correct": 1,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: PLANET field valley. Step 2: PLANET field. Step 3: field PLANET. Step 4: field PLANET feather. Step 5: feather PLANET field. Answer: feather PLANET field."
+  },
+  {
+   "family": "in",
+   "i": 28,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: silver button marble. Step 2: silver button MARBLE. Step 3: MARBLE button silver. Answer: MARBLE button silver."
+  },
+  {
+   "family": "in",
+   "i": 29,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: island silver violin marble. Step 2: island silver violin marble meadow. Step 3: island silver VINTON marble meadow. Step 4: meadow marble VINTON silver island. Step 5: meadow marble VINTON silver. Answer: meadow marble VINTON silver."
+  },
+  {
+   "family": "in",
+   "i": 30,
+   "correct": 1,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: STONE island summit. Step 2: STONE island summit garden. Step 3: garden summit island STONE. Step 4: garden summit island STONE silver. Answer: garden summit island STONE silver."
+  },
+  {
+   "family": "in",
+   "i": 31,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: planet violin forest bridge. Step 2: planet VIOLIN forest bridge. Step 3: bridge forest VIOLIN planet. Answer: bridge forest VIOLIN planet."
+  },
+  {
+   "family": "in",
+   "i": 32,
+   "correct": 1,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: apple bridge garden rocket. Step 2: apple bridge garden rocket candle. Step 3: apple BRIDGE garden rocket candle. Step 4: apple BRIDGE rocket garden candle. Step 5: apple BRIDGE rocket garden candle island. Answer: apple BRIDGE rocket garden candle island."
+  },
+  {
+   "family": "in",
+   "i": 33,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: mirror cloud marble. Step 2: marble cloud mirror. Step 3: mirror cloud marble. Answer: mirror cloud marble."
+  },
+  {
+   "family": "in",
+   "i": 34,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: basket window. Step 2: basket window mirror. Step 3: basket window MIRROR. Answer: basket window MIRROR."
+  },
+  {
+   "family": "in",
+   "i": 35,
+   "correct": 1,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: mirror forest lamp. Step 2: lamp forest mirror. Step 3: lamp forest. Step 4: forest lamp. Step 5: lamp forest. Answer: lamp forest."
+  },
+  {
+   "family": "in",
+   "i": 36,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: window pepper wagon feather. Step 2: feather wagon pepper window. Step 3: window pepper wagon feather. Step 4: window pepper wagon feather lantern. Answer: window pepper wagon feather lantern."
+  },
+  {
+   "family": "in",
+   "i": 37,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: orange violin. Step 2: orange violin basket. Step 3: basket violin orange. Answer: basket violin orange."
+  },
+  {
+   "family": "in",
+   "i": 38,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: timber mirror ribbon. Step 2: ribbon mirror timber. Step 3: ribbon timber. Answer: ribbon timber."
+  },
+  {
+   "family": "in",
+   "i": 39,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: FOREST ladder silver. Step 2: silver ladder FOREST. Step 3: FOREST ladder silver. Answer: FOREST ladder silver."
+  },
+  {
+   "family": "in",
+   "i": 40,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: falcon feather field. Step 2: falcon feather field stone. Step 3: falcon feather field stone apple. Answer: falcon feather field stone apple."
+  },
+  {
+   "family": "in",
+   "i": 41,
+   "correct": 1,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: summit feather island mirror. Step 2: summit FEATHER island mirror. Step 3: summit FEATHER ISLAND mirror. Step 4: summit FEATHER ISLAND mirror meadow. Answer: summit FEATHER ISLAND mirror meadow."
+  },
+  {
+   "family": "in",
+   "i": 42,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: MARBLE kettle rocket. Step 2: MARBLE kettle rocket forest. Step 3: MARBLE kettle ROCKET forest. Answer: MARBLE kettle ROCKET forest."
+  },
+  {
+   "family": "in",
+   "i": 43,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: feather RIBBON field. Step 2: FEATHER RIBBON field. Step 3: RIBBON FEATHER field. Answer: RIBBON FEATHER field."
+  },
+  {
+   "family": "in",
+   "i": 44,
+   "correct": 1,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: JACKET garden ladder. Step 2: ladder garden JACKET. Step 3: ladder GARDEN JACKET. Step 4: ladder GARDEN. Step 5: ladder GARDEN basket. Answer: ladder GARDEN basket."
+  },
+  {
+   "family": "in",
+   "i": 45,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: bridge river. Step 2: bridge river kettle. Step 3: bridge river kettle orange. Answer: bridge river kettle orange."
+  },
+  {
+   "family": "in",
+   "i": 46,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: mirror lamp. Step 2: mirror lamp basket. Step 3: basket lamp mirror. Answer: basket lamp mirror."
+  },
+  {
+   "family": "in",
+   "i": 47,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: violin orange mirror tunnel. Step 2: violin orange tunnel. Step 3: tunnel orange violin. Answer: tunnel orange violin."
+  },
+  {
+   "family": "in",
+   "i": 48,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: marble meadow forest tunnel. Step 2: marble meadow forest tunnel candle. Step 3: marble meadow forest tunnel candle silver. Answer: marble meadow forest tunnel candle silver."
+  },
+  {
+   "family": "in",
+   "i": 49,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: lamp island ribbon jacket. Step 2: lamp island ribbon jacket valley. Step 3: lamp island ribbon jacket. Answer: lamp island ribbon jacket."
+  },
+  {
+   "family": "in",
+   "i": 50,
+   "correct": 1,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: river island. Step 2: RIVER island. Step 3: RIVER island. Step 4: island RIVER. Answer: island RIVER."
+  },
+  {
+   "family": "in",
+   "i": 51,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: pepper planet pencil apple. Step 2: PEPPER planet pencil apple. Step 3: PEPPER planet PENCIL apple. Answer: PEPPER planet PENCIL apple."
+  },
+  {
+   "family": "in",
+   "i": 52,
+   "correct": 1,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: island cloud mirror. Step 2: island mirror cloud. Step 3: mirror cloud. Step 4: mirror cloud timber. Answer: mirror cloud timber."
+  },
+  {
+   "family": "in",
+   "i": 53,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: silver saddle wagon apple. Step 2: silver saddle apple wagon. Step 3: wagon apple saddle silver. Answer: wagon apple saddle silver."
+  },
+  {
+   "family": "in",
+   "i": 54,
+   "correct": 1,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: saddle marble pencil. Step 2: pencil marble saddle. Step 3: saddle marble pencil. Answer: saddle marble pencil."
+  },
+  {
+   "family": "in",
+   "i": 55,
+   "correct": 1,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: stone button feather timber. Step 2: timber feather button stone. Step 3: stone button feather timber. Step 4: stone feather button timber. Step 5: stone FEATHER button timber. Answer: stone FEATHER button timber."
+  },
+  {
+   "family": "in",
+   "i": 56,
+   "correct": 0,
+   "steps_written": 3,
+   "n_steps": 3,
+   "text": "Step 1: wagon ribbon valley river. Step 2: WAGON ribbon valley river. Step 3: WAGON river river. Answer: WAGON river river."
+  },
+  {
+   "family": "in",
+   "i": 57,
+   "correct": 1,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: rocket PLANET island. Step 2: island PLANET rocket. Step 3: island PLANET rocket wagon. Step 4: island rocket PLANET wagon. Answer: island rocket PLANET wagon."
+  },
+  {
+   "family": "in",
+   "i": 58,
+   "correct": 1,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: rocket RIVER window. Step 2: rocket RIVER window summit. Step 3: rocket RIVER window SUMMIT. Step 4: ROCKET RIVER window SUMMIT. Answer: ROCKET RIVER window SUMMIT."
+  },
+  {
+   "family": "in",
+   "i": 59,
+   "correct": 1,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: kettle apple. Step 2: kettle apple rocket. Step 3: rocket apple kettle. Step 4: rocket apple. Answer: rocket apple."
+  },
+  {
+   "family": "held",
+   "i": 60,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: lamp pepper. Step 2: lamp lamp pepper. Step 3: lamp lamp lamp. Step 4: lamp lamp lamp lamp. Answer: lamp lamp lamp lamp."
+  },
+  {
+   "family": "held",
+   "i": 61,
+   "correct": 1,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: JACKET pencil pepper. Step 2: JACKET pencil pepper pepper. Step 3: JACKET pencil pepper pepper pepper. Step 4: pepper pepper pepper pencil JACKET. Answer: pepper pepper pepper pencil JACKET."
+  },
+  {
+   "family": "held",
+   "i": 62,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: planet harbor wagon feather. Step 2: feather wagon harbor planet. Step 3: feather wagon wagon planet. Step 4: feather wagon planet wagon. Answer: feather wagon planet wagon."
+  },
+  {
+   "family": "held",
+   "i": 63,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: apple marble bridge harbor. Step 2: harbor bridge marble apple. Step 3: harbor bridge bridge apple. Step 4: harbor bridge bridge apple. Answer: harbor bridge bridge apple."
+  },
+  {
+   "family": "held",
+   "i": 64,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: stone ladder island. Step 2: island ladder stone. Step 3: island ladder ladder. Step 4: ladder ladder ladder. Answer: ladder ladder ladder."
+  },
+  {
+   "family": "held",
+   "i": 65,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: jacket pepper summit kettle. Step 2: kettle pepper summit jacket. Step 3: kettle kettle summit jacket. Step 4: kettle summit jacket. Answer: kettle summit jacket."
+  },
+  {
+   "family": "held",
+   "i": 66,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: candle harbor FEATHER. Step 2: candle harbor FEATHER. Step 3: candle harbor FEATHER. Step 4: candle FEATHER. Answer: candle FEATHER."
+  },
+  {
+   "family": "held",
+   "i": 67,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: cloud rocket pencil marble. Step 2: marble pencil rocket cloud. Step 3: marble pencil rocket cloud cloud. Step 4: marble cloud rocket pencil cloud. Answer: marble cloud rocket pencil cloud."
+  },
+  {
+   "family": "held",
+   "i": 68,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: pencil summit rocket. Step 2: rocket summit pencil. Step 3: rocket summit pencil silver. Step 4: rocket summit pencil silver. Step 5: rocket pencil silver. Answer: rocket pencil silver."
+  },
+  {
+   "family": "held",
+   "i": 69,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: button GARDEN saddle. Step 2: button GARDEN GARDEN. Step 3: button GARDEN GARDEN cloud. Step 4: cloud GARDEN GARDEN button. Step 5: GARDEN GARDEN cloud button. Answer: GARDEN GARDEN cloud button."
+  },
+  {
+   "family": "held",
+   "i": 70,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: feather window pepper. Step 2: feather feather pepper. Step 3: feather feather pepper. Step 4: feather feather pepper feather. Step 5: feather feather pepper feather violin. Answer: feather feather pepper feather violin."
+  },
+  {
+   "family": "held",
+   "i": 71,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: lantern cloud harbor river. Step 2: lantern cloud harbor river river. Step 3: lantern cloud harbor river. Step 4: river harbor cloud lantern. Step 5: river harbor cloud lantern forest. Answer: river harbor cloud lantern forest."
+  },
+  {
+   "family": "held",
+   "i": 72,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: CANDLE compass lantern. Step 2: CANDLE compass lantern lantern. Step 3: CANDLE compass compass lantern. Step 4: CANDLE compass compass lantern lantern. Answer: CANDLE compass compass lantern lantern."
+  },
+  {
+   "family": "held",
+   "i": 73,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: pepper violin. Step 2: pepper violin. Step 3: pepper violin. Step 4: violin pepper. Answer: violin pepper."
+  },
+  {
+   "family": "held",
+   "i": 74,
+   "correct": 1,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: mirror falcon tunnel. Step 2: tunnel falcon mirror. Step 3: tunnel mirror falcon. Step 4: falcon mirror tunnel. Step 5: falcon mirror tunnel river. Answer: falcon mirror tunnel river."
+  },
+  {
+   "family": "held",
+   "i": 75,
+   "correct": 1,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: feather tunnel ladder. Step 2: ladder tunnel feather. Step 3: tunnel ladder feather. Step 4: feather ladder tunnel. Step 5: ladder tunnel. Answer: ladder tunnel."
+  },
+  {
+   "family": "held",
+   "i": 76,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: feather basket cloud. Step 2: feather basket cloud cloud. Step 3: feather cloud basket cloud. Step 4: cloud cloud basket feather. Step 5: cloud cloud basket feather timber. Answer: cloud cloud basket feather timber."
+  },
+  {
+   "family": "held",
+   "i": 77,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: timber river meadow. Step 2: meadow river timber. Step 3: meadow meadow timber. Step 4: meadow meadow timber. Answer: meadow meadow timber."
+  },
+  {
+   "family": "held",
+   "i": 78,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: garden meadow candle falcon. Step 2: falcon candle meadow garden. Step 3: falcon candle meadow garden. Step 4: falcon candle meadow GARDEN. Answer: falcon candle meadow GARDEN."
+  },
+  {
+   "family": "held",
+   "i": 79,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: basket ribbon. Step 2: basket basket ribbon. Step 3: basket basket basket ribbon. Step 4: basket basket basket RIBBON. Answer: basket basket basket RIBBON."
+  },
+  {
+   "family": "held",
+   "i": 80,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: lantern river jacket river. Step 2: lantern river jacket river. Step 3: river jacket river lantern. Step 4: river jacket river lantern. Step 5: lantern river jacket river. Answer: lantern river jacket river."
+  },
+  {
+   "family": "held",
+   "i": 81,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: ribbon rocket mirror. Step 2: ribbon rocket rocket. Step 3: ribbon rocket. Step 4: rocket rocket. Step 5: rocket rocket. Answer: rocket rocket."
+  },
+  {
+   "family": "held",
+   "i": 82,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: field candle ladder. Step 2: field candle ladder ladder. Step 3: ladder ladder candle field. Step 4: ladder ladder field candle. Answer: ladder ladder field candle."
+  },
+  {
+   "family": "held",
+   "i": 83,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: summit falcon window basket. Step 2: summit falcon window basket basket. Step 3: summit falcon window BASKET basket. Step 4: summit falcon window BASKET basket basket. Step 5: basket basket basket window falcon summit. Answer: basket basket basket window falcon summit."
+  },
+  {
+   "family": "held",
+   "i": 84,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: valley planet. Step 2: planet valley. Step 3: planet planet valley. Step 4: valley planet planet. Answer: valley planet planet."
+  },
+  {
+   "family": "held",
+   "i": 85,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: bridge jacket wagon kettle. Step 2: bridge bridge jacket wagon kettle. Step 3: bridge bridge jacket wagon. Step 4: bridge bridge jacket wagon. Step 5: bridge bridge jacket wagon jacket. Answer: bridge bridge jacket wagon jacket."
+  },
+  {
+   "family": "held",
+   "i": 86,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: bridge planet silver summit. Step 2: bridge planet planet planet summit. Step 3: bridge planet planet summit. Step 4: bridge planet planet planet summit. Step 5: planet planet planet planet summit. Answer: planet planet planet planet summit."
+  },
+  {
+   "family": "held",
+   "i": 87,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: falcon stone island. Step 2: falcon stone island. Step 3: falcon stone island island. Step 4: falcon stone island ISLAND. Answer: falcon stone island ISLAND."
+  },
+  {
+   "family": "held",
+   "i": 88,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: window bridge planet. Step 2: window bridge bridge. Step 3: bridge bridge window. Step 4: bridge bridge window timber. Answer: bridge bridge window timber."
+  },
+  {
+   "family": "held",
+   "i": 89,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: compass basket. Step 2: compass compass basket. Step 3: compass compass basket bridge. Step 4: bridge basket compass compass. Step 5: compass compass basket bridge. Answer: compass compass basket bridge."
+  },
+  {
+   "family": "held",
+   "i": 90,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: candle mirror jacket lantern. Step 2: lantern jacket mirror candle. Step 3: lantern jacket mirror candle candle. Step 4: lantern jacket mirror candle CANDLE. Answer: lantern jacket mirror candle CANDLE."
+  },
+  {
+   "family": "held",
+   "i": 91,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: planet field meadow. Step 2: planet field meadow. Step 3: planet field meadow planet. Step 4: planet field meadow planet planet. Step 5: planet field meadow planet planet. Answer: planet field meadow planet planet."
+  },
+  {
+   "family": "held",
+   "i": 92,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: feather lantern apple. Step 2: apple feather lantern. Step 3: lantern feather apple. Step 4: apple feather lantern. Answer: apple feather lantern."
+  },
+  {
+   "family": "held",
+   "i": 93,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: falcon orange cloud. Step 2: cloud orange falcon. Step 3: falcon orange cloud. Step 4: cloud orange falcon. Step 5: falcon orange cloud. Answer: falcon orange cloud."
+  },
+  {
+   "family": "held",
+   "i": 94,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: ladder forest CANDLE. Step 2: ladder ladder forest CANDLE. Step 3: forest ladder ladder CANDLE. Step 4: forest ladder ladder CANDLE. Answer: forest ladder ladder CANDLE."
+  },
+  {
+   "family": "held",
+   "i": 95,
+   "correct": 1,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: timber pepper. Step 2: pepper timber. Step 3: timber pepper. Step 4: pepper timber. Step 5: timber pepper. Answer: timber pepper."
+  },
+  {
+   "family": "held",
+   "i": 96,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: mirror kettle island. Step 2: mirror mirror kettle. Step 3: kettle mirror mirror. Step 4: mirror mirror kettle. Answer: mirror mirror kettle."
+  },
+  {
+   "family": "held",
+   "i": 97,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: timber lantern kettle falcon. Step 2: falcon kettle lantern timber. Step 3: falcon falcon lantern timber. Step 4: timber falcon lantern falcon. Answer: timber falcon lantern falcon."
+  },
+  {
+   "family": "held",
+   "i": 98,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: CLOUD pencil mirror. Step 2: CLOUD pencil mirror mirror. Step 3: CLOUD pencil mirror mirror ladder. Step 4: CLOUD pencil mirror mirror mirror ladder. Step 5: CLOUD pencil mirror mirror mirror LADDER. Answer: CLOUD pencil mirror mirror mirror LADDER."
+  },
+  {
+   "family": "held",
+   "i": 99,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: garden window feather kettle. Step 2: garden window feather feather. Step 3: feather feather feather window garden. Step 4: feather feather feather window garden. Answer: feather feather feather window garden."
+  },
+  {
+   "family": "held",
+   "i": 100,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: cloud SILVER button. Step 2: cloud SILVER button. Step 3: cloud SILVER button button. Step 4: cloud SILVER button. Answer: cloud SILVER button."
+  },
+  {
+   "family": "held",
+   "i": 101,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: river basket pencil. Step 2: pencil basket river. Step 3: pencil basket river. Step 4: basket river. Answer: basket river."
+  },
+  {
+   "family": "held",
+   "i": 102,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: island cloud lantern. Step 2: lantern cloud island. Step 3: lantern cloud island meadow. Step 4: lantern cloud island meadow. Step 5: meadow island cloud lantern. Answer: meadow island cloud lantern."
+  },
+  {
+   "family": "held",
+   "i": 103,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: planet falcon. Step 2: falcon planet. Step 3: falcon planet wagon. Step 4: falcon planet wagon. Step 5: falcon planet wagon. Answer: falcon planet wagon."
+  },
+  {
+   "family": "held",
+   "i": 104,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: lamp forest VALLEY. Step 2: lamp forest VALLEY VALLEY. Step 3: lamp forest VALLEY VALLEY. Step 4: lamp VALLEY VALLEY forest. Answer: lamp VALLEY VALLEY forest."
+  },
+  {
+   "family": "held",
+   "i": 105,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: summit window saddle. Step 2: saddle window summit. Step 3: saddle window summit saddle. Step 4: saddle saddle summit window. Answer: saddle saddle summit window."
+  },
+  {
+   "family": "held",
+   "i": 106,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: cloud silver saddle. Step 2: cloud silver silver. Step 3: silver silver. Step 4: silver silver. Step 5: silver silver harbor. Answer: silver silver harbor."
+  },
+  {
+   "family": "held",
+   "i": 107,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: forest river cloud marble. Step 2: forest river cloud marble. Step 3: forest river cloud marble. Step 4: marble cloud river forest. Answer: marble cloud river forest."
+  },
+  {
+   "family": "held",
+   "i": 108,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: jacket ribbon. Step 2: jacket jacket ribbon. Step 3: jacket jacket ribbon cloud. Step 4: jacket jacket ribbon cloud cloud. Step 5: jacket jacket ribbon cloud cloud rocket. Answer: jacket jacket ribbon cloud cloud rocket."
+  },
+  {
+   "family": "held",
+   "i": 109,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: orange ribbon pepper stone. Step 2: stone pepper ribbon orange. Step 3: stone stone pepper orange. Step 4: stone stone pepper ORANGE. Answer: stone stone pepper ORANGE."
+  },
+  {
+   "family": "held",
+   "i": 110,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: HARBOR lantern marble. Step 2: HARBOR HARBOR lantern marble. Step 3: HARBOR HARBOR lantern marble wagon. Step 4: HARBOR HARBOR lantern marble wagon. Step 5: HARBOR HARBOR lantern marble wagon. Answer: HARBOR HARBOR lantern marble wagon."
+  },
+  {
+   "family": "held",
+   "i": 111,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: silver saddle. Step 2: saddle silver. Step 3: saddle saddle. Step 4: saddle saddle silver. Answer: saddle saddle silver."
+  },
+  {
+   "family": "held",
+   "i": 112,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: bridge river lantern pencil. Step 2: bridge river lantern lantern pencil. Step 3: bridge river lantern pencil. Step 4: bridge river lantern pencil pencil. Step 5: bridge river pencil lantern pencil. Answer: bridge river pencil lantern pencil."
+  },
+  {
+   "family": "held",
+   "i": 113,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: marble stone. Step 2: marble marble stone. Step 3: marble marble marble stone. Step 4: marble marble marble stone cloud. Answer: marble marble marble stone cloud."
+  },
+  {
+   "family": "held",
+   "i": 114,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: lantern silver pepper. Step 2: pepper silver lantern. Step 3: pepper lantern silver. Step 4: pepper lantern silver silver. Step 5: pepper lantern silver SILVER. Answer: pepper lantern silver SILVER."
+  },
+  {
+   "family": "held",
+   "i": 115,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: FEATHER timber mirror. Step 2: mirror timber FEATHER. Step 3: FEATHER timber mirror. Step 4: FEATHER timber mirror. Step 5: mirror timber FEATHER. Answer: mirror timber FEATHER."
+  },
+  {
+   "family": "held",
+   "i": 116,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: saddle rocket. Step 2: saddle saddle rocket. Step 3: rocket saddle saddle. Step 4: rocket saddle saddle saddle. Step 5: saddle saddle saddle rocket. Answer: saddle saddle saddle rocket."
+  },
+  {
+   "family": "held",
+   "i": 117,
+   "correct": 0,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: field valley saddle. Step 2: saddle valley field. Step 3: saddle valley valley. Step 4: saddle valley valley. Answer: saddle valley valley."
+  },
+  {
+   "family": "held",
+   "i": 118,
+   "correct": 0,
+   "steps_written": 5,
+   "n_steps": 5,
+   "text": "Step 1: island lamp mirror kettle. Step 2: island lamp mirror kettle. Step 3: island kettle mirror lamp. Step 4: lamp mirror kettle island. Step 5: lamp mirror kettle island. Answer: lamp mirror kettle island."
+  },
+  {
+   "family": "held",
+   "i": 119,
+   "correct": 1,
+   "steps_written": 4,
+   "n_steps": 4,
+   "text": "Step 1: candle FIELD pencil. Step 2: candle FIELD pencil pencil. Step 3: candle FIELD pencil pencil pencil. Step 4: pencil pencil pencil FIELD candle. Answer: pencil pencil pencil FIELD candle."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Quote the instruction: writing each instruction into its step reduces misreading in small models
 
-Bentley Moon · ORCID 0009-0003-0053-1661 · futurisminstitute@gmail.com · preprint, 2026-10-28
+Bentley Moon · ORCID 0009-0003-0053-1661 · futurisminstitute@gmail.com · preprint, 2026-10-28 · version 1.1.0, 2026-12-01
 
 ## Abstract
 
@@ -44,12 +44,13 @@ token budget the quoted models saw fewer problems (about 1,960 against 2,256 for
 
 ## 2. What the failures are
 
-On the held family, most wrong answers from unquoted models contain no arithmetic error at all. Among wrong
-replies to problems containing "Square it", a correct squaring step was missing in 270 of 350 (Qwen) and 589 of 656
-(SmolLM). The model either dropped the step or wrote it as multiplication by a constant ("21 x 2 = 42").
+On the held family, most wrong answers from unquoted models contain no arithmetic error at all. In the earlier
+unquoted runs (D2-D4), among wrong replies to problems containing "Square it", a correct squaring step was missing
+in 305 of 350 (Qwen) and 601 of 656 (SmolLM). The model either dropped the step or wrote it as multiplication by a constant ("21 x 2 = 42").
 
 Two tests separate this from a lack of skill:
-- **Length is not the cause.** Six-step problems with familiar operations are solved 0.98-0.99 of the time.
+- **Length is not the main cause.** Qwen solves six-step problems with familiar operations 0.98 of the time.
+  SmolLM solves them 0.61 of the time, against 0.07 when they contain the new operations.
 - **The model can square.** Given a step already written as "square 45 =", with the true value nowhere in
   context, Qwen computes it correctly 0.90 of the time.
 
@@ -79,10 +80,10 @@ A check that verifies each step's arithmetic cannot see these failures, because 
 | SmolLM, unquoted | 0.07-0.11 | 0.12 | 0.16 |
 | SmolLM, quoted | 0.48-0.51 | 0.49 | 0.51 |
 
-**What remains.** For quoted Qwen, 31 of 1,080 held, newop and novel solve replies were wrong; none misread an
-instruction. 25 were arithmetic slips, mostly in products above 1,000. The model's own step check passed 24 of 25
+**What remains.** For quoted Qwen, 31 of 360 held and newop solve replies were wrong. One left out a familiar
+instruction; none dropped or replaced an unfamiliar one. 25 were arithmetic slips, mostly in products above 1,000. The model's own step check passed 24 of 25
 of them: the checker shares the solver's arithmetic limit. A check that recomputes each product by a second route
-(splitting into tens or hundreds) flagged 0.61 of such slips in a follow-up experiment.
+(splitting into tens or hundreds) flagged 20 of 32 such slips (0.62) in a follow-up experiment.
 
 **A second task (T).** Word-editing chains ("Start with: lamp river stone. Reverse the words. Uppercase word
 2."), trained on reverse, uppercase, drop, append and swap, and tested on chains containing "Sort the words." and
@@ -107,7 +108,7 @@ gain comes from writing the operation's name beside the work.
 
 - **Quoting (D11, D12):** all 8 registered predictions held.
 - **Data and generalisation (DX):** 6 of 8 registered checks held. SmolLM's quoted held accuracy did not rise with
-  data (predicted +0.10, observed +0.00 to +0.03), and a recipe combining quoting with a problem-reading check and
+  data (predicted at least +0.10 from 400k to 1.6M tokens on seeds 0-2, observed +0.03), and a recipe combining quoting with a problem-reading check and
   masked mistakes scored 0.78 held (predicted at least 0.88).
 - **Second task (T):** 2 of 3 held. The miss: unquoted failures were predicted to change the step count, the
   arithmetic signature of misreading, in at least 0.30 of cases. They did in 0.01; in text the misreading shows as a
@@ -123,15 +124,19 @@ gain comes from writing the operation's name beside the work.
   scratchpads (Nye et al., 2021, arXiv:2112.00114) and chain-of-thought (Wei et al., 2022, arXiv:2201.11903).
 - **Checking steps:** checking each step rather than the final answer is studied as process supervision (Lightman
   et al., 2023, arXiv:2305.20050).
-- **Re-reading:** having a model read the question again at inference improves reasoning (RE2; Xu et al., EMNLP
-  2024, arXiv:2309.06275). Our change is the step-local, trained version: each step re-reads the one instruction
-  it executes, inside the training records. A prompt-level test in larger models (QP) is the direct comparison
-  and is registered.
-- **Instruction chains:** instruction tuning on chains of subtasks is studied as Chain-of-Instructions (Hayati et
-  al., AAAI 2025, arXiv:2402.11532).
-- **Our contribution** is narrower. A step that cites the instruction it executes repairs a reading failure that
-  step-level checking cannot detect. The effect is measured against matched controls, data scaling and unseen
-  operations.
+- **Re-reading:** giving a model the question twice at inference improves reasoning in large models (RE2; Xu et
+  al., EMNLP 2024, arXiv:2309.06275). Quoting is learned in fine-tuning. Each step restates only the instruction it
+  carries out, and the restated words stay in the trace, where they can be compared with the problem. The two have
+  not been compared directly. Rereading at inference and in training on the same records is registered (Section 7),
+  as is a prompt-level test in larger models (QP).
+- **Instruction chains:** Chain-of-Instructions fine-tunes models on tasks built from chained instructions, where
+  each subtask's output is the next one's input (Hayati et al., AAAI 2025, arXiv:2402.11532). Its training records
+  state the instructions only in the prompt. Training on our problems laid out one numbered instruction per line,
+  without quotes, is registered.
+- **Content against position:** Ebrahimi et al. (2024, arXiv:2408.05506) trace failures of length generalisation in
+  transformers to the difficulty of reaching a place in the context by its index, and find that addressing by
+  content avoids it. Our label results fit that account. A label holding the operation's name helped and a label
+  holding only the instruction's number did not. That work studies parity scratchpads and does not compare labels.
 - **Copying mechanisms:** transformers copy earlier tokens through induction heads (Olsson et al., 2022,
   arXiv:2209.11895). A quoted step asks the model to copy the instruction's words forward before acting on them,
   which may explain why the content matters and a bare pointer does not; we did not test the mechanism.
@@ -140,8 +145,20 @@ gain comes from writing the operation's name beside the work.
   already has, which is the case quoting helps; new procedures (the word-edit task) it helps less.
 - **Planted instructions:** text in the input that a model treats as an instruction is studied as indirect prompt
   injection (Greshake et al., 2023, arXiv:2302.12173). Marking which input is data reduces it (spotlighting; Hines et
-  al., 2024, arXiv:2403.14720). Our notes are a small, labelled version of that setting.
+  al., 2024, arXiv:2403.14720), and so does training a model to rank instructions by their source (Wallace et al.,
+  2024, arXiv:2404.13208). Jia et al. (2026, arXiv:2610.24048) compare agents with visible reasoning switched on and
+  off; reasoning lowered how often one model family followed injected text and raised it for two other models. Our notes
+  are a small, labelled version of that setting, in which the trace format is the thing varied.
 - **Adapter:** LoRA is Hu et al. (2021, arXiv:2106.09685).
+
+**What may be new here.** We found no earlier work, in a search of 2026-12-01, that does any of the following:
+- trains on worked solutions in which each step names, in quotation marks, the instruction it carries out;
+- compares labels that point to the instruction by number, name its operation in one word, or quote it in full,
+  under the same budget, and finds that the one-word name comes close to the full quote on the held-out operations but
+  falls behind it on operations never trained;
+- measures the tradeoff in Section 6. The quoted trace shows which instruction each step followed, so comparing
+  it with the problem catches an obeyed note, and the same quoting model obeys planted notes far more often than
+  the unquoted one.
 
 ## 6. Limitations
 
@@ -166,5 +183,23 @@ gain comes from writing the operation's name beside the work.
 
 ## 7. Reproducibility
 
-The pre-registrations, scoring code, result files and raw replies are available on request at the address above.
-The code runs with Python, PyTorch, Transformers and PEFT on a 16 GB Apple M4 (MPS); one run takes about 1-2 hours.
+The repository holds everything behind the numbers in this paper:
+- `records/`: the registration written before each experiment, the result note written after it, and the rows of
+  the deviations ledger that concern these experiments.
+- `replies/`: every model reply a number here is computed from, with the score given at the time.
+- `code/`: the problem generator and the training and scoring code as they ran.
+- `MANIFEST.json`: the SHA-256 of every file, where each came from in the lab, and the few lines changed in
+  copying (internal file paths and process notes).
+
+`python reproduce.py check` regenerates every evaluation problem from its seed, re-scores every reply, recomputes
+each number in this paper and the README, and fails on any mismatch or on any number it cannot account for. It
+needs Python 3 and no other package, and it makes no model calls. Training and evaluation used PyTorch,
+Transformers and PEFT on a 16 GB Apple M4 (MPS). Training one adapter on 400k tokens took a median of 31 minutes;
+evaluation time was not recorded.
+
+Version 1.1.0 corrects five statements of version 1.0.1 that the recomputation did not support. CHANGELOG.md gives
+each one's old and new text. The abstract's numbers are unchanged.
+
+Four controls asked for in an outside review are registered and not yet run: rereading the whole problem, training
+on the instruction chain without quotes, a label of neutral filler with the same token count as the quote, and whether
+quotes stay faithful when the model is pressed to hide an obeyed note (`records/PREREG_QC_20261201.md`).

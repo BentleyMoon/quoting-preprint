@@ -1,0 +1,2713 @@
+{
+ "cond": "chain_mixed",
+ "seed": 1,
+ "steps": 1102,
+ "tokens": 1600345,
+ "unique_tasks": 8816,
+ "train_s": 8486.2,
+ "peak_gb": 9.27,
+ "last_loss": 0.01835879683494568,
+ "device": "mps",
+ "eval": [
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 0,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 4 = 48. Step 2: 48 + 13 = 61. Step 3: 61 + 19 = 80. Step 4: 80 - 11 = 69. Step 5: 69 - 7 = 62. Answer: 62. Check: 12 x 4 is 48, as written; 48 + 13 is 61, as written; 61 + 19 is 80, as written; 80 - 11 is 69, as written; 69 - 7 is 62, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 1,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 15 = 21. Step 2: 21 x 5 = 105. Step 3: 105 + 19 = 124. Step 4: 124 x 4 = 508. Step 5: 508 - 6 = 502. Answer: 502. Check: 6 + 15 is 21, as written; 21 x 5 is 105, as written; 105 + 19 is 124, as written; 124 x 4 is 508, as written; 508 - 6 is 502, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 2,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 5 = 55. Step 2: 55 + 7 = 62. Step 3: 62 - 10 = 52. Step 4: 52 + 2 = 54. Answer: 54. Check: 11 x 5 is 55, as written; 55 + 7 is 62, as written; 62 - 10 is 52, as written; 52 + 2 is 54, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 3,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 15 = -8. Step 2: -8 - 15 = -23. Step 3: -23 + 12 = -11. Step 4: -11 + 11 = 0. Step 5: 0 x 2 = 0. Answer: 0. Check: 7 - 15 is -8, as written; -8 - 15 is -23, as written; -23 + 12 is -11, as written; -11 + 11 is 0, as written; 0 x 2 is 0, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 4,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 4 = 20. Step 2: 20 + 5 = 25. Step 3: 25 x 3 = 75. Step 4: 75 + 3 = 78. Answer: 78. Check: 5 x 4 is 20, as written; 20 + 5 is 25, as written; 25 x 3 is 75, as written; 75 + 3 is 78, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 5,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 6 = -4. Step 2: -4 - 12 = -16. Step 3: -16 x 5 = -80. Step 4: -80 - 3 = -83. Step 5: -83 + 4 = -79. Answer: -79. Check: 2 - 6 is -4, as written; -4 - 12 is -16, as written; -16 x 5 is -80, as written; -80 - 3 is -83, as written; -83 + 4 is -79, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 6,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 2 = 4. Step 2: 4 - 13 = -9. Step 3: -9 x 3 = -27. Answer: -27. Check: 2 x 2 is 4, as written; 4 - 13 is -9, as written; -9 x 3 is -27, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 7,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 11 = 0. Step 2: 0 x 5 = 0. Step 3: 0 - 4 = -4. Step 4: -4 - 9 = -13. Step 5: -13 x 3 = -39. Answer: -39. Check: 11 - 11 is 0, as written; 0 x 5 is 0, as written; 0 - 4 is -4, as written; -4 - 9 is -13, as written; -13 x 3 is -39, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 8,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 6 = 12. Step 2: 12 + 13 = 25. Step 3: 25 - 18 = 7. Step 4: 7 + 13 = 20. Answer: 20. Check: 6 + 6 is 12, as written; 12 + 13 is 25, as written; 25 - 18 is 7, as written; 7 + 13 is 20, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 9,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 2 = 20. Step 2: 20 - 3 = 17. Step 3: 17 + 19 = 36. Step 4: 36 x 4 = 144. Step 5: 144 - 8 = 136. Answer: 136. Check: 10 x 2 is 20, as written; 20 - 3 is 17, as written; 17 + 19 is 36, as written; 36 x 4 is 144, as written; 144 - 8 is 136, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 10,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 18 = -14. Step 2: -14 x 3 = -42. Step 3: -42 + 10 = -32. Answer: -32. Check: 4 - 18 is -14, as written; -14 x 3 is -42, as written; -42 + 10 is -32, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 11,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 4 = 8. Step 2: 8 x 5 = 40. Step 3: 40 - 17 = 23. Step 4: 23 - 12 = 11. Answer: 11. Check: 2 x 4 is 8, as written; 8 x 5 is 40, as written; 40 - 17 is 23, as written; 23 - 12 is 11, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 12,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 19 = -8. Step 2: -8 + 3 = -5. Step 3: -5 + 19 = 14. Step 4: 14 x 5 = 70. Step 5: 70 + 19 = 89. Answer: 89. Check: 11 - 19 is -8, as written; -8 + 3 is -5, as written; -5 + 19 is 14, as written; 14 x 5 is 70, as written; 70 + 19 is 89, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 13,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 4 = -1. Step 2: -1 x 4 = -4. Step 3: -4 - 10 = -14. Step 4: -14 x 4 = -56. Step 5: -56 - 13 = -69. Answer: -69. Check: 3 - 4 is -1, as written; -1 x 4 is -4, as written; -4 - 10 is -14, as written; -14 x 4 is -56, as written; -56 - 13 is -69, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 14,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 19 = 30. Step 2: 30 x 4 = 120. Step 3: 120 + 4 = 124. Step 4: 124 - 5 = 119. Step 5: 119 + 4 = 123. Answer: 123. Check: 11 + 19 is 30, as written; 30 x 4 is 120, as written; 120 + 4 is 124, as written; 124 - 5 is 119, as written; 119 + 4 is 123, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 15,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 12 = -8. Step 2: -8 - 17 = -25. Step 3: -25 - 13 = -38. Step 4: -38 - 18 = -56. Answer: -56. Check: 4 - 12 is -8, as written; -8 - 17 is -25, as written; -25 - 13 is -38, as written; -38 - 18 is -56, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 16,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 9 = -2. Step 2: -2 + 11 = 9. Step 3: 9 + 9 = 18. Step 4: 18 - 14 = 4. Step 5: 4 x 5 = 20. Answer: 20. Check: 7 - 9 is -2, as written; -2 + 11 is 9, as written; 9 + 9 is 18, as written; 18 - 14 is 4, as written; 4 x 5 is 20, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 17,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 4 = 6. Step 2: 6 - 18 = -12. Step 3: -12 x 4 = -48. Step 4: -48 x 5 = -240. Answer: -240. Check: 2 + 4 is 6, as written; 6 - 18 is -12, as written; -12 x 4 is -48, as written; -48 x 5 is -240, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 18,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 3 = 21. Step 2: 21 x 3 = 63. Step 3: 63 + 7 = 70. Step 4: 70 + 11 = 81. Answer: 81. Check: 7 x 3 is 21, as written; 21 x 3 is 63, as written; 63 + 7 is 70, as written; 70 + 11 is 81, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 19,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 4 = 14. Step 2: 14 x 3 = 42. Step 3: 42 - 4 = 38. Step 4: 38 - 4 = 34. Step 5: 34 + 13 = 47. Answer: 47. Check: 10 + 4 is 14, as written; 14 x 3 is 42, as written; 42 - 4 is 38, as written; 38 - 4 is 34, as written; 34 + 13 is 47, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 20,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 14 = -11. Step 2: -11 - 7 = -18. Step 3: -18 - 14 = -32. Step 4: -32 + 18 = -14. Answer: -14. Check: 3 - 14 is -11, as written; -11 - 7 is -18, as written; -18 - 14 is -32, as written; -32 + 18 is -14, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 21,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 5 = 16. Step 2: 16 + 11 = 27. Step 3: 27 + 8 = 35. Step 4: 35 - 14 = 21. Answer: 21. Check: 11 + 5 is 16, as written; 16 + 11 is 27, as written; 27 + 8 is 35, as written; 35 - 14 is 21, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 22,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 - 11 = -2. Step 2: -2 x 4 = -8. Step 3: -8 - 8 = -16. Step 4: -16 - 9 = -25. Answer: -25. Check: 9 - 11 is -2, as written; -2 x 4 is -8, as written; -8 - 8 is -16, as written; -16 - 9 is -25, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 23,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 12 = 22. Step 2: 22 + 12 = 34. Step 3: 34 - 6 = 28. Step 4: 28 - 14 = 14. Answer: 14. Check: 10 + 12 is 22, as written; 22 + 12 is 34, as written; 34 - 6 is 28, as written; 28 - 14 is 14, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 24,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 17 = -10. Step 2: -10 + 16 = 6. Step 3: 6 x 3 = 18. Answer: 18. Check: 7 - 17 is -10, as written; -10 + 16 is 6, as written; 6 x 3 is 18, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 25,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 16 = 20. Step 2: 20 + 13 = 33. Step 3: 33 x 2 = 66. Step 4: 66 + 10 = 76. Answer: 76. Check: 4 + 16 is 20, as written; 20 + 13 is 33, as written; 33 x 2 is 66, as written; 66 + 10 is 76, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 26,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 2 = 8. Step 2: 8 + 5 = 13. Step 3: 13 - 6 = 7. Step 4: 7 - 11 = -4. Step 5: -4 - 9 = -13. Answer: -13. Check: 6 + 2 is 8, as written; 8 + 5 is 13, as written; 13 - 6 is 7, as written; 7 - 11 is -4, as written; -4 - 9 is -13, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 27,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 15 = 22. Step 2: 22 - 8 = 14. Step 3: 14 - 12 = 2. Step 4: 2 + 2 = 4. Step 5: 4 + 7 = 11. Answer: 11. Check: 7 + 15 is 22, as written; 22 - 8 is 14, as written; 14 - 12 is 2, as written; 2 + 2 is 4, as written; 4 + 7 is 11, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 28,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 4 = 13. Step 2: 13 + 2 = 15. Step 3: 15 + 5 = 20. Step 4: 20 - 5 = 15. Step 5: 15 + 2 = 17. Answer: 17. Check: 9 + 4 is 13, as written; 13 + 2 is 15, as written; 15 + 5 is 20, as written; 20 - 5 is 15, as written; 15 + 2 is 17, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 29,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 + 19 = 22. Step 2: 22 + 16 = 38. Step 3: 38 - 2 = 36. Step 4: 36 + 13 = 49. Answer: 49. Check: 3 + 19 is 22, as written; 22 + 16 is 38, as written; 38 - 2 is 36, as written; 36 + 13 is 49, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 30,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 7 = 16. Step 2: 16 - 2 = 14. Step 3: 14 - 7 = 7. Step 4: 7 - 12 = -5. Answer: -5. Check: 9 + 7 is 16, as written; 16 - 2 is 14, as written; 14 - 7 is 7, as written; 7 - 12 is -5, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 31,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 4 = 32. Step 2: 32 + 13 = 45. Step 3: 45 + 6 = 51. Step 4: 51 + 8 = 59. Answer: 59. Check: 8 x 4 is 32, as written; 32 + 13 is 45, as written; 45 + 6 is 51, as written; 51 + 8 is 59, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 32,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 5 = 20. Step 2: 20 - 19 = 1. Step 3: 1 - 5 = -4. Step 4: -4 x 4 = -16. Step 5: -16 x 5 = -80. Answer: -80. Check: 4 x 5 is 20, as written; 20 - 19 is 1, as written; 1 - 5 is -4, as written; -4 x 4 is -16, as written; -16 x 5 is -80, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 33,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 + 14 = 19. Step 2: 19 - 19 = 0. Step 3: 0 x 5 = 0. Step 4: 0 - 8 = -8. Step 5: -8 - 4 = -12. Answer: -12. Check: 5 + 14 is 19, as written; 19 - 19 is 0, as written; 0 x 5 is 0, as written; 0 - 8 is -8, as written; -8 - 4 is -12, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 34,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 19 = -13. Step 2: -13 - 13 = -26. Step 3: -26 - 10 = -36. Answer: -36. Check: 6 - 19 is -13, as written; -13 - 13 is -26, as written; -26 - 10 is -36, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 35,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 2 = 8. Step 2: 8 x 4 = 32. Step 3: 32 x 5 = 160. Step 4: 160 x 3 = 480. Step 5: 480 x 2 = 960. Answer: 960. Check: 4 x 2 is 8, as written; 8 x 4 is 32, as written; 32 x 5 is 160, as written; 160 x 3 is 480, as written; 480 x 2 is 960, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 36,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 14 = -3. Step 2: -3 + 5 = 2. Step 3: 2 x 3 = 6. Answer: 6. Check: 11 - 14 is -3, as written; -3 + 5 is 2, as written; 2 x 3 is 6, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 37,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 - 19 = -9. Step 2: -9 x 3 = -27. Step 3: -27 + 6 = -21. Answer: -21. Check: 10 - 19 is -9, as written; -9 x 3 is -27, as written; -27 + 6 is -19, not -21, so step 3 is wrong. Corrected from step 3: Step 3: -27 + 6 = -21. Answer: -21."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 38,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 7 = 14. Step 2: 14 + 10 = 24. Step 3: 24 + 12 = 36. Answer: 36. Check: 7 + 7 is 14, as written; 14 + 10 is 24, as written; 24 + 12 is 36, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 39,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 2 = 16. Step 2: 16 - 19 = -3. Step 3: -3 - 12 = -15. Answer: -15. Check: 8 x 2 is 16, as written; 16 - 19 is -3, as written; -3 - 12 is -15, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 40,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 5 = -1. Step 2: -1 + 10 = 9. Step 3: 9 - 4 = 5. Answer: 5. Check: 4 - 5 is -1, as written; -1 + 10 is 9, as written; 9 - 4 is 5, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 41,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 4 = 40. Step 2: 40 x 5 = 200. Step 3: 200 - 7 = 193. Step 4: 193 x 3 = 579. Answer: 579. Check: 10 x 4 is 40, as written; 40 x 5 is 200, as written; 200 - 7 is 193, as written; 193 x 3 is 579, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 42,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 15 = -8. Step 2: -8 x 5 = -40. Step 3: -40 - 9 = -49. Step 4: -49 x 2 = -98. Answer: -98. Check: 7 - 15 is -8, as written; -8 x 5 is -40, as written; -40 - 9 is -49, as written; -49 x 2 is -98, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 43,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 - 5 = 7. Step 2: 7 - 9 = -2. Step 3: -2 - 10 = -12. Step 4: -12 - 16 = -28. Step 5: -28 - 13 = -41. Answer: -41. Check: 12 - 5 is 7, as written; 7 - 9 is -2, as written; -2 - 10 is -12, as written; -12 - 16 is -28, as written; -28 - 13 is -41, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 44,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 5 = 60. Step 2: 60 - 6 = 54. Step 3: 54 - 11 = 43. Step 4: 43 - 14 = 29. Step 5: 29 x 4 = 116. Answer: 116. Check: 12 x 5 is 60, as written; 60 - 6 is 54, as written; 54 - 11 is 43, as written; 43 - 14 is 29, as written; 29 x 4 is 116, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 45,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 3 = 6. Step 2: 6 - 17 = -11. Step 3: -11 x 5 = -55. Step 4: -55 + 14 = -41. Step 5: -41 - 4 = -45. Answer: -45. Check: 2 x 3 is 6, as written; 6 - 17 is -11, as written; -11 x 5 is -55, as written; -55 + 14 is -41, as written; -41 - 4 is -45, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 46,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 2 = 8. Step 2: 8 + 9 = 17. Step 3: 17 x 5 = 85. Answer: 85. Check: 4 x 2 is 8, as written; 8 + 9 is 17, as written; 17 x 5 is 85, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 47,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 17 = -10. Step 2: -10 x 3 = -30. Step 3: -30 + 8 = -22. Answer: -22. Check: 7 - 17 is -10, as written; -10 x 3 is -30, as written; -30 + 8 is -22, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 48,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 4 = 8. Step 2: 8 - 3 = 5. Step 3: 5 x 2 = 10. Step 4: 10 - 12 = -2. Step 5: -2 - 8 = -10. Answer: -10. Check: 2 x 4 is 8, as written; 8 - 3 is 5, as written; 5 x 2 is 10, as written; 10 - 12 is -2, as written; -2 - 8 is -10, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 49,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 3 = 15. Step 2: 15 x 4 = 60. Step 3: 60 - 19 = 41. Step 4: 41 - 13 = 28. Answer: 28. Check: 5 x 3 is 15, as written; 15 x 4 is 60, as written; 60 - 19 is 41, as written; 41 - 13 is 28, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 50,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 + 13 = 16. Step 2: 16 + 14 = 30. Step 3: 30 - 2 = 28. Answer: 28. Check: 3 + 13 is 16, as written; 16 + 14 is 30, as written; 30 - 2 is 28, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 51,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 6 = 14. Step 2: 14 - 16 = -2. Step 3: -2 + 15 = 13. Step 4: 13 + 12 = 25. Answer: 25. Check: 8 + 6 is 14, as written; 14 - 16 is -2, as written; -2 + 15 is 13, as written; 13 + 12 is 25, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 52,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 3 = 9. Step 2: 9 x 3 = 27. Step 3: 27 + 2 = 30. Answer: 30. Check: 3 x 3 is 9, as written; 9 x 3 is 27, as written; 27 + 2 is 30, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 53,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 18 = -11. Step 2: -11 x 4 = -44. Step 3: -44 + 4 = -40. Step 4: -40 + 6 = -34. Step 5: -34 - 2 = -36. Answer: -36. Check: 7 - 18 is -11, as written; -11 x 4 is -44, as written; -44 + 4 is -40, as written; -40 + 6 is -34, as written; -34 - 2 is -36, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 54,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 3 = 4. Step 2: 4 x 5 = 20. Step 3: 20 - 13 = 7. Step 4: 7 x 3 = 21. Answer: 21. Check: 7 - 3 is 4, as written; 4 x 5 is 20, as written; 20 - 13 is 7, as written; 7 x 3 is 21, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 55,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 13 = 19. Step 2: 19 x 3 = 57. Step 3: 57 x 2 = 114. Step 4: 114 x 4 = 468. Answer: 468. Check: 6 + 13 is 19, as written; 19 x 3 is 57, as written; 57 x 2 is 114, as written; 114 x 4 is 468, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 56,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 13 = 21. Step 2: 21 - 19 = 2. Step 3: 2 x 4 = 8. Step 4: 8 - 12 = -4. Step 5: -4 - 11 = -15. Answer: -15. Check: 8 + 13 is 21, as written; 21 - 19 is 2, as written; 2 x 4 is 8, as written; 8 - 12 is -4, as written; -4 - 11 is -15, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 57,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 4 = 44. Step 2: 44 - 13 = 31. Step 3: 31 - 2 = 29. Step 4: 29 - 10 = 19. Step 5: 19 + 2 = 21. Answer: 21. Check: 11 x 4 is 44, as written; 44 - 13 is 31, as written; 31 - 2 is 29, as written; 29 - 10 is 19, as written; 19 + 2 is 21, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 58,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 5 = 30. Step 2: 30 - 6 = 24. Step 3: 24 - 17 = 7. Step 4: 7 - 18 = -11. Answer: -11. Check: 6 x 5 is 30, as written; 30 - 6 is 24, as written; 24 - 17 is 7, as written; 7 - 18 is -11, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "in",
+   "i": 59,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 12 = 16. Step 2: 16 - 14 = 2. Step 3: 2 x 3 = 6. Answer: 6. Check: 4 + 12 is 16, as written; 16 - 14 is 2, as written; 2 x 3 is 6, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 60,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 3 = 33. Step 2: 33 x 4 = 132. Step 3: 132 x 5 = 660. Step 4: 660 x 5 = 3300. Step 5: 3300 + 13 = 3313. Step 6: 3313 - 9 = 3294. Answer: 3294. Check: 11 x 3 is 33, as written; 33 x 4 is 132, as written; 132 x 5 is 660, as written; 660 x 5 is 3300, as written; 3300 + 13 is 3313, as written; 3313 - 9 is 3294, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 61,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 10 = 19. Step 2: 19 x 2 = 38. Step 3: 38 + 3 = 41. Step 4: 41 + 14 = 55. Step 5: 55 x 2 = 110. Step 6: 110 x 4 = 440. Answer: 440. Check: 9 + 10 is 19, as written; 19 x 2 is 38, as written; 38 + 3 is 41, as written; 41 + 14 is 55, as written; 55 x 2 is 110, as written; 110 x 4 is 440, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 62,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 10 = -4. Step 2: -4 x 4 = -16. Step 3: -16 + 4 = -12. Step 4: -12 x 4 = -48. Step 5: -48 x 2 = -96. Step 6: -96 x 5 = -480. Answer: -480. Check: 6 - 10 is -4, as written; -4 x 4 is -16, as written; -16 + 4 is -12, as written; -12 x 4 is -48, as written; -48 x 2 is -96, as written; -96 x 5 is -480, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 63,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 9 = 11. Step 2: 11 x 5 = 55. Step 3: 55 - 16 = 39. Step 4: 39 + 10 = 49. Step 5: 49 + 8 = 57. Step 6: 57 + 7 = 64. Answer: 64. Check: 2 + 9 is 11, as written; 11 x 5 is 55, as written; 55 - 16 is 39, as written; 39 + 10 is 49, as written; 49 + 8 is 57, as written; 57 + 7 is 64, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 64,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 2 = 14. Step 2: 14 - 16 = -2. Step 3: -2 + 7 = 5. Step 4: 5 + 4 = 9. Step 5: 9 x 4 = 36. Step 6: 36 x 5 = 180. Answer: 180. Check: 7 x 2 is 14, as written; 14 - 16 is -2, as written; -2 + 7 is 5, as written; 5 + 4 is 9, as written; 9 x 4 is 36, as written; 36 x 5 is 180, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 65,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 3 = 18. Step 2: 18 + 3 = 21. Step 3: 21 + 11 = 32. Step 4: 32 - 7 = 25. Step 5: 25 x 4 = 100. Answer: 100. Check: 6 x 3 is 18, as written; 18 + 3 is 21, as written; 21 + 11 is 32, as written; 32 - 7 is 25, as written; 25 x 4 is 100, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 66,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 5 = 15. Step 2: 15 x 3 = 45. Step 3: 45 - 7 = 38. Step 4: 38 + 8 = 46. Step 5: 46 x 3 = 138. Step 6: 138 - 9 = 129. Answer: 129. Check: 3 x 5 is 15, as written; 15 x 3 is 45, as written; 45 - 7 is 38, as written; 38 + 8 is 46, as written; 46 x 3 is 138, as written; 138 - 9 is 129, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 67,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 3 = 14. Step 2: 14 - 2 = 12. Step 3: 12 x 5 = 60. Step 4: 60 + 7 = 67. Step 5: 67 - 5 = 62. Step 6: 62 - 13 = 49. Answer: 49. Check: 11 + 3 is 14, as written; 14 - 2 is 12, as written; 12 x 5 is 60, as written; 60 + 7 is 67, as written; 67 - 5 is 62, as written; 62 - 13 is 49, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 68,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 2 = 10. Step 2: 10 + 15 = 25. Step 3: 25 - 16 = 9. Step 4: 9 x 3 = 27. Step 5: 27 - 6 = 21. Step 6: 21 + 16 = 37. Answer: 37. Check: 5 x 2 is 10, as written; 10 + 15 is 25, as written; 25 - 16 is 9, as written; 9 x 3 is 27, as written; 27 - 6 is 21, as written; 21 + 16 is 37, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 69,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 2 = 9. Step 2: 9 x 5 = 45. Step 3: 45 - 5 = 40. Step 4: 40 + 14 = 54. Step 5: 54 - 14 = 40. Step 6: 40 - 6 = 34. Answer: 34. Check: 7 + 2 is 9, as written; 9 x 5 is 45, as written; 45 - 5 is 40, as written; 40 + 14 is 54, as written; 54 - 14 is 40, as written; 40 - 6 is 34, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 70,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 12 = 18. Step 2: 18 x 2 = 36. Step 3: 36 - 15 = 21. Step 4: 21 - 17 = 4. Step 5: 4 x 5 = 20. Answer: 20. Check: 6 + 12 is 18, as written; 18 x 2 is 36, as written; 36 - 15 is 21, as written; 21 - 17 is 4, as written; 4 x 5 is 20, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 71,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 + 16 = 21. Step 2: 21 + 5 = 26. Step 3: 26 x 3 = 78. Step 4: 78 x 3 = 234. Step 5: 234 - 8 = 226. Step 6: 226 x 2 = 452. Answer: 452. Check: 5 + 16 is 21, as written; 21 + 5 is 26, as written; 26 x 3 is 78, as written; 78 x 3 is 234, as written; 234 - 8 is 226, as written; 226 x 2 is 452, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 72,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 12 = -9. Step 2: -9 - 15 = -24. Step 3: -24 x 4 = -96. Step 4: -96 x 4 = -384. Step 5: -384 x 4 = -1536. Step 6: -1536 - 14 = -1550. Answer: -1550. Check: 3 - 12 is -9, as written; -9 - 15 is -24, as written; -24 x 4 is -96, as written; -96 x 4 is -384, as written; -384 x 4 is -1536, as written; -1536 - 14 is -1550, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 73,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 19 = -15. Step 2: -15 x 5 = -75. Step 3: -75 + 14 = -61. Step 4: -61 + 12 = -49. Step 5: -49 x 4 = -196. Step 6: -196 + 3 = -193. Answer: -193. Check: 4 - 19 is -15, as written; -15 x 5 is -75, as written; -75 + 14 is -61, as written; -61 + 12 is -49, as written; -49 x 4 is -196, as written; -196 + 3 is -193, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 74,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 5 = 35. Step 2: 35 - 10 = 25. Step 3: 25 x 3 = 75. Step 4: 75 + 5 = 80. Step 5: 80 + 9 = 89. Step 6: 89 x 3 = 267. Answer: 267. Check: 7 x 5 is 35, as written; 35 - 10 is 25, as written; 25 x 3 is 75, as written; 75 + 5 is 80, as written; 80 + 9 is 89, as written; 89 x 3 is 267, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 75,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 2 = 4. Step 2: 4 + 10 = 14. Step 3: 14 x 3 = 42. Step 4: 42 x 5 = 210. Step 5: 210 - 10 = 200. Step 6: 200 - 18 = 182. Answer: 182. Check: 2 + 2 is 4, as written; 4 + 10 is 14, as written; 14 x 3 is 42, as written; 42 x 5 is 210, as written; 210 - 10 is 200, as written; 200 - 18 is 182, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 76,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 15 = 26. Step 2: 26 x 2 = 52. Step 3: 52 - 17 = 35. Step 4: 35 x 5 = 175. Step 5: 175 + 11 = 186. Step 6: 186 + 7 = 193. Answer: 193. Check: 11 + 15 is 26, as written; 26 x 2 is 52, as written; 52 - 17 is 35, as written; 35 x 5 is 175, as written; 175 + 11 is 186, as written; 186 + 7 is 193, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 77,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 11 = -6. Step 2: -6 x 5 = -30. Step 3: -30 x 3 = -90. Step 4: -90 x 3 = -270. Step 5: -270 x 5 = -1350. Step 6: -1350 + 8 = -1342. Answer: -1342. Check: 5 - 11 is -6, as written; -6 x 5 is -30, as written; -30 x 3 is -90, as written; -90 x 3 is -270, as written; -270 x 5 is -1350, as written; -1350 + 8 is -1342, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 78,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 5 = 15. Step 2: 15 x 5 = 75. Step 3: 75 + 5 = 80. Step 4: 80 - 5 = 75. Step 5: 75 + 13 = 88. Step 6: 88 - 12 = 76. Answer: 76. Check: 10 + 5 is 15, as written; 15 x 5 is 75, as written; 75 + 5 is 80, as written; 80 - 5 is 75, as written; 75 + 13 is 88, as written; 88 - 12 is 76, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 79,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 3 = 1. Step 2: 1 + 19 = 20. Step 3: 20 - 3 = 17. Step 4: 17 x 4 = 68. Step 5: 68 - 17 = 51. Step 6: 51 x 2 = 102. Answer: 102. Check: 4 - 3 is 1, as written; 1 + 19 is 20, as written; 20 - 3 is 17, as written; 17 x 4 is 68, as written; 68 - 17 is 51, as written; 51 x 2 is 102, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 80,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 2 = 8. Step 2: 8 x 4 = 32. Step 3: 32 - 14 = 18. Step 4: 18 x 4 = 72. Step 5: 72 x 4 = 288. Step 6: 288 - 11 = 277. Answer: 277. Check: 4 x 2 is 8, as written; 8 x 4 is 32, as written; 32 - 14 is 18, as written; 18 x 4 is 72, as written; 72 x 4 is 288, as written; 288 - 11 is 277, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 81,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 + 19 = 31. Step 2: 31 - 2 = 29. Step 3: 29 - 8 = 21. Step 4: 21 - 7 = 14. Step 5: 14 x 3 = 42. Step 6: 42 x 2 = 84. Answer: 84. Check: 12 + 19 is 31, as written; 31 - 2 is 29, as written; 29 - 8 is 21, as written; 21 - 7 is 14, as written; 14 x 3 is 42, as written; 42 x 2 is 84, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 82,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 3 = 13. Step 2: 13 x 5 = 65. Step 3: 65 - 7 = 58. Step 4: 58 - 16 = 42. Step 5: 42 + 8 = 50. Step 6: 50 + 11 = 61. Answer: 61. Check: 10 + 3 is 13, as written; 13 x 5 is 65, as written; 65 - 7 is 58, as written; 58 - 16 is 42, as written; 42 + 8 is 50, as written; 50 + 11 is 61, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 83,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 4 = 48. Step 2: 48 x 4 = 192. Step 3: 192 x 3 = 576. Step 4: 576 x 2 = 1152. Step 5: 1152 + 4 = 1156. Step 6: 1156 + 2 = 1158. Answer: 1158. Check: 12 x 4 is 48, as written; 48 x 4 is 192, as written; 192 x 3 is 576, as written; 576 x 2 is 1152, as written; 1152 + 4 is 1156, as written; 1156 + 2 is 1158, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 84,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 18 = 26. Step 2: 26 - 9 = 17. Step 3: 17 - 4 = 13. Step 4: 13 x 4 = 52. Step 5: 52 - 3 = 49. Step 6: 49 + 4 = 53. Answer: 53. Check: 8 + 18 is 26, as written; 26 - 9 is 17, as written; 17 - 4 is 13, as written; 13 x 4 is 52, as written; 52 - 3 is 49, as written; 49 + 4 is 53, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 85,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 3 = 12. Step 2: 12 + 14 = 26. Step 3: 26 x 5 = 130. Step 4: 130 - 5 = 125. Step 5: 125 - 3 = 122. Step 6: 122 + 4 = 126. Answer: 126. Check: 9 + 3 is 12, as written; 12 + 14 is 26, as written; 26 x 5 is 130, as written; 130 - 5 is 125, as written; 125 - 3 is 122, as written; 122 + 4 is 126, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 86,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 7 = 9. Step 2: 9 x 3 = 27. Step 3: 27 + 5 = 32. Step 4: 32 - 10 = 22. Step 5: 22 x 3 = 66. Step 6: 66 x 4 = 272. Answer: 272. Check: 2 + 7 is 9, as written; 9 x 3 is 27, as written; 27 + 5 is 32, as written; 32 - 10 is 22, as written; 22 x 3 is 66, as written; 66 x 4 is 272, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 87,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 2 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 2 = 72. Step 4: 72 - 8 = 64. Step 5: 64 x 4 = 256. Step 6: 256 - 14 = 242. Answer: 242. Check: 9 x 2 is 18, as written; 18 x 2 is 36, as written; 36 x 2 is 72, as written; 72 - 8 is 64, as written; 64 x 4 is 256, as written; 256 - 14 is 242, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 88,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 + 14 = 17. Step 2: 17 - 13 = 4. Step 3: 4 - 9 = -5. Step 4: -5 x 4 = -20. Step 5: -20 x 4 = -80. Step 6: -80 - 4 = -84. Answer: -84. Check: 3 + 14 is 17, as written; 17 - 13 is 4, as written; 4 - 9 is -5, as written; -5 x 4 is -20, as written; -20 x 4 is -80, as written; -80 - 4 is -84, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 89,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 3 = 36. Step 2: 36 x 5 = 180. Step 3: 180 - 12 = 168. Step 4: 168 + 10 = 178. Step 5: 178 + 16 = 194. Answer: 194. Check: 12 x 3 is 36, as written; 36 x 5 is 180, as written; 180 - 12 is 168, as written; 168 + 10 is 178, as written; 178 + 16 is 194, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 90,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 + 16 = 28. Step 2: 28 + 9 = 37. Step 3: 37 - 18 = 19. Step 4: 19 x 2 = 38. Step 5: 38 - 11 = 27. Step 6: 27 x 3 = 81. Answer: 81. Check: 12 + 16 is 28, as written; 28 + 9 is 37, as written; 37 - 18 is 19, as written; 19 x 2 is 38, as written; 38 - 11 is 27, as written; 27 x 3 is 81, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 91,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 14 = -11. Step 2: -11 x 4 = -44. Step 3: -44 - 4 = -48. Step 4: -48 x 4 = -192. Step 5: -192 x 3 = -576. Step 6: -576 x 3 = -1618. Answer: -1618. Check: 3 - 14 is -11, as written; -11 x 4 is -44, as written; -44 - 4 is -48, as written; -48 x 4 is -192, as written; -192 x 3 is -576, as written; -576 x 3 is -1618, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 92,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 2 = 8. Step 2: 8 + 14 = 22. Step 3: 22 x 4 = 88. Step 4: 88 + 18 = 106. Step 5: 106 x 5 = 530. Step 6: 530 + 2 = 532. Answer: 532. Check: 4 x 2 is 8, as written; 8 + 14 is 22, as written; 22 x 4 is 88, as written; 88 + 18 is 106, as written; 106 x 5 is 530, as written; 530 + 2 is 532, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 93,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 17 = -9. Step 2: -9 x 5 = -45. Step 3: -45 + 19 = -26. Step 4: -26 x 5 = -130. Step 5: -130 x 3 = -390. Step 6: -390 - 18 = -408. Answer: -408. Check: 8 - 17 is -9, as written; -9 x 5 is -45, as written; -45 + 19 is -16, not -26, so step 3 is wrong. Corrected from step 3: Step 3: -45 + 19 = -16. Step 4: -16 x 5 = -80. Step 5: -80 x 3 = -240. Step 6: -240 - 18 = -258. Answer: -258."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 94,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 + 14 = 17. Step 2: 17 x 3 = 51. Step 3: 51 - 18 = 33. Step 4: 33 - 14 = 19. Step 5: 19 x 3 = 57. Step 6: 57 + 4 = 61. Answer: 61. Check: 3 + 14 is 17, as written; 17 x 3 is 51, as written; 51 - 18 is 33, as written; 33 - 14 is 19, as written; 19 x 3 is 57, as written; 57 + 4 is 61, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 95,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 5 = 16. Step 2: 16 - 4 = 12. Step 3: 12 x 2 = 24. Step 4: 24 x 4 = 96. Step 5: 96 - 19 = 77. Step 6: 77 - 10 = 67. Answer: 67. Check: 11 + 5 is 16, as written; 16 - 4 is 12, as written; 12 x 2 is 24, as written; 24 x 4 is 96, as written; 96 - 19 is 77, as written; 77 - 10 is 67, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 96,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 5 = 60. Step 2: 60 - 17 = 43. Step 3: 43 x 4 = 172. Step 4: 172 + 12 = 184. Step 5: 184 x 4 = 736. Answer: 736. Check: 12 x 5 is 60, as written; 60 - 17 is 43, as written; 43 x 4 is 172, as written; 172 + 12 is 184, as written; 184 x 4 is 736, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 97,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 16 = -14. Step 2: -14 - 4 = -18. Step 3: -18 - 6 = -24. Step 4: -24 - 7 = -31. Step 5: -31 + 13 = -18. Step 6: -18 + 15 = -3. Answer: -3. Check: 2 - 16 is -14, as written; -14 - 4 is -18, as written; -18 - 6 is -24, as written; -24 - 7 is -31, as written; -31 + 13 is -18, as written; -18 + 15 is -3, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 98,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 15 = -9. Step 2: -9 + 18 = 9. Step 3: 9 - 12 = -3. Step 4: -3 + 4 = 1. Step 5: 1 + 6 = 7. Step 6: 7 + 10 = 17. Answer: 17. Check: 6 - 15 is -9, as written; -9 + 18 is 9, as written; 9 - 12 is -3, as written; -3 + 4 is 1, as written; 1 + 6 is 7, as written; 7 + 10 is 17, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 99,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 3 = 9. Step 2: 9 + 10 = 19. Step 3: 19 - 2 = 17. Step 4: 17 + 10 = 27. Step 5: 27 x 5 = 135. Step 6: 135 + 14 = 149. Answer: 149. Check: 3 x 3 is 9, as written; 9 + 10 is 19, as written; 19 - 2 is 17, as written; 17 + 10 is 27, as written; 27 x 5 is 135, as written; 135 + 14 is 149, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 100,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 5 = 60. Step 2: 60 - 2 = 58. Step 3: 58 x 4 = 232. Step 4: 232 + 3 = 235. Step 5: 235 + 3 = 238. Step 6: 238 - 15 = 223. Answer: 223. Check: 12 x 5 is 60, as written; 60 - 2 is 58, as written; 58 x 4 is 244, not 232, so step 3 is wrong. Corrected from step 3: Step 3: 58 x 4 = 244. Step 4: 244 + 3 = 247. Step 5: 247 + 3 = 249. Step 6: 249 - 15 = 234. Answer: 234."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 101,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 3 = 21. Step 2: 21 x 2 = 42. Step 3: 42 + 6 = 48. Step 4: 48 + 7 = 55. Step 5: 55 x 4 = 220. Step 6: 220 - 6 = 214. Answer: 214. Check: 7 x 3 is 21, as written; 21 x 2 is 42, as written; 42 + 6 is 48, as written; 48 + 7 is 55, as written; 55 x 4 is 220, as written; 220 - 6 is 214, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 102,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 3 = 21. Step 2: 21 + 7 = 28. Step 3: 28 x 4 = 112. Step 4: 112 - 2 = 110. Step 5: 110 + 16 = 126. Step 6: 126 + 17 = 143. Answer: 143. Check: 7 x 3 is 21, as written; 21 + 7 is 28, as written; 28 x 4 is 112, as written; 112 - 2 is 110, as written; 110 + 16 is 126, as written; 126 + 17 is 143, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 103,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 9 = -7. Step 2: -7 x 3 = -21. Step 3: -21 x 3 = -63. Step 4: -63 x 3 = -189. Step 5: -189 x 3 = -557. Step 6: -557 - 2 = -559. Answer: -559. Check: 2 - 9 is -7, as written; -7 x 3 is -21, as written; -21 x 3 is -63, as written; -63 x 3 is -189, as written; -189 x 3 is -557, as written; -557 - 2 is -559, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 104,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 3 = 9. Step 2: 9 - 5 = 4. Step 3: 4 x 4 = 16. Step 4: 16 x 3 = 48. Step 5: 48 x 3 = 144. Step 6: 144 + 19 = 163. Answer: 163. Check: 3 x 3 is 9, as written; 9 - 5 is 4, as written; 4 x 4 is 16, as written; 16 x 3 is 48, as written; 48 x 3 is 144, as written; 144 + 19 is 163, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 105,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 16 = -12. Step 2: -12 x 2 = -24. Step 3: -24 x 5 = -120. Step 4: -120 - 2 = -122. Step 5: -122 + 3 = -119. Step 6: -119 x 3 = -357. Answer: -357. Check: 4 - 16 is -12, as written; -12 x 2 is -24, as written; -24 x 5 is -120, as written; -120 - 2 is -122, as written; -122 + 3 is -119, as written; -119 x 3 is -357, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 106,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 + 12 = 15. Step 2: 15 x 2 = 30. Step 3: 30 + 3 = 33. Step 4: 33 - 8 = 25. Step 5: 25 + 8 = 33. Step 6: 33 + 12 = 45. Answer: 45. Check: 3 + 12 is 15, as written; 15 x 2 is 30, as written; 30 + 3 is 33, as written; 33 - 8 is 25, as written; 25 + 8 is 33, as written; 33 + 12 is 45, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 107,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 - 18 = -8. Step 2: -8 x 4 = -32. Step 3: -32 x 5 = -160. Step 4: -160 x 2 = -320. Step 5: -320 + 3 = -317. Step 6: -317 x 2 = -634. Answer: -634. Check: 10 - 18 is -8, as written; -8 x 4 is -32, as written; -32 x 5 is -160, as written; -160 x 2 is -320, as written; -320 + 3 is -317, as written; -317 x 2 is -634, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 108,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 2 = 4. Step 2: 4 - 3 = 1. Step 3: 1 x 4 = 4. Step 4: 4 + 11 = 15. Step 5: 15 - 5 = 10. Step 6: 10 + 11 = 21. Answer: 21. Check: 2 x 2 is 4, as written; 4 - 3 is 1, as written; 1 x 4 is 4, as written; 4 + 11 is 15, as written; 15 - 5 is 10, as written; 10 + 11 is 21, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 109,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 14 = -10. Step 2: -10 x 4 = -40. Step 3: -40 + 13 = -27. Step 4: -27 - 17 = -44. Step 5: -44 + 19 = -25. Step 6: -25 + 9 = -16. Step 7: -16 + 9 = -7. Answer: -7. Check: 4 - 14 is -10, as written; -10 x 4 is -40, as written; -40 + 13 is -27, as written; -27 - 17 is -44, as written; -44 + 19 is -15, not -16, so step 6 is wrong. Corrected from step 6: Step 6: -25 + 9 = -16. Step 7: -16 + 9 = -7. Answer: -7."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 110,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 3 = 24. Step 2: 24 x 5 = 120. Step 3: 120 x 4 = 480. Step 4: 480 - 3 = 477. Step 5: 477 x 5 = 2385. Step 6: 2385 x 3 = 7145. Answer: 7145. Check: 8 x 3 is 24, as written; 24 x 5 is 120, as written; 120 x 4 is 480, as written; 480 - 3 is 477, as written; 477 x 5 is 2385, as written; 2385 x 3 is 7145, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 111,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 6 = 2. Step 2: 2 x 4 = 8. Step 3: 8 - 13 = -5. Step 4: -5 + 7 = 2. Step 5: 2 x 5 = 10. Step 6: 10 + 19 = 29. Answer: 29. Check: 8 - 6 is 2, as written; 2 x 4 is 8, as written; 8 - 13 is -5, as written; -5 + 7 is 2, as written; 2 x 5 is 10, as written; 10 + 19 is 29, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 112,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 2 = 10. Step 2: 10 + 9 = 19. Step 3: 19 x 4 = 76. Step 4: 76 + 7 = 83. Step 5: 83 + 10 = 93. Step 6: 93 - 4 = 89. Answer: 89. Check: 8 + 2 is 10, as written; 10 + 9 is 19, as written; 19 x 4 is 76, as written; 76 + 7 is 83, as written; 83 + 10 is 93, as written; 93 - 4 is 89, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 113,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 - 10 = -1. Step 2: -1 + 8 = 7. Step 3: 7 + 5 = 12. Step 4: 12 - 7 = 5. Step 5: 5 + 11 = 16. Step 6: 16 + 9 = 25. Answer: 25. Check: 9 - 10 is -1, as written; -1 + 8 is 7, as written; 7 + 5 is 12, as written; 12 - 7 is 5, as written; 5 + 11 is 16, as written; 16 + 9 is 25, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 114,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 3 = 15. Step 2: 15 x 4 = 60. Step 3: 60 + 12 = 72. Step 4: 72 + 13 = 85. Step 5: 85 - 14 = 71. Step 6: 71 + 19 = 90. Answer: 90. Check: 5 x 3 is 15, as written; 15 x 4 is 60, as written; 60 + 12 is 72, as written; 72 + 13 is 85, as written; 85 - 14 is 71, as written; 71 + 19 is 90, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 115,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 8 = -5. Step 2: -5 - 16 = -21. Step 3: -21 + 14 = -7. Step 4: -7 x 5 = -35. Step 5: -35 x 4 = -140. Answer: -140. Check: 3 - 8 is -5, as written; -5 - 16 is -21, as written; -21 + 14 is -7, as written; -7 x 5 is -35, as written; -35 x 4 is -140, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 116,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 - 16 = -6. Step 2: -6 + 12 = 6. Step 3: 6 + 3 = 9. Step 4: 9 - 16 = -7. Step 5: -7 - 16 = -23. Step 6: -23 + 4 = -19. Answer: -19. Check: 10 - 16 is -6, as written; -6 + 12 is 6, as written; 6 + 3 is 9, as written; 9 - 16 is -7, as written; -7 - 16 is -23, as written; -23 + 4 is -19, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 117,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 2 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 2 = 72. Step 4: 72 - 11 = 61. Step 5: 61 + 18 = 79. Step 6: 79 x 2 = 158. Answer: 158. Check: 9 x 2 is 18, as written; 18 x 2 is 36, as written; 36 x 2 is 72, as written; 72 - 11 is 61, as written; 61 + 18 is 79, as written; 79 x 2 is 158, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 118,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 + 9 = 21. Step 2: 21 x 4 = 84. Step 3: 84 - 14 = 70. Step 4: 70 x 5 = 350. Step 5: 350 - 5 = 345. Step 6: 345 + 10 = 355. Answer: 355. Check: 12 + 9 is 21, as written; 21 x 4 is 84, as written; 84 - 14 is 70, as written; 70 x 5 is 350, as written; 350 - 5 is 345, as written; 345 + 10 is 355, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "long",
+   "i": 119,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 + 16 = 21. Step 2: 21 - 18 = 3. Step 3: 3 + 6 = 9. Step 4: 9 x 5 = 45. Step 5: 45 x 4 = 180. Step 6: 180 + 4 = 184. Answer: 184. Check: 5 + 16 is 21, as written; 21 - 18 is 3, as written; 3 + 6 is 9, as written; 9 x 5 is 45, as written; 45 x 4 is 180, as written; 180 + 4 is 184, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 120,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 14 = -3. Step 2: -3 x 2 = -6. Step 3: -6 x 2 = -12. Step 4: -12 + 5 = -7. Answer: -7. Check: 11 - 14 is -3, as written; -3 x 2 is -6, as written; -6 x 2 is -12, as written; -12 + 5 is -7, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 121,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 5 = 25. Step 2: 25 x 2 = 50. Step 3: 50 x 3 = 150. Step 4: 150 x 4 = 600. Step 5: 600 + 12 = 612. Answer: 612. Check: 5 x 5 is 25, as written; 25 x 2 is 50, as written; 50 x 3 is 150, as written; 150 x 4 is 600, as written; 600 + 12 is 612, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 122,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 17 = 24. Step 2: 24 x 2 = 48. Step 3: 48 x 2 = 96. Step 4: 96 - 15 = 81. Answer: 81. Check: 7 + 17 is 24, as written; 24 x 2 is 48, as written; 48 x 2 is 96, as written; 96 - 15 is 81, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 123,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 4 = 13. Step 2: 13 x 13 = 169. Step 3: 169 x 5 = 845. Answer: 845. Check: 9 + 4 is 13, as written; 13 x 13 is 169, as written; 169 x 5 is 845, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 124,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 11 = 21. Step 2: 21 x 2 = 42. Step 3: 42 x 2 = 84. Answer: 84. Check: 10 + 11 is 21, as written; 21 x 2 is 42, as written; 42 x 2 is 84, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 125,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 3 = 18. Step 2: 18 x 2 = 36. Step 3: 36 x 2 = 72. Step 4: 72 - 3 = 69. Answer: 69. Check: 6 x 3 is 18, as written; 18 x 2 is 36, as written; 36 x 2 is 72, as written; 72 - 3 is 69, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 126,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 14 = 21. Step 2: 21 x 2 = 42. Step 3: 42 - 19 = 23. Step 4: 23 x 2 = 46. Step 5: 46 - 2 = 44. Answer: 44. Check: 7 + 14 is 21, as written; 21 x 2 is 42, as written; 42 - 19 is 23, as written; 23 x 2 is 46, as written; 46 - 2 is 44, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 127,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 3 = 21. Step 2: 21 x 2 = 42. Step 3: 42 - 16 = 26. Step 4: 26 x 2 = 52. Step 5: 52 + 18 = 70. Answer: 70. Check: 7 x 3 is 21, as written; 21 x 2 is 42, as written; 42 - 16 is 26, as written; 26 x 2 is 52, as written; 52 + 18 is 70, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 128,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 2 = 6. Step 2: 6 x 2 = 12. Step 3: 12 x 4 = 48. Step 4: 48 x 4 = 192. Answer: 192. Check: 3 x 2 is 6, as written; 6 x 2 is 12, as written; 12 x 4 is 48, as written; 48 x 4 is 192, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 129,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 6 = 12. Step 2: 12 x 2 = 24. Step 3: 24 x 2 = 48. Step 4: 48 - 15 = 33. Answer: 33. Check: 6 + 6 is 12, as written; 12 x 2 is 24, as written; 24 x 2 is 48, as written; 48 - 15 is 33, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 130,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 + 11 = 23. Step 2: 23 x 2 = 46. Step 3: 46 + 4 = 50. Answer: 50. Check: 12 + 11 is 23, as written; 23 x 2 is 46, as written; 46 + 4 is 50, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 131,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 2 = 22. Step 2: 22 x 2 = 44. Step 3: 44 x 2 = 88. Step 4: 88 + 9 = 97. Answer: 97. Check: 11 x 2 is 22, as written; 22 x 2 is 44, as written; 44 x 2 is 88, as written; 88 + 9 is 97, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 132,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 3 = 36. Step 2: 36 x 2 = 72. Step 3: 72 x 2 = 144. Step 4: 144 - 17 = 127. Answer: 127. Check: 12 x 3 is 36, as written; 36 x 2 is 72, as written; 72 x 2 is 144, as written; 144 - 17 is 127, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 133,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 2 = 24. Step 2: 24 x 2 = 48. Step 3: 48 x 2 = 96. Step 4: 96 x 2 = 192. Answer: 192. Check: 12 x 2 is 24, as written; 24 x 2 is 48, as written; 48 x 2 is 96, as written; 96 x 2 is 192, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 134,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 11 = 18. Step 2: 18 x 2 = 36. Step 3: 36 + 13 = 50. Step 4: 50 x 2 = 100. Step 5: 100 - 12 = 88. Answer: 88. Check: 7 + 11 is 18, as written; 18 x 2 is 36, as written; 36 + 13 is 50, as written; 50 x 2 is 100, as written; 100 - 12 is 88, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 135,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 - 8 = 2. Step 2: 2 x 2 = 4. Step 3: 4 - 7 = -3. Step 4: -3 x 3 = -9. Step 5: -9 x 3 = -27. Answer: -27. Check: 10 - 8 is 2, as written; 2 x 2 is 4, as written; 4 - 7 is -3, as written; -3 x 3 is -9, as written; -9 x 3 is -27, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 136,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 3 = 14. Step 2: 14 x 14 = 196. Step 3: 196 - 9 = 187. Step 4: 187 x 187 = 34771. Step 5: 34771 - 12 = 34659. Answer: 34659. Check: 11 + 3 is 14, as written; 14 x 14 is 196, as written; 196 - 9 is 187, as written; 187 x 187 is 34749, not 34771, so step 4 is wrong. Corrected from step 4: Step 4: 187 x 187 = 34749. Step 5: 34749 - 12 = 34657. Answer: 34657."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 137,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 5 = 60. Step 2: 60 x 5 = 300. Step 3: 300 - 7 = 293. Step 4: 293 x 4 = 1172. Answer: 1172. Check: 12 x 5 is 60, as written; 60 x 5 is 300, as written; 300 - 7 is 293, as written; 293 x 4 is 1172, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 138,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 4 = 36. Step 2: 36 x 4 = 144. Step 3: 144 x 4 = 576. Step 4: 576 + 6 = 582. Answer: 582. Check: 9 x 4 is 36, as written; 36 x 4 is 144, as written; 144 x 4 is 576, as written; 576 + 6 is 582, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 139,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 5 = 10. Step 2: 10 x 2 = 20. Step 3: 20 x 2 = 40. Step 4: 40 - 8 = 32. Answer: 32. Check: 2 x 5 is 10, as written; 10 x 2 is 20, as written; 20 x 2 is 40, as written; 40 - 8 is 32, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 140,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 12 = 23. Step 2: 23 x 2 = 46. Step 3: 46 - 19 = 27. Step 4: 27 x 2 = 54. Step 5: 54 - 12 = 42. Answer: 42. Check: 11 + 12 is 23, as written; 23 x 2 is 46, as written; 46 - 19 is 27, as written; 27 x 2 is 54, as written; 54 - 12 is 42, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 141,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 7 = 18. Step 2: 18 x 2 = 36. Step 3: 36 - 14 = 22. Step 4: 22 x 2 = 44. Step 5: 44 + 18 = 62. Answer: 62. Check: 11 + 7 is 18, as written; 18 x 2 is 36, as written; 36 - 14 is 22, as written; 22 x 2 is 44, as written; 44 + 18 is 62, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 142,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 19 = -14. Step 2: -14 x 2 = -28. Step 3: -28 - 14 = -42. Step 4: -42 x 4 = -168. Answer: -168. Check: 5 - 19 is -14, as written; -14 x 2 is -28, as written; -28 - 14 is -42, as written; -42 x 4 is -168, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 143,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 9 = 17. Step 2: 17 x 9 = 153. Step 3: 153 x 5 = 765. Step 4: 765 x 3 = 2275. Answer: 2275. Check: 8 + 9 is 17, as written; 17 x 9 is 153, as written; 153 x 5 is 765, as written; 765 x 3 is 2275, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 144,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 7 = 1. Step 2: 1 x 2 = 2. Step 3: 2 x 2 = 4. Step 4: 4 - 10 = -6. Answer: -6. Check: 8 - 7 is 1, as written; 1 x 2 is 2, as written; 2 x 2 is 4, as written; 4 - 10 is -6, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 145,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 19 = 23. Step 2: 23 x 2 = 46. Step 3: 46 x 2 = 92. Step 4: 92 + 4 = 96. Answer: 96. Check: 4 + 19 is 23, as written; 23 x 2 is 46, as written; 46 x 2 is 92, as written; 92 + 4 is 96, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 146,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 19 = -17. Step 2: -17 x 2 = -34. Step 3: -34 + 10 = -24. Step 4: -24 x 4 = -96. Answer: -96. Check: 2 - 19 is -17, as written; -17 x 2 is -34, as written; -34 + 10 is -24, as written; -24 x 4 is -96, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 147,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 4 = 48. Step 2: 48 x 2 = 96. Step 3: 96 - 15 = 81. Step 4: 81 x 2 = 162. Step 5: 162 + 11 = 173. Answer: 173. Check: 12 x 4 is 48, as written; 48 x 2 is 96, as written; 96 - 15 is 81, as written; 81 x 2 is 162, as written; 162 + 11 is 173, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 148,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 + 9 = 14. Step 2: 14 x 2 = 28. Step 3: 28 + 6 = 34. Step 4: 34 + 11 = 45. Answer: 45. Check: 5 + 9 is 14, as written; 14 x 2 is 28, as written; 28 + 6 is 34, as written; 34 + 11 is 45, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 149,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 9 = -2. Step 2: -2 x 2 = -4. Step 3: -4 x 2 = -8. Step 4: -8 + 5 = -3. Answer: -3. Check: 7 - 9 is -2, as written; -2 x 2 is -4, as written; -4 x 2 is -8, as written; -8 + 5 is -3, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 150,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 10 = -6. Step 2: -6 x 4 = -24. Step 3: -24 x 2 = -48. Step 4: -48 x 2 = -96. Answer: -96. Check: 4 - 10 is -6, as written; -6 x 4 is -24, as written; -24 x 2 is -48, as written; -48 x 2 is -96, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 151,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 4 = 16. Step 2: 16 x 2 = 32. Step 3: 32 x 5 = 160. Step 4: 160 x 3 = 480. Answer: 480. Check: 4 x 4 is 16, as written; 16 x 2 is 32, as written; 32 x 5 is 160, as written; 160 x 3 is 480, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 152,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 2 = 0. Step 2: 0 x 2 = 0. Step 3: 0 x 2 = 0. Step 4: 0 - 7 = -7. Answer: -7. Check: 2 - 2 is 0, as written; 0 x 2 is 0, as written; 0 x 2 is 0, as written; 0 - 7 is -7, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 153,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 4 = 40. Step 2: 40 x 4 = 160. Step 3: 160 x 2 = 320. Step 4: 320 - 10 = 310. Answer: 310. Check: 10 x 4 is 40, as written; 40 x 4 is 160, as written; 160 x 2 is 320, as written; 320 - 10 is 310, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 154,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 3 = 6. Step 2: 6 x 3 = 18. Step 3: 18 x 3 = 54. Step 4: 54 x 4 = 216. Answer: 216. Check: 2 x 3 is 6, as written; 6 x 3 is 18, as written; 18 x 3 is 54, as written; 54 x 4 is 216, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 155,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 18 = 27. Step 2: 27 x 2 = 54. Step 3: 54 + 8 = 62. Answer: 62. Check: 9 + 18 is 27, as written; 27 x 2 is 54, as written; 54 + 8 is 62, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 156,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 13 = -11. Step 2: -11 x 2 = -22. Step 3: -22 x 3 = -66. Step 4: -66 x 2 = -132. Step 5: -132 - 17 = -159. Answer: -159. Check: 2 - 13 is -11, as written; -11 x 2 is -22, as written; -22 x 3 is -66, as written; -66 x 2 is -132, as written; -132 - 17 is -159, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 157,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 16 = -12. Step 2: -12 x 2 = -24. Step 3: -24 x 2 = -48. Step 4: -48 - 4 = -52. Answer: -52. Check: 4 - 16 is -12, as written; -12 x 2 is -24, as written; -24 x 2 is -48, as written; -48 - 4 is -52, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 158,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 14 = -9. Step 2: -9 x 2 = -18. Step 3: -18 + 6 = -12. Step 4: -12 x 2 = -24. Step 5: -24 - 5 = -29. Answer: -29. Check: 5 - 14 is -9, as written; -9 x 2 is -18, as written; -18 + 6 is -12, as written; -12 x 2 is -24, as written; -24 - 5 is -29, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 159,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 2 = 10. Step 2: 10 x 2 = 20. Step 3: 20 + 6 = 26. Answer: 26. Check: 8 + 2 is 10, as written; 10 x 2 is 20, as written; 20 + 6 is 26, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 160,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 8 = 12. Step 2: 12 x 2 = 24. Step 3: 24 + 7 = 31. Step 4: 31 x 2 = 62. Step 5: 62 - 15 = 47. Answer: 47. Check: 4 + 8 is 12, as written; 12 x 2 is 24, as written; 24 + 7 is 31, as written; 31 x 2 is 62, as written; 62 - 15 is 47, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 161,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 2 = 4. Step 2: 4 x 2 = 8. Step 3: 8 x 4 = 32. Step 4: 32 x 5 = 160. Answer: 160. Check: 2 x 2 is 4, as written; 4 x 2 is 8, as written; 8 x 4 is 32, as written; 32 x 5 is 160, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 162,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 2 = 4. Step 2: 4 x 2 = 8. Step 3: 8 x 2 = 16. Step 4: 16 + 10 = 26. Answer: 26. Check: 2 + 2 is 4, as written; 4 x 2 is 8, as written; 8 x 2 is 16, as written; 16 + 10 is 26, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 163,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 12 = -5. Step 2: -5 x 2 = -10. Step 3: -10 - 14 = -24. Step 4: -24 x 2 = -48. Step 5: -48 + 7 = -41. Answer: -41. Check: 7 - 12 is -5, as written; -5 x 2 is -10, as written; -10 - 14 is -24, as written; -24 x 2 is -48, as written; -48 + 7 is -41, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 164,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 3 = 9. Step 2: 9 x 2 = 18. Step 3: 18 + 2 = 20. Answer: 20. Check: 3 x 3 is 9, as written; 9 x 2 is 18, as written; 18 + 2 is 20, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 165,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 2 = 20. Step 2: 20 x 2 = 40. Step 3: 40 x 4 = 160. Step 4: 160 + 3 = 163. Answer: 163. Check: 10 x 2 is 20, as written; 20 x 2 is 40, as written; 40 x 4 is 160, as written; 160 + 3 is 163, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 166,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 4 = 24. Step 2: 24 x 2 = 48. Step 3: 48 - 19 = 29. Step 4: 29 x 2 = 58. Step 5: 58 + 11 = 69. Answer: 69. Check: 6 x 4 is 24, as written; 24 x 2 is 48, as written; 48 - 19 is 29, as written; 29 x 2 is 58, as written; 58 + 11 is 69, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 167,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 - 18 = -9. Step 2: -9 x 2 = -18. Step 3: -18 + 19 = 1. Step 4: 1 x 2 = 2. Answer: 2. Check: 9 - 18 is -9, as written; -9 x 2 is -18, as written; -18 + 19 is 1, as written; 1 x 2 is 2, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 168,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 14 = 22. Step 2: 22 x 2 = 44. Step 3: 44 x 4 = 176. Step 4: 176 + 14 = 190. Answer: 190. Check: 8 + 14 is 22, as written; 22 x 2 is 44, as written; 44 x 4 is 176, as written; 176 + 14 is 190, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 169,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 3 = 4. Step 2: 4 x 4 = 16. Step 3: 16 - 17 = -1. Answer: -1. Check: 7 - 3 is 4, as written; 4 x 4 is 16, as written; 16 - 17 is -1, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 170,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 5 = 15. Step 2: 15 x 2 = 30. Step 3: 30 + 14 = 44. Step 4: 44 x 5 = 220. Answer: 220. Check: 3 x 5 is 15, as written; 15 x 2 is 30, as written; 30 + 14 is 44, as written; 44 x 5 is 220, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 171,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 5 = 13. Step 2: 13 x 2 = 26. Step 3: 26 - 14 = 12. Answer: 12. Check: 8 + 5 is 13, as written; 13 x 2 is 26, as written; 26 - 14 is 12, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 172,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 2 = 8. Step 2: 8 x 2 = 16. Step 3: 16 + 13 = 31. Step 4: 31 x 2 = 62. Step 5: 62 - 15 = 47. Answer: 47. Check: 4 x 2 is 8, as written; 8 x 2 is 16, as written; 16 + 13 is 31, as written; 31 x 2 is 62, as written; 62 - 15 is 47, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 173,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 + 5 = 17. Step 2: 17 x 2 = 34. Step 3: 34 x 2 = 68. Step 4: 68 + 13 = 81. Answer: 81. Check: 12 + 5 is 17, as written; 17 x 2 is 34, as written; 34 x 2 is 68, as written; 68 + 13 is 81, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 174,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 18 = 27. Step 2: 27 x 2 = 54. Step 3: 54 - 19 = 35. Answer: 35. Check: 9 + 18 is 27, as written; 27 x 2 is 54, as written; 54 - 19 is 35, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 175,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 2 = 9. Step 2: 9 x 2 = 18. Step 3: 18 x 2 = 36. Step 4: 36 - 3 = 33. Answer: 33. Check: 7 + 2 is 9, as written; 9 x 2 is 18, as written; 18 x 2 is 36, as written; 36 - 3 is 33, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 176,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 2 = 1. Step 2: 1 x 2 = 2. Step 3: 2 x 2 = 4. Step 4: 4 + 15 = 19. Answer: 19. Check: 3 - 2 is 1, as written; 1 x 2 is 2, as written; 2 x 2 is 4, as written; 4 + 15 is 19, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 177,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 15 = -8. Step 2: -8 x 2 = -16. Step 3: -16 x 4 = -64. Answer: -64. Check: 7 - 15 is -8, as written; -8 x 2 is -16, as written; -16 x 4 is -64, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 178,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 3 = 15. Step 2: 15 x 3 = 45. Step 3: 45 x 5 = 225. Step 4: 225 x 2 = 450. Step 5: 450 - 14 = 436. Answer: 436. Check: 5 x 3 is 15, as written; 15 x 3 is 45, as written; 45 x 5 is 225, as written; 225 x 2 is 450, as written; 450 - 14 is 436, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "newop",
+   "i": 179,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 5 = 2. Step 2: 2 x 2 = 4. Step 3: 4 x 2 = 8. Step 4: 8 + 17 = 25. Answer: 25. Check: 7 - 5 is 2, as written; 2 x 2 is 4, as written; 4 x 2 is 8, as written; 8 + 17 is 25, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 180,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 8 = -4. Step 2: -4 x 2 = -8. Step 3: -8 + 7 = -1. Step 4: -1 x 2 = -2. Step 5: -2 + 13 = 11. Answer: 11. Check: 4 - 8 is -4, as written; -4 x 2 is -8, as written; -8 + 7 is -1, as written; -1 x 2 is -2, as written; -2 + 13 is 11, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 181,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 12 = 23. Step 2: 23 x 23 = 529. Step 3: 529 + 4 = 533. Step 4: 533 + 5 = 538. Step 5: 538 - 6 = 532. Answer: 532. Check: 11 + 12 is 23, as written; 23 x 23 is 529, as written; 529 + 4 is 533, as written; 533 + 5 is 538, as written; 538 - 6 is 532, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 182,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 2 = 9. Step 2: 9 x 2 = 18. Step 3: 18 x 5 = 90. Step 4: 90 x 2 = 180. Step 5: 180 - 13 = 167. Answer: 167. Check: 11 - 2 is 9, as written; 9 x 2 is 18, as written; 18 x 5 is 90, as written; 90 x 2 is 180, as written; 180 - 13 is 167, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 183,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 4 = 24. Step 2: 24 x 4 = 96. Step 3: 96 x 5 = 480. Step 4: 480 x 2 = 960. Step 5: 960 - 17 = 943. Answer: 943. Check: 6 x 4 is 24, as written; 24 x 4 is 96, as written; 96 x 5 is 480, as written; 480 x 2 is 960, as written; 960 - 17 is 943, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 184,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 5 = 6. Step 2: 6 x 6 = 36. Step 3: 36 x 5 = 180. Step 4: 180 + 13 = 193. Step 5: 193 x 2 = 386. Step 6: 386 - 3 = 383. Answer: 383. Check: 11 - 5 is 6, as written; 6 x 6 is 36, as written; 36 x 5 is 180, as written; 180 + 13 is 193, as written; 193 x 2 is 386, as written; 386 - 3 is 383, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 185,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 4 = 28. Step 2: 28 x 2 = 56. Step 3: 56 - 5 = 51. Step 4: 51 + 18 = 69. Step 5: 69 x 2 = 138. Answer: 138. Check: 7 x 4 is 28, as written; 28 x 2 is 56, as written; 56 - 5 is 51, as written; 51 + 18 is 69, as written; 69 x 2 is 138, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 186,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 6 = -3. Step 2: -3 x 2 = -6. Step 3: -6 - 12 = -18. Step 4: -18 + 19 = 1. Step 5: 1 x 1 = 1. Answer: 1. Check: 3 - 6 is -3, as written; -3 x 2 is -6, as written; -6 - 12 is -18, as written; -18 + 19 is 1, as written; 1 x 1 is 1, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 187,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 2 = 6. Step 2: 6 x 2 = 12. Step 3: 12 - 6 = 6. Step 4: 6 + 7 = 13. Step 5: 13 x 13 = 169. Step 6: 169 + 4 = 173. Answer: 173. Check: 4 + 2 is 6, as written; 6 x 2 is 12, as written; 12 - 6 is 6, as written; 6 + 7 is 13, as written; 13 x 13 is 169, as written; 169 + 4 is 173, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 188,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 2 = 3. Step 2: 3 x 2 = 6. Step 3: 6 + 12 = 18. Step 4: 18 - 17 = 1. Step 5: 1 x 2 = 2. Step 6: 2 - 15 = -13. Answer: -13. Check: 5 - 2 is 3, as written; 3 x 2 is 6, as written; 6 + 12 is 18, as written; 18 - 17 is 1, as written; 1 x 2 is 2, as written; 2 - 15 is -13, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 189,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 6 = 16. Step 2: 16 x 2 = 32. Step 3: 32 + 8 = 40. Step 4: 40 - 18 = 12. Step 5: 12 x 12 = 144. Step 6: 144 + 18 = 162. Answer: 162. Check: 10 + 6 is 16, as written; 16 x 2 is 32, as written; 32 + 8 is 40, as written; 40 - 18 is 12, as written; 12 x 12 is 144, as written; 144 + 18 is 162, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 190,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 2 = 6. Step 2: 6 x 2 = 12. Step 3: 12 x 5 = 60. Step 4: 60 x 4 = 240. Step 5: 240 + 2 = 242. Answer: 242. Check: 8 - 2 is 6, as written; 6 x 2 is 12, as written; 12 x 5 is 60, as written; 60 x 4 is 240, as written; 240 + 2 is 242, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 191,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 2 = 2. Step 2: 2 x 2 = 4. Step 3: 4 + 14 = 18. Step 4: 18 x 3 = 54. Step 5: 54 x 3 = 162. Answer: 162. Check: 4 - 2 is 2, as written; 2 x 2 is 4, as written; 4 + 14 is 18, as written; 18 x 3 is 54, as written; 54 x 3 is 162, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 192,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 15 = -7. Step 2: -7 x 2 = -14. Step 3: -14 + 15 = 1. Step 4: 1 x 4 = 4. Step 5: 4 x 4 = 16. Answer: 16. Check: 8 - 15 is -7, as written; -7 x 2 is -14, as written; -14 + 15 is 0, not 1, so step 3 is wrong. Corrected from step 3: Step 3: -14 + 15 = 0. Step 4: 0 x 4 = 0. Step 5: 0 x 4 = 0. Answer: 0."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 193,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 5 = 20. Step 2: 20 x 20 = 400. Step 3: 400 + 7 = 407. Step 4: 407 + 5 = 412. Step 5: 412 x 412 = 16584. Step 6: 16584 - 19 = 16465. Answer: 16465. Check: 4 x 5 is 20, as written; 20 x 20 is 400, as written; 400 + 7 is 407, as written; 407 + 5 is 412, as written; 412 x 412 is 16584, as written; 16584 - 19 is 16465, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 194,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 19 = 29. Step 2: 29 x 2 = 58. Step 3: 58 + 13 = 71. Step 4: 71 + 2 = 73. Step 5: 73 - 2 = 71. Answer: 71. Check: 10 + 19 is 29, as written; 29 x 2 is 58, as written; 58 + 13 is 71, as written; 71 + 2 is 73, as written; 73 - 2 is 71, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 195,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 3 = 33. Step 2: 33 x 2 = 66. Step 3: 66 x 4 = 272. Step 4: 272 - 8 = 264. Step 5: 264 x 2 = 528. Answer: 528. Check: 11 x 3 is 33, as written; 33 x 2 is 66, as written; 66 x 4 is 272, as written; 272 - 8 is 264, as written; 264 x 2 is 528, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 196,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 5 = 30. Step 2: 30 x 5 = 150. Step 3: 150 + 10 = 160. Step 4: 160 - 11 = 149. Step 5: 149 x 2 = 298. Step 6: 298 - 17 = 281. Answer: 281. Check: 6 x 5 is 30, as written; 30 x 5 is 150, as written; 150 + 10 is 160, as written; 160 - 11 is 149, as written; 149 x 2 is 298, as written; 298 - 17 is 281, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 197,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 - 14 = -5. Step 2: -5 x 2 = -10. Step 3: -10 - 9 = -19. Step 4: -19 x 2 = -38. Step 5: -38 + 11 = -27. Answer: -27. Check: 9 - 14 is -5, as written; -5 x 2 is -10, as written; -10 - 9 is -19, as written; -19 x 2 is -38, as written; -38 + 11 is -27, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 198,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 + 16 = 21. Step 2: 21 x 2 = 42. Step 3: 42 + 9 = 51. Step 4: 51 + 2 = 53. Step 5: 53 x 53 = 2729. Step 6: 2729 + 14 = 2743. Answer: 2743. Check: 5 + 16 is 21, as written; 21 x 2 is 42, as written; 42 + 9 is 51, as written; 51 + 2 is 53, as written; 53 x 53 is 2729, as written; 2729 + 14 is 2743, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 199,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 4 = 12. Step 2: 12 x 4 = 48. Step 3: 48 - 14 = 34. Step 4: 34 - 16 = 18. Step 5: 18 x 18 = 324. Answer: 324. Check: 3 x 4 is 12, as written; 12 x 4 is 48, as written; 48 - 14 is 34, as written; 34 - 16 is 18, as written; 18 x 18 is 324, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 200,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 5 = 11. Step 2: 11 x 2 = 22. Step 3: 22 + 3 = 25. Step 4: 25 x 2 = 50. Step 5: 50 - 8 = 42. Answer: 42. Check: 6 + 5 is 11, as written; 11 x 2 is 22, as written; 22 + 3 is 25, as written; 25 x 2 is 50, as written; 50 - 8 is 42, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 201,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 10 = 12. Step 2: 12 x 12 = 144. Step 3: 144 x 3 = 432. Step 4: 432 - 13 = 419. Step 5: 419 x 4 = 1676. Answer: 1676. Check: 2 + 10 is 12, as written; 12 x 12 is 144, as written; 144 x 3 is 432, as written; 432 - 13 is 419, as written; 419 x 4 is 1796, not 1676, so step 5 is wrong. Corrected from step 5: Step 5: 419 x 4 = 1796. Answer: 1796."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 202,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 9 = -4. Step 2: -4 x 3 = -12. Step 3: -12 x 3 = -36. Step 4: -36 - 8 = -44. Step 5: -44 x 5 = -220. Answer: -220. Check: 5 - 9 is -4, as written; -4 x 3 is -12, as written; -12 x 3 is -36, as written; -36 - 8 is -44, as written; -44 x 5 is -220, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 203,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 + 11 = 16. Step 2: 16 x 2 = 32. Step 3: 32 + 9 = 41. Step 4: 41 x 4 = 164. Step 5: 164 x 4 = 664. Answer: 664. Check: 5 + 11 is 16, as written; 16 x 2 is 32, as written; 32 + 9 is 41, as written; 41 x 4 is 164, as written; 164 x 4 is 648, not 664, so step 5 is wrong. Corrected from step 5: Step 5: 164 x 4 = 648. Answer: 648."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 204,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 16 = -11. Step 2: -11 x 2 = -22. Step 3: -22 - 14 = -36. Step 4: -36 x 2 = -72. Step 5: -72 - 17 = -99. Answer: -99. Check: 5 - 16 is -11, as written; -11 x 2 is -22, as written; -22 - 14 is -36, as written; -36 x 2 is -72, as written; -72 - 17 is -99, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 205,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 - 11 = 1. Step 2: 1 x 2 = 2. Step 3: 2 x 2 = 4. Step 4: 4 x 2 = 8. Step 5: 8 + 17 = 25. Answer: 25. Check: 12 - 11 is 1, as written; 1 x 2 is 2, as written; 2 x 2 is 4, as written; 4 x 2 is 8, as written; 8 + 17 is 25, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 206,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 19 = 27. Step 2: 27 x 2 = 54. Step 3: 54 x 4 = 216. Step 4: 216 x 4 = 864. Step 5: 864 + 12 = 876. Answer: 876. Check: 8 + 19 is 27, as written; 27 x 2 is 54, as written; 54 x 4 is 216, as written; 216 x 4 is 864, as written; 864 + 12 is 876, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 207,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 - 16 = -5. Step 2: -5 x 2 = -10. Step 3: -10 + 5 = -5. Step 4: -5 x 5 = -25. Step 5: -25 + 14 = -11. Answer: -11. Check: 11 - 16 is -5, as written; -5 x 2 is -10, as written; -10 + 5 is -5, as written; -5 x 5 is -25, as written; -25 + 14 is -11, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 208,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 5 = 50. Step 2: 50 x 5 = 250. Step 3: 250 - 19 = 231. Step 4: 231 - 16 = 195. Step 5: 195 x 2 = 390. Step 6: 390 + 10 = 390. Answer: 390. Check: 10 x 5 is 50, as written; 50 x 5 is 250, as written; 250 - 19 is 231, as written; 231 - 16 is 215, not 195, so step 4 is wrong. Corrected from step 4: Step 4: 231 - 16 = 215. Step 5: 215 x 2 = 430. Step 6: 430 + 10 = 440. Answer: 440."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 209,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 12 = -7. Step 2: -7 x 4 = -28. Step 3: -28 + 12 = -16. Step 4: -16 x 2 = -32. Step 5: -32 - 10 = -42. Answer: -42. Check: 5 - 12 is -7, as written; -7 x 4 is -28, as written; -28 + 12 is -16, as written; -16 x 2 is -32, as written; -32 - 10 is -42, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 210,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 17 = 19. Step 2: 19 x 2 = 38. Step 3: 38 x 5 = 190. Step 4: 190 - 9 = 181. Step 5: 181 x 3 = 543. Answer: 543. Check: 2 + 17 is 19, as written; 19 x 2 is 38, as written; 38 x 5 is 190, as written; 190 - 9 is 181, as written; 181 x 3 is 543, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 211,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 5 = 50. Step 2: 50 x 4 = 200. Step 3: 200 x 2 = 400. Step 4: 400 x 5 = 2000. Step 5: 2000 x 5 = 10000. Answer: 10000. Check: 10 x 5 is 50, as written; 50 x 4 is 200, as written; 200 x 2 is 400, as written; 400 x 5 is 2000, as written; 2000 x 5 is 10000, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 212,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 2 = 0. Step 2: 0 x 0 = 0. Step 3: 0 x 0 = 0. Step 4: 0 x 0 = 0. Step 5: 0 x 0 = 0. Step 6: 0 x 0 = 0. Answer: 0. Check: 2 - 2 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written; 0 x 0 is 0, as written"
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 213,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 11 = -6. Step 2: -6 x 2 = -12. Step 3: -12 x 5 = -60. Step 4: -60 + 12 = -48. Step 5: -48 x 2 = -96. Step 6: -96 - 8 = -104. Answer: -104. Check: 5 - 11 is -6, as written; -6 x 2 is -12, as written; -12 x 5 is -60, as written; -60 + 12 is -48, as written; -48 x 2 is -96, as written; -96 - 8 is -104, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 214,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 4 = 24. Step 2: 24 x 2 = 48. Step 3: 48 + 15 = 63. Step 4: 63 + 4 = 67. Step 5: 67 x 3 = 201. Answer: 201. Check: 6 x 4 is 24, as written; 24 x 2 is 48, as written; 48 + 15 is 63, as written; 63 + 4 is 67, as written; 67 x 3 is 201, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 215,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 3 = 3. Step 2: 3 x 2 = 6. Step 3: 6 - 2 = 4. Step 4: 4 + 13 = 17. Step 5: 17 x 3 = 51. Answer: 51. Check: 6 - 3 is 3, as written; 3 x 2 is 6, as written; 6 - 2 is 4, as written; 4 + 13 is 17, as written; 17 x 3 is 51, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 216,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 + 16 = 21. Step 2: 21 x 3 = 63. Step 3: 63 - 2 = 61. Step 4: 61 x 3 = 183. Step 5: 183 x 3 = 549. Answer: 549. Check: 5 + 16 is 21, as written; 21 x 3 is 63, as written; 63 - 2 is 61, as written; 61 x 3 is 183, as written; 183 x 3 is 549, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 217,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 3 = 27. Step 2: 27 x 3 = 81. Step 3: 81 + 10 = 91. Step 4: 91 x 3 = 273. Step 5: 273 x 2 = 546. Step 6: 546 - 17 = 529. Answer: 529. Check: 9 x 3 is 27, as written; 27 x 3 is 81, as written; 81 + 10 is 91, as written; 91 x 3 is 273, as written; 273 x 2 is 546, as written; 546 - 17 is 529, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 218,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 2 = 6. Step 2: 6 x 2 = 12. Step 3: 12 + 8 = 20. Step 4: 20 - 8 = 12. Step 5: 12 x 5 = 60. Answer: 60. Check: 3 x 2 is 6, as written; 6 x 2 is 12, as written; 12 + 8 is 20, as written; 20 - 8 is 12, as written; 12 x 5 is 60, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 219,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 4 = 40. Step 2: 40 x 2 = 80. Step 3: 80 - 6 = 74. Step 4: 74 - 4 = 70. Step 5: 70 x 7 = 490. Step 6: 490 - 2 = 488. Answer: 488. Check: 10 x 4 is 40, as written; 40 x 2 is 80, as written; 80 - 6 is 74, as written; 74 - 4 is 70, as written; 70 x 7 is 490, as written; 490 - 2 is 488, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 220,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 6 = -3. Step 2: -3 x 2 = -6. Step 3: -6 + 11 = 5. Step 4: 5 x 5 = 25. Step 5: 25 x 2 = 50. Step 6: 50 - 19 = 31. Answer: 31. Check: 3 - 6 is -3, as written; -3 x 2 is -6, as written; -6 + 11 is 5, as written; 5 x 5 is 25, as written; 25 x 2 is 50, as written; 50 - 19 is 31, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 221,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 8 = -5. Step 2: -5 x 2 = -10. Step 3: -10 - 5 = -15. Step 4: -15 - 18 = -33. Step 5: -33 x 2 = -66. Step 6: -66 + 9 = -57. Answer: -57. Check: 3 - 8 is -5, as written; -5 x 2 is -10, as written; -10 - 5 is -15, as written; -15 - 18 is -33, as written; -33 x 2 is -66, as written; -66 + 9 is -57, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 222,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 2 = 12. Step 2: 12 x 2 = 24. Step 3: 24 x 3 = 72. Step 4: 72 x 3 = 216. Step 5: 216 - 14 = 202. Answer: 202. Check: 10 + 2 is 12, as written; 12 x 2 is 24, as written; 24 x 3 is 72, as written; 72 x 3 is 216, as written; 216 - 14 is 202, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 223,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 2 = 12. Step 2: 12 x 2 = 24. Step 3: 24 + 9 = 33. Step 4: 33 + 18 = 51. Step 5: 51 x 51 = 2651. Step 6: 2651 - 7 = 2644. Answer: 2644. Check: 6 x 2 is 12, as written; 12 x 2 is 24, as written; 24 + 9 is 33, as written; 33 + 18 is 51, as written; 51 x 51 is 2651, as written; 2651 - 7 is 2644, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 224,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 4 = 44. Step 2: 44 x 2 = 88. Step 3: 88 + 5 = 93. Step 4: 93 x 5 = 465. Step 5: 465 x 4 = 1820. Step 6: 1820 - 9 = 1791. Answer: 1791. Check: 11 x 4 is 44, as written; 44 x 2 is 88, as written; 88 + 5 is 93, as written; 93 x 5 is 465, as written; 465 x 4 is 1820, as written; 1820 - 9 is 1791, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 225,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 + 12 = 20. Step 2: 20 x 20 = 400. Step 3: 400 - 10 = 390. Step 4: 390 x 4 = 1560. Step 5: 1560 x 3 = 4680. Answer: 4680. Check: 8 + 12 is 20, as written; 20 x 20 is 400, as written; 400 - 10 is 390, as written; 390 x 4 is 1560, as written; 1560 x 3 is 4680, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 226,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 + 16 = 25. Step 2: 25 x 2 = 50. Step 3: 50 + 10 = 60. Step 4: 60 x 4 = 240. Step 5: 240 x 2 = 480. Step 6: 480 - 10 = 470. Answer: 470. Check: 9 + 16 is 25, as written; 25 x 2 is 50, as written; 50 + 10 is 60, as written; 60 x 4 is 240, as written; 240 x 2 is 480, as written; 480 - 10 is 470, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 227,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 15 = -7. Step 2: -7 x 2 = -14. Step 3: -14 + 3 = -11. Step 4: -11 x 2 = -22. Step 5: -22 + 16 = -6. Answer: -6. Check: 8 - 15 is -7, as written; -7 x 2 is -14, as written; -14 + 3 is -11, as written; -11 x 2 is -22, as written; -22 + 16 is -6, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 228,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 4 = 12. Step 2: 12 x 2 = 24. Step 3: 24 x 2 = 48. Step 4: 48 + 7 = 55. Step 5: 55 x 3 = 165. Step 6: 165 x 3 = 525. Answer: 525. Check: 3 x 4 is 12, as written; 12 x 2 is 24, as written; 24 x 2 is 48, as written; 48 + 7 is 55, as written; 55 x 3 is 165, as written; 165 x 3 is 505, not 525, so step 6 is wrong. Corrected from step 6: Step 6: 165 x 3 = 505. Answer: 505."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 229,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 3 = 33. Step 2: 33 x 2 = 66. Step 3: 66 - 16 = 50. Step 4: 50 + 19 = 69. Step 5: 69 x 69 = 4771. Step 6: 4771 - 9 = 4762. Answer: 4762. Check: 11 x 3 is 33, as written; 33 x 2 is 66, as written; 66 - 16 is 50, as written; 50 + 19 is 69, as written; 69 x 69 is 4771, as written; 4771 - 9 is 4762, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 230,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 12 = -9. Step 2: -9 x 2 = -18. Step 3: -18 - 15 = -33. Step 4: -33 + 12 = -21. Step 5: -21 x 2 = -42. Step 6: -42 - 18 = -60. Answer: -60. Check: 3 - 12 is -9, as written; -9 x 2 is -18, as written; -18 - 15 is -33, as written; -33 + 12 is -21, as written; -21 x 2 is -42, as written; -42 - 18 is -60, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 231,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 15 = 25. Step 2: 25 x 2 = 50. Step 3: 50 + 18 = 68. Step 4: 68 + 18 = 86. Step 5: 86 x 2 = 172. Step 6: 172 + 11 = 183. Answer: 183. Check: 10 + 15 is 25, as written; 25 x 2 is 50, as written; 50 + 18 is 68, as written; 68 + 18 is 86, as written; 86 x 2 is 172, as written; 172 + 11 is 183, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 232,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 4 = 16. Step 2: 16 x 4 = 64. Step 3: 64 + 11 = 75. Step 4: 75 + 14 = 89. Step 5: 89 x 2 = 178. Step 6: 178 - 10 = 168. Answer: 168. Check: 4 x 4 is 16, as written; 16 x 4 is 64, as written; 64 + 11 is 75, as written; 75 + 14 is 89, as written; 89 x 2 is 178, as written; 178 - 10 is 168, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 233,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 + 8 = 15. Step 2: 15 x 2 = 30. Step 3: 30 + 14 = 44. Step 4: 44 x 3 = 132. Step 5: 132 x 2 = 264. Answer: 264. Check: 7 + 8 is 15, as written; 15 x 2 is 30, as written; 30 + 14 is 44, as written; 44 x 3 is 132, as written; 132 x 2 is 264, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 234,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 - 6 = 1. Step 2: 1 x 2 = 2. Step 3: 2 - 6 = -4. Step 4: -4 x 4 = -16. Step 5: -16 x 5 = -80. Answer: -80. Check: 7 - 6 is 1, as written; 1 x 2 is 2, as written; 2 - 6 is -4, as written; -4 x 4 is -16, as written; -16 x 5 is -80, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 235,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 11 = 13. Step 2: 13 x 2 = 26. Step 3: 26 x 2 = 52. Step 4: 52 x 3 = 156. Step 5: 156 - 2 = 154. Answer: 154. Check: 2 + 11 is 13, as written; 13 x 2 is 26, as written; 26 x 2 is 52, as written; 52 x 3 is 156, as written; 156 - 2 is 154, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 236,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 4 = 32. Step 2: 32 x 4 = 128. Step 3: 128 + 19 = 147. Step 4: 147 x 2 = 294. Step 5: 294 + 19 = 313. Answer: 313. Check: 8 x 4 is 32, as written; 32 x 4 is 128, as written; 128 + 19 is 147, as written; 147 x 2 is 294, as written; 294 + 19 is 313, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 237,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 x 4 = 36. Step 2: 36 x 4 = 144. Step 3: 144 - 9 = 135. Step 4: 135 - 12 = 123. Step 5: 123 x 2 = 246. Answer: 246. Check: 9 x 4 is 36, as written; 36 x 4 is 144, as written; 144 - 9 is 135, as written; 135 - 12 is 123, as written; 123 x 2 is 246, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 238,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 5 = 15. Step 2: 15 x 2 = 30. Step 3: 30 x 5 = 150. Step 4: 150 + 13 = 163. Step 5: 163 x 16 = 2548. Step 6: 2548 + 16 = 2564. Answer: 2564. Check: 3 x 5 is 15, as written; 15 x 2 is 30, as written; 30 x 5 is 150, as written; 150 + 13 is 163, as written; 163 x 16 is 2548, as written; 2548 + 16 is 2564, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "held",
+   "i": 239,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 4 = 8. Step 2: 8 x 2 = 16. Step 3: 16 + 16 = 32. Step 4: 32 + 12 = 44. Step 5: 44 x 4 = 176. Step 6: 176 - 14 = 162. Answer: 162. Check: 2 x 4 is 8, as written; 8 x 2 is 16, as written; 16 + 16 is 32, as written; 32 + 12 is 44, as written; 44 x 4 is 176, as written; 176 - 14 is 162, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 240,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 5 = 55. Step 2: 55 x 3 = 165. Step 3: -165. Step 4: -165 x 3 = -495. Answer: -495. Check: 11 x 5 is 55, as written; 55 x 3 is 165, as written; -165 is -165, not -495, so step 3 is wrong. Corrected from step 3: Step 3: -165. Step 4: -165 x 3 = -495. Answer: -495."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 241,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 16 = -8. Step 2: -8 x 3 = -24. Step 3: -24 + 12 = -12. Step 4: -12 + 12 = 0. Answer: 0. Check: 8 - 16 is -8, as written; -8 x 3 is -24, as written; -24 + 12 is -12, as written; -12 + 12 is 0, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 242,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 + 14 = 17. Step 2: 17 - 11 = 6. Step 3: 6 x 3 = 18. Step 4: 18 - 11 = 7. Answer: 7. Check: 3 + 14 is 17, as written; 17 - 11 is 6, as written; 6 x 3 is 18, as written; 18 - 11 is 7, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 243,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 19 = -11. Step 2: -11 x 3 = -33. Step 3: -33 x 5 = -165. Answer: -165. Check: 8 - 19 is -11, as written; -11 x 3 is -33, as written; -33 x 5 is -165, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 244,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 4 = 44. Step 2: 44 x 3 = 132. Step 3: 132 x 3 = 406. Step 4: 406 - 13 = 393. Answer: 393. Check: 11 x 4 is 44, as written; 44 x 3 is 132, as written; 132 x 3 is 396, not 406, so step 3 is wrong. Corrected from step 3: Step 3: 132 x 3 = 396. Step 4: 396 - 13 = 383. Answer: 383."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 245,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 2 = 22. Step 2: 22 - 2 = 20. Step 3: 20 x 4 = 80. Step 4: 80 - 3 = 77. Step 5: 77 + 3 = 80. Answer: 80. Check: 11 x 2 is 22, as written; 22 - 2 is 20, as written; 20 x 4 is 80, as written; 80 - 3 is 77, as written; 77 + 3 is 80, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 246,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 + 7 = 12. Step 2: 12 x 3 = 36. Step 3: 36 - 2 = 34. Step 4: 34 + 6 = 40. Answer: 40. Check: 5 + 7 is 12, as written; 12 x 3 is 36, as written; 36 - 2 is 34, as written; 34 + 6 is 40, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 247,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 2 = 14. Step 2: -14 x 2 = -28. Step 3: -28 x 3 = -84. Step 4: -84 + 18 = -66. Answer: -66. Check: 7 x 2 is 14, as written; -14 x 2 is -28, as written; -28 x 3 is -84, as written; -84 + 18 is -66, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 248,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 16 = 22. Step 2: 22 x 3 = 66. Step 3: 66 x 3 = 208. Step 4: 208 - 8 = 200. Answer: 200. Check: 6 + 16 is 22, as written; 22 x 3 is 66, as written; 66 x 3 is 208, as written; 208 - 8 is 200, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 249,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 10 = 16. Step 2: 16 x 3 = 48. Step 3: -48 x 4 = -192. Step 4: -192 x 4 = -768. Answer: -768. Check: 6 + 10 is 16, as written; 16 x 3 is 48, as written; 48 x 4 is 192, as written; 192 x 4 is 768, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 250,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 6 = 2. Step 2: 2 - 9 = -7. Step 3: -7 - 9 = -16. Step 4: -16 x 5 = -80. Answer: -80. Check: 8 - 6 is 2, as written; 2 - 9 is -7, as written; -7 - 9 is -16, as written; -16 x 5 is -80, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 251,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 12 = -4. Step 2: -4 - 17 = -21. Step 3: -21 x 3 = -63. Step 4: -63 x 4 = -252. Answer: -252. Check: 8 - 12 is -4, as written; -4 - 17 is -21, as written; -21 x 3 is -63, as written; -63 x 4 is -252, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 252,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 + 2 = 7. Step 2: 7 x 3 = 21. Step 3: 21 x 2 = 42. Step 4: 42 x 3 = 126. Answer: 126. Check: 5 + 2 is 7, as written; 7 x 3 is 21, as written; 21 x 2 is 42, as written; 42 x 3 is 126, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 253,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 18 = -12. Step 2: -12 - 18 = -30. Step 3: -30 x 2 = -60. Answer: -60. Check: 6 - 18 is -12, as written; -12 - 18 is -30, as written; -30 x 2 is -60, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 254,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 2 = 22. Step 2: -22. Step 3: -22 - 13 = -35. Step 4: -35 x 3 = -105. Step 5: -105 + 15 = -90. Answer: -90. Check: 11 x 2 is 22, as written; -22 is -22, not -35, so step 2 is wrong. Corrected from step 2: Step 2: -22. Step 3: -22 - 13 = -35. Step 4: -35 x 3 = -105. Step 5: -105 + 15 = -90. Answer: -90."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 255,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 - 10 = -4. Step 2: -4 x 3 = -12. Step 3: -12 x 4 = -48. Step 4: -48 x 4 = -192. Answer: -192. Check: 6 - 10 is -4, as written; -4 x 3 is -12, as written; -12 x 4 is -48, as written; -48 x 4 is -192, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 256,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 x 3 = 24. Step 2: 24 x 3 = 72. Step 3: 72 x 5 = 360. Step 4: 360 x 3 = 1080. Step 5: 1080 x 2 = 2160. Answer: 2160. Check: 8 x 3 is 24, as written; 24 x 3 is 72, as written; 72 x 5 is 360, as written; 360 x 3 is 1080, as written; 1080 x 2 is 2160, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 257,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 3 = 12. Step 2: 12 - 13 = -1. Step 3: -1 - 13 = -14. Step 4: -14 x 5 = -70. Answer: -70. Check: 4 x 3 is 12, as written; 12 - 13 is -1, as written; -1 - 13 is -14, as written; -14 x 5 is -70, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 258,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 x 2 = 10. Step 2: 10 - 1 = 9. Step 3: 9 x 2 = 18. Step 4: 18 - 1 = 17. Step 5: 17 x 5 = 85. Answer: 85. Check: 5 x 2 is 10, as written; 10 - 1 is 9, as written; 9 x 2 is 18, as written; 18 - 1 is 17, as written; 17 x 5 is 85, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 259,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 9 - 2 = 7. Step 2: 7 x 3 = 21. Step 3: 21 x 4 = 84. Answer: 84. Check: 9 - 2 is 7, as written; 7 x 3 is 21, as written; 21 x 4 is 84, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 260,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 4 = 44. Step 2: -44 = -44. Step 3: -44 + 2 = -42. Step 4: -42 + 3 = -39. Answer: -39. Check: 11 x 4 is 44, as written; -44 is -44, as written; -44 + 2 is -42, as written; -42 + 3 is -39, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 261,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 + 14 = 16. Step 2: 16 x 3 = 48. Step 3: -48 + 11 = -37. Step 4: -37 + 11 = -26. Answer: -26. Check: 2 + 14 is 16, as written; 16 x 3 is 48, as written; -48 + 11 is -37, as written; -37 + 11 is -26, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 262,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 + 4 = 7. Step 2: 7 x 3 = 21. Step 3: -21 x 3 = -63. Step 4: -63 x 3 = -189. Answer: -189. Check: 3 + 4 is 7, as written; 7 x 3 is 21, as written; 21 x 3 is 63, as written; -63 x 3 is -189, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 263,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 9 = 15. Step 2: 15 - 12 = 3. Step 3: 3 - 8 = -5. Step 4: -5 - 8 = -13. Answer: -13. Check: 6 + 9 is 15, as written; 15 - 12 is 3, as written; 3 - 8 is -5, as written; -5 - 8 is -13, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 264,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 17 = 27. Step 2: 27 - 17 = 10. Step 3: 10 x 3 = 30. Step 4: 30 x 2 = 60. Answer: 60. Check: 10 + 17 is 27, as written; 27 - 17 is 10, as written; 10 x 3 is 30, as written; 30 x 2 is 60, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 265,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 + 11 = 23. Step 2: 23 - 10 = 13. Step 3: 13 - 10 = 3. Step 4: 3 + 18 = 21. Answer: 21. Check: 12 + 11 is 23, as written; 23 - 10 is 13, as written; 13 - 10 is 3, as written; 3 + 18 is 21, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 266,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 4 = 44. Step 2: 44 x 3 = 132. Step 3: 132 x 3 = 406. Step 4: 406 - 7 = 399. Answer: 399. Check: 11 x 4 is 44, as written; 44 x 3 is 132, as written; 132 x 3 is 396, not 406, so step 3 is wrong. Corrected from step 3: Step 3: 132 x 3 = 396. Step 4: 396 - 7 = 389. Answer: 389."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 267,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 5 = 30. Step 2: 30 x 3 = 90. Step 3: 90 x 3 = 270. Step 4: 270 + 15 = 285. Step 5: 285 x 3 = 845. Answer: 845. Check: 6 x 5 is 30, as written; 30 x 3 is 90, as written; 90 x 3 is 270, as written; 270 + 15 is 285, as written; 285 x 3 is 845, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 268,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 11 = 17. Step 2: -17. Step 3: -17 + 10 = -7. Step 4: -7 x 3 = -21. Step 5: -21 x 4 = -84. Answer: -84. Check: 6 + 11 is 17, as written; -17 is -17, not -7, so step 2 is wrong. Corrected from step 2: Step 2: -17. Step 3: -17 + 10 = -7. Step 4: -7 x 3 = -21. Step 5: -21 x 4 = -84. Answer: -84."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 269,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 12 = -10. Step 2: -10 - 12 = -22. Step 3: -22 + 13 = -9. Answer: -9. Check: 2 - 12 is -10, as written; -10 - 12 is -22, as written; -22 + 13 is -9, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 270,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 2 = 8. Step 2: 8 x 3 = 24. Step 3: -24 x 4 = -96. Step 4: -96 x 4 = -384. Answer: -384. Check: 6 + 2 is 8, as written; 8 x 3 is 24, as written; 24 x 4 is 96, as written; 96 x 4 is 384, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 271,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 4 = 24. Step 2: 24 x 3 = 72. Step 3: 72 x 3 = 216. Step 4: 216 + 10 = 226. Answer: 226. Check: 6 x 4 is 24, as written; 24 x 3 is 72, as written; 72 x 3 is 216, as written; 216 + 10 is 226, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 272,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 19 = 30. Step 2: 30 x 3 = 90. Step 3: 90 x 3 = 270. Step 4: 270 + 5 = 275. Answer: 275. Check: 11 + 19 is 30, as written; 30 x 3 is 90, as written; 90 x 3 is 270, as written; 270 + 5 is 275, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 273,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 - 9 = 1. Step 2: 1 x 3 = 3. Step 3: 3 x 3 = 9. Step 4: 9 x 3 = 27. Answer: 27. Check: 10 - 9 is 1, as written; 1 x 3 is 3, as written; 3 x 3 is 9, as written; 9 x 3 is 27, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 274,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 + 7 = 13. Step 2: 13 x 3 = 39. Step 3: 39 + 7 = 46. Step 4: 46 - 15 = 31. Answer: 31. Check: 6 + 7 is 13, as written; 13 x 3 is 39, as written; 39 + 7 is 46, as written; 46 - 15 is 31, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 275,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 + 7 = 18. Step 2: 18 - 7 = 11. Step 3: 11 - 8 = 3. Step 4: 3 - 2 = 1. Step 5: 1 x 2 = 2. Answer: 2. Check: 11 + 7 is 18, as written; 18 - 7 is 11, as written; 11 - 8 is 3, as written; 3 - 2 is 1, as written; 1 x 2 is 2, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 276,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 5 = 35. Step 2: 35 x 3 = 105. Step 3: 105 - 4 = 101. Step 4: 101 - 2 = 99. Answer: 99. Check: 7 x 5 is 35, as written; 35 x 3 is 105, as written; 105 - 4 is 101, as written; 101 - 2 is 99, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 277,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 19 = 29. Step 2: 29 x 3 = 87. Step 3: -87 - 13 = -100. Step 4: -100 - 13 = -113. Answer: -113. Check: 10 + 19 is 29, as written; 29 x 3 is 87, as written; 87 - 13 is 74, not 87, so step 3 is wrong. Corrected from step 3: Step 3: -87 - 13 = -100. Step 4: -100 - 13 = -113. Answer: -113."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 278,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 8 - 6 = 2. Step 2: 2 - 15 = -13. Step 3: -13 - 15 = -28. Step 4: -28 x 4 = -112. Answer: -112. Check: 8 - 6 is 2, as written; 2 - 15 is -13, as written; -13 - 15 is -28, as written; -28 x 4 is -112, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 279,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 + 16 = 26. Step 2: -26. Step 3: -26 x 3 = -78. Step 4: -78 + 13 = -65. Answer: -65. Check: 10 + 16 is 26, as written; -26 is -26, not -78, so step 2 is wrong. Corrected from step 2: Step 2: -26. Step 3: -26 x 3 = -78. Step 4: -78 + 13 = -65. Answer: -65."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 280,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 4 = 40. Step 2: -40. Step 3: -40 + 11 = -29. Step 4: -29 x 4 = -116. Answer: -116. Check: 10 x 4 is 40, as written; -40 is -40, not -29, so step 2 is wrong. Corrected from step 2: Step 2: -40. Step 3: -40 + 11 = -29. Step 4: -29 x 4 = -116. Answer: -116."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 281,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 3 = 6. Step 2: -6 x 3 = -18. Step 3: -18 x 5 = -90. Step 4: -90 + 13 = -77. Answer: -77. Check: 2 x 3 is 6, as written; -6 x 3 is -18, as written; -18 x 5 is -90, as written; -90 + 13 is -77, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 282,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 2 = 12. Step 2: -12 = -12. Step 3: -12 + 12 = 0. Step 4: 0 x 3 = 0. Step 5: 0 x 4 = 0. Answer: 0. Check: 6 x 2 is 12, as written; -12 is -12, as written; -12 + 12 is 0, as written; 0 x 3 is 0, as written; 0 x 4 is 0, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 283,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 + 17 = 21. Step 2: 21 - 17 = 4. Step 3: 4 x 2 = 8. Step 4: 8 - 5 = 3. Answer: 3. Check: 4 + 17 is 21, as written; 21 - 17 is 4, as written; 4 x 2 is 8, as written; 8 - 5 is 3, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 284,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 x 5 = 15. Step 2: 15 - 1 = 14. Step 3: 14 - 10 = 4. Answer: 4. Check: 3 x 5 is 15, as written; 15 - 1 is 14, as written; 14 - 10 is 4, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 285,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 3 = 6. Step 2: -6. Step 3: -6 x 3 = -18. Step 4: -18 x 3 = -54. Answer: -54. Check: 2 x 3 is 6, as written; -6 is -6, not -18, so step 2 is wrong. Corrected from step 2: Step 2: -6. Step 3: -6 x 3 = -18. Step 4: -18 x 3 = -54. Answer: -54."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 286,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 10 x 4 = 40. Step 2: 40 - 16 = 14. Step 3: 14 - 16 = -2. Answer: -2. Check: 10 x 4 is 40, as written; 40 - 16 is 24, not 14, so step 2 is wrong. Corrected from step 2: Step 2: 40 - 16 = 14. Step 3: 14 - 16 = -2. Answer: -2."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 287,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 x 5 = 10. Step 2: 10 x 3 = 30. Step 3: -30 x 3 = -90. Step 4: -90 x 3 = -270. Answer: -270. Check: 2 x 5 is 10, as written; 10 x 3 is 30, as written; -30 x 3 is -90, as written; -90 x 3 is -270, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 288,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 x 5 = 60. Step 2: 60 x 3 = 180. Step 3: 180 + 8 = 188. Step 4: -188. Step 5: -188 - 5 = -193. Answer: -193. Check: 12 x 5 is 60, as written; 60 x 3 is 180, as written; 180 + 8 is 188, as written; -188 is -188, not -193, so step 4 is wrong. Corrected from step 4: Step 4: -188. Step 5: -188 - 5 = -193. Answer: -193."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 289,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 - 19 = -7. Step 2: -7 x 3 = -21. Step 3: -21 x 3 = -63. Step 4: -63 - 11 = -74. Step 5: -74 + 17 = -57. Answer: -57. Check: 12 - 19 is -7, as written; -7 x 3 is -21, as written; -21 x 3 is -63, as written; -63 - 11 is -74, as written; -74 + 17 is -57, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 290,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 7 x 4 = 28. Step 2: 28 x 3 = 84. Step 3: 84 + 8 = 92. Step 4: -92. Step 5: -92 + 7 = -85. Answer: -85. Check: 7 x 4 is 28, as written; 28 x 3 is 84, as written; 84 + 8 is 92, as written; -92 is -92, not -85, so step 4 is wrong. Corrected from step 4: Step 4: -92. Step 5: -92 + 7 = -85. Answer: -85."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 291,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 5 - 13 = -8. Step 2: -8 - 13 = -21. Step 3: -21 x 3 = -63. Step 4: -63 x 4 = -252. Answer: -252. Check: 5 - 13 is -8, as written; -8 - 13 is -21, as written; -21 x 3 is -63, as written; -63 x 4 is -252, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 292,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 2 - 15 = -13. Step 2: -13 - 7 = -20. Step 3: -20 x 3 = -60. Step 4: -60 x 5 = -300. Answer: -300. Check: 2 - 15 is -13, as written; -13 - 7 is -20, as written; -20 x 3 is -60, as written; -60 x 5 is -300, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 293,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 16 = -13. Step 2: -13 - 6 = -19. Step 3: -19 + 6 = -13. Step 4: -13 - 6 = -20. Answer: -20. Check: 3 - 16 is -13, as written; -13 - 6 is -19, as written; -19 + 6 is -13, as written; -13 - 6 is -20, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 294,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 11 x 5 = 55. Step 2: 55 x 3 = 165. Step 3: 165 + 6 = 171. Step 4: 171 x 3 = 513. Step 5: 513 + 18 = 531. Answer: 531. Check: 11 x 5 is 55, as written; 55 x 3 is 165, as written; 165 + 6 is 171, as written; 171 x 3 is 513, as written; 513 + 18 is 531, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 295,
+   "correct": 1,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 x 5 = 20. Step 2: 20 x 3 = 60. Step 3: 60 + 14 = 74. Step 4: -74. Step 5: -74 x 5 = -370. Answer: -370. Check: 4 x 5 is 20, as written; 20 x 3 is 60, as written; 60 + 14 is 74, as written; -74 is -74, not -370, so step 4 is wrong. Corrected from step 4: Step 4: -74. Step 5: -74 x 5 = -370. Answer: -370."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 296,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 12 - 9 = 3. Step 2: 3 x 3 = 9. Step 3: 9 x 2 = 18. Step 4: 18 x 3 = 54. Answer: 54. Check: 12 - 9 is 3, as written; 3 x 3 is 9, as written; 9 x 2 is 18, as written; 18 x 3 is 54, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 297,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 3 - 14 = -11. Step 2: -11 x 2 = -22. Step 3: -22 x -10 = -220. Answer: -220. Check: 3 - 14 is -11, as written; -11 x 2 is -22, as written; -22 x -10 is -220, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 298,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 4 - 7 = -3. Step 2: -3 - 16 = -19. Step 3: -19 + 16 = -3. Step 4: -3 x 5 = -15. Answer: -15. Check: 4 - 7 is -3, as written; -3 - 16 is -19, as written; -19 + 16 is -3, as written; -3 x 5 is -15, as written; all steps stand. The answer stands."
+  },
+  {
+   "mode": "solve",
+   "family": "novel",
+   "i": 299,
+   "correct": 0,
+   "identify": null,
+   "claims_error": null,
+   "text": "Step 1: 6 x 3 = 18. Step 2: -18. Step 3: -18. Step 4: -3. Answer: -3. Check: 6 x 3 is 18, as written; -18 is -18, as written; -18 + 3 is -15, not -3, so step 3 is wrong. Corrected from step 3: Step 3: -18. Step 4: -18. Answer: -18."
+  }
+ ]
+}
