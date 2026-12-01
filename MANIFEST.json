@@ -18,8 +18,8 @@
   },
   {
    "path": "CHANGELOG.md",
-   "sha256": "cf65841b9f18cc2fc063d3924e122058c47263e6cd2692eb78fd19c73b6ce2d0",
-   "bytes": 3959
+   "sha256": "91067cc02aff201f6abcc274fdaf5e886b55ebb898c6635387f0342f9904cdc9",
+   "bytes": 4187
   },
   {
    "path": "CITATION.cff",
@@ -38,13 +38,13 @@
   },
   {
    "path": "paper.md",
-   "sha256": "41ab5686bd5a48f7d4f2316532287294cf57fb38870f27d430a9598eb652a805",
-   "bytes": 15238
+   "sha256": "fdb1ab4281189884280a6565126c7a643bc07f5045b5eb0da68833c1180ada8e",
+   "bytes": 15349
   },
   {
    "path": "reproduce.py",
-   "sha256": "b8202070b5733687dbea0fac418ae11bb2173e75bf74e46de60d19b783440fa0",
-   "bytes": 37484
+   "sha256": "ca3c519fc76c6d48b11a2693706429e17368dd57eaed7e7716d49b6d2d816df9",
+   "bytes": 38615
   },
   {
    "path": "code/README.md",

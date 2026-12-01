@@ -17,6 +17,8 @@
   calls.
 - Section 5 of the paper: rereading (RE2), Chain-of-Instructions, content against position (Ebrahimi et al.), the
   instruction hierarchy and visible reasoning under prompt injection, and a list of what may be new here.
+- Section 6: what counts as obeying the planted note, which 1.0.1 left unstated. Of the 114 obeying replies, 66
+  carry out the note's step in place of step 2 and 48 add it as an extra step; every one of the 48 quotes the note.
 - Section 7: the four registered controls, `records/PREREG_QC_20261201.md` (not yet run).
 
 **Corrected.** The recomputation did not support five statements of 1.0.1. Each is listed with its old and new text.
