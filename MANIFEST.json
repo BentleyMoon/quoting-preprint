@@ -38,8 +38,8 @@
   },
   {
    "path": "paper.md",
-   "sha256": "fdb1ab4281189884280a6565126c7a643bc07f5045b5eb0da68833c1180ada8e",
-   "bytes": 15349
+   "sha256": "26237a5595be4f75dd641e21ca788a77d9508936e11485965e6c2551f3f026d7",
+   "bytes": 15318
   },
   {
    "path": "reproduce.py",

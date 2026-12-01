@@ -201,6 +201,6 @@ evaluation time was not recorded.
 Version 1.1.0 corrects five statements of version 1.0.1 that the recomputation did not support. CHANGELOG.md gives
 each one's old and new text. The abstract's numbers are unchanged.
 
-Four controls asked for in an outside review are registered and not yet run: rereading the whole problem, training
+Four controls are registered and not yet run: rereading the whole problem, training
 on the instruction chain without quotes, a label of neutral filler with the same token count as the quote, and whether
 quotes stay faithful when the model is pressed to hide an obeyed note (`records/PREREG_QC_20261201.md`).
