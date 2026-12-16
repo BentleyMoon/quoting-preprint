@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Corrected the scope of the text check. It re-scores 34,195 of 34,200 solve replies. The five at the storage
+  limit all came from the held-out word edits. The original scores and accuracy estimates are unchanged.
+- Added a check of the smallest possible gain if the original scores on those replies were wrong.
+  Quoted Qwen still solves at least 41 more problems per 180 responses.
+- Identified Qwen as the model behind the 114 of 120 decoy result in the abstract and README.
+
 ## 1.1.0, 2026-12-01
 
 **Added**
@@ -12,7 +20,7 @@
 - `code/`: the generator, training and scoring code as it ran.
 - `MANIFEST.json`: SHA-256, size and lab source of every file.
 - `reproduce.py`: `python reproduce.py check` checks every hash, regenerates the evaluation problems from their seeds,
-  re-scores every solve reply whose full text was stored (34,195) and recomputes each number in `paper.md` and
+  re-scores solve replies below the storage limit (34,195) and recomputes each number in `paper.md` and
   `README.md`. It fails on a mismatch or on any number in the text it cannot account for. Python 3 only, no model
   calls.
 - Section 5 of the paper: rereading (RE2), Chain-of-Instructions, content against position (Ebrahimi et al.), the

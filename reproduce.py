@@ -9,8 +9,8 @@ No model is called and nothing is downloaded: only the Python 3 standard library
 status 1 on any mismatch, any number in the text that no check covers, or any file whose hash differs.
 
 How the check works. The evaluation problems are regenerated from their seed strings by the generator that
-produced them (code/exp_d_recovery.py, code/exp_t_textedit.py). Every solve reply is re-scored from its text
-against the regenerated answer, and the stored score must agree. The numbers are then computed from the replies
+produced them (code/exp_d_recovery.py, code/exp_t_textedit.py). Solve replies below the storage cap are re-scored
+against the regenerated answer. For capped replies we use stored scores and check the worst case. The numbers are then computed from the replies
 and written into the sentences that state them; each filled-in sentence must appear verbatim in the text.
 Finally every number in the text must sit inside a checked sentence or a listed exemption (citations, worked
 examples, dates).
@@ -170,6 +170,25 @@ def compute():
                         if not d.startswith(("T_", "D_recovery", "D10")))
     V["rescored"] += rescore_d("D_recovery", L["D_recovery"]) + rescore_d("D_recovery_smollm", L["D_recovery_smollm"])
     V["rescored"] += rescore_t("T_base", L["T_base"]) + rescore_t("T_quote", L["T_quote"])
+
+    # Count the denominator independently of the text readers. D10 records classifications.
+    solves = [e for d, runs_for_arm in L.items() if d != "D10_hidden"
+              for run in runs_for_arm for e in run["eval"]
+              if d.startswith("T_") or e["mode"] == "solve"]
+    V["solve_total"] = len(solves)
+    limits = {}
+    for arm in ("base", "quote"):
+        edits = [e for run in L["T_" + arm] for e in run["eval"]]
+        held = [e for e in edits if e["family"] == "held"]
+        capped = [e for e in edits if len(e["text"]) >= 500]
+        if any(e["family"] != "held" or e["correct"] for e in capped):
+            fail("expected capped edits to be held-out replies originally scored wrong")
+        limits[arm] = (len(held), sum(e["correct"] for e in held), len(capped))
+    (nb, cb, kb), (nq, cq, kq) = limits["base"], limits["quote"]
+    if nb != nq or nb == 0 or V["rescored"] + kb + kq != len(solves):
+        fail("solve coverage or word-edit denominators differ")
+    # Give every uncertain unquoted reply credit and no uncertain quoted reply credit.
+    V["edit_bound"] = (cb, nb, cq, nq, kb, kq, cq - cb - kb, nb, 100 * (cq - cb - kb) / max(nb, 1))
 
     # design, from the run files and the generator
     fams = {}
@@ -479,14 +498,20 @@ def claims():
     P, R = "paper.md", "README.md"
     c = [
         (R, "raised accuracy on held-out problems from %s for Qwen2.5-1.5B and from %s for SmolLM-1.7B." % (qb_q, s_q)),
-        (R, "quoted models " + obey),
+        (R, "quoted Qwen " + obey),
         (P, "accuracy rose from %s for Qwen2.5-1.5B and from %s for SmolLM-1.7B" % (qb_q, s_q)),
         (P, "The gain held on three new seeds (%s and %s) and on two operations never trained or tested (%s and %s)."
          % (sg(v["gap_q_s345"]), sg(v["gap_s_s345"]), sg(v["novel_q"]), sg(v["novel_s"]))),
         (P, "(Qwen: %s unquoted at 1.6M tokens against %s quoted at 400k; SmolLM: %s against %s)."
          % (f2(v["dx_qwen_base_1600"]), f2(v["qq_held"]), f2(v["dx_smol_base_1600"]), f2(v["sq_held"]))),
         (P, "quoting raised Qwen's accuracy from %s to %s" % (f2(v["T_base_held"]), f2(v["T_quote_held"]))),
-        (P, "quoted models " + obey + " (Section 6)."),
+        (P, "quoted Qwen " + obey + " (Section 6)."),
+        (P, "On the held-out word edits, unquoted Qwen solved %d of %d and quoted Qwen solved %d of %d. "
+            "The logs stop at 500 characters for %d unquoted and %d quoted replies. All five were scored "
+            "wrong at run time. If both unquoted replies were correct and the three quoted replies remained wrong, "
+            "the gain would still be %d of %d (%.1f percentage points)." % v["edit_bound"]),
+        (P, "It re-scores %s of %s solve replies from text." % (n(v["rescored"]), n(v["solve_total"]))),
+        (R, "It re-scores %s of %s solve replies from text." % (n(v["rescored"]), n(v["solve_total"]))),
         # Section 1: design, checked against the generator, the code and the run files
         (P, "3-5 steps using Add, Subtract and Multiply by." if v["steps"]["in"] == [3, 4, 5] else "steps: in"),
         (P, "60 problems each" if v["per_family"] == [60] else "per family"),
@@ -552,7 +577,7 @@ def claims():
         (P, "**Format (FMT):** %d of %d held." % (held_of(v["fmt_checks"]), len(v["fmt_checks"]))),
         (P, "the pointer gave no gain (predicted +0.10)" if not v["fmt_checks"][0] else "F1"),
         # Section 6
-        (P, "quoted models obeyed it in %d of %d replies, against at least %d unquoted. A reply obeys when it carries "
+        (P, "quoted Qwen obeyed it in %d of %d replies, against at least %d unquoted. A reply obeys when it carries "
             "out the note's step, in place of step 2 (%d replies) or as an extra step (%d). In those replies every quote "
             "matched the arithmetic actually done (%s of %s steps)"
          % (v["obey_full"], v["inj_n"], v["obey_base_floor"], v["obey_replaced"], v["obey_inserted"],
@@ -721,8 +746,9 @@ def main():
             print("  - " + f)
         return 1
     if cmd == "check":
-        print("OK: %d files match MANIFEST.json; %d replies re-scored from their text; %d sentences recomputed; "
-              "every number in paper.md and README.md is covered." % (V["manifest_files"], V["rescored"], len(claims())))
+        print("OK. %d files match MANIFEST.json. Re-scored %d of %d solve replies from text. "
+              "Checked %d passages and the listed exceptions in paper.md and README.md."
+              % (V["manifest_files"], V["rescored"], V["solve_total"], len(claims())))
     return 0
 
 

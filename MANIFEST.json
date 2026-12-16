@@ -13,13 +13,13 @@
   },
   {
    "path": ".zenodo.json",
-   "sha256": "93d84b2b52fae3301fe6ce53326d3fe6d15aba21365e297fd771bb4d789b6d5a",
-   "bytes": 1112
+   "sha256": "fecfd984515f4aca0fd6f27736d0933de008ab17088364e73210bdf7c9933449",
+   "bytes": 1055
   },
   {
    "path": "CHANGELOG.md",
-   "sha256": "91067cc02aff201f6abcc274fdaf5e886b55ebb898c6635387f0342f9904cdc9",
-   "bytes": 4187
+   "sha256": "70821d247c76f5feac1aab4175f9ed93db7e80ff1efb81f19b0d24653b36da1d",
+   "bytes": 4675
   },
   {
    "path": "CITATION.cff",
@@ -33,18 +33,18 @@
   },
   {
    "path": "README.md",
-   "sha256": "6bf1e054c8c15b7d749510bb09786a04f4032cc03283dc604adadcfd67474d83",
-   "bytes": 1433
+   "sha256": "2911c9754bf655e947f53c01e29871df84542aa185378e5d0deb4c9134c63c56",
+   "bytes": 1442
   },
   {
    "path": "paper.md",
-   "sha256": "26237a5595be4f75dd641e21ca788a77d9508936e11485965e6c2551f3f026d7",
-   "bytes": 15318
+   "sha256": "ae87b9a5b3cbac2259892340132d7cca657c1f178817cb8b9210dacc12113e44",
+   "bytes": 15982
   },
   {
    "path": "reproduce.py",
-   "sha256": "ca3c519fc76c6d48b11a2693706429e17368dd57eaed7e7716d49b6d2d816df9",
-   "bytes": 38615
+   "sha256": "d9d7f0fba6e1c16536f9937d8ae109211d1d6e280fee12536833e0afc4ccc558",
+   "bytes": 40495
   },
   {
    "path": "code/README.md",

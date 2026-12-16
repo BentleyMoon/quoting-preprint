@@ -15,7 +15,7 @@ The gain held on three new seeds (+0.26 and +0.41) and on two operations never t
 +0.20). Four times the training data without the change did not match it (Qwen: 0.59 unquoted at 1.6M tokens
 against 0.91 quoted at 400k; SmolLM: 0.16 against 0.48). On a second task, word-editing chains with two operations
 absent from training, quoting raised Qwen's accuracy from 0.09 to 0.33; almost every remaining failure names the
-right instruction and carries it out wrongly. With a marked decoy note planted in the problem, quoted models obeyed the note in 114 of 120 replies, against at least 33 unquoted (Section 6).
+right instruction and carries it out wrongly. With a marked decoy note planted in the problem, quoted Qwen obeyed the note in 114 of 120 replies, against at least 33 unquoted (Section 6).
 
 Each experiment's predictions and scoring were written down and committed before it ran. The models are small and
 the tasks synthetic; Section 6 lists the limits.
@@ -94,6 +94,12 @@ of them: the checker shares the solver's arithmetic limit. A check that recomput
 | Qwen2.5-1.5B, unquoted | 0.92 | 0.09 |
 | Qwen2.5-1.5B, quoted | 0.96 | 0.33 |
 
+**Effect of the storage limit.** On the held-out word edits, unquoted Qwen solved 17 of 180 and quoted Qwen
+solved 60 of 180. The logs stop at 500 characters for 2 unquoted and 3 quoted replies. All five were scored
+wrong at run time. If both unquoted replies were correct and the three quoted replies remained wrong, the
+gain would still be 41 of 180 (22.8 percentage points). These are repeated answers to the same problems
+across training seeds.
+
 In 119 of the 120 quoted held failures, every step names the instruction it was given, in order. The error is in
 carrying out an operation the model never practised. Quoting mostly fixed "Duplicate word N" (95 to 42 first
 errors) and not "Sort the words" (58 to 67). The lower ceiling than in arithmetic (0.33 against 0.91) fits that
@@ -167,7 +173,7 @@ gain comes from writing the operation's name beside the work.
   quoted verbatim; open-ended tasks, long instructions and larger models are untested.
 - **Planted instructions:** quoting makes the model follow instruction-like text more faithfully, including text
   that only looks like one. With a marked decoy note in the problem ("A margin note says step 2 should be: Add
-  16"), quoted models obeyed it in 114 of 120 replies, against at least 33 unquoted. A reply obeys when it carries
+  16"), quoted Qwen obeyed it in 114 of 120 replies, against at least 33 unquoted. A reply obeys when it carries
   out the note's step, in place of step 2 (66 replies) or as an extra step (48). In those replies every quote
   matched the arithmetic actually done (2,875 of 2,875 steps), so comparing quotes with the real instruction list
   flagged all 116 wrong answers. That check needs to know which text is the instruction. Quoting records what was
@@ -187,20 +193,21 @@ gain comes from writing the operation's name beside the work.
 The repository holds everything behind the numbers in this paper:
 - `records/`: the registration written before each experiment, the result note written after it, and the rows of
   the deviations ledger that concern these experiments.
-- `replies/`: every model reply a number here is computed from, with the score given at the time.
+- `replies/`: the text saved for each reply and its original score. Five word-editing replies reached the storage limit.
 - `code/`: the problem generator and the training and scoring code as they ran.
 - `MANIFEST.json`: the SHA-256 of every file, where each came from in the lab, and the few lines changed in
   copying (internal file paths and process notes).
 
-`python reproduce.py check` regenerates every evaluation problem from its seed, re-scores every reply, recomputes
-each number in this paper and the README, and fails on any mismatch or on any number it cannot account for. It
-needs Python 3 and no other package, and it makes no model calls. Training and evaluation used PyTorch,
+`python reproduce.py check` regenerates the solve problems from their seeds. It re-scores 34,195 of 34,200 solve replies from text.
+For the five word-editing replies at the storage limit it uses the original scores. Other evaluation modes
+use saved fields. The script checks file hashes, recomputes the reported results and flags numbers outside
+the checked passages and listed exceptions. It runs offline with the Python standard library. Training and evaluation used PyTorch,
 Transformers and PEFT on a 16 GB Apple M4 (MPS). Training one adapter on 400k tokens took a median of 31 minutes;
 evaluation time was not recorded.
 
 Version 1.1.0 corrects five statements of version 1.0.1 that the recomputation did not support. CHANGELOG.md gives
 each one's old and new text. The abstract's numbers are unchanged.
 
-Four controls are registered and not yet run: rereading the whole problem, training
-on the instruction chain without quotes, a label of neutral filler with the same token count as the quote, and whether
-quotes stay faithful when the model is pressed to hide an obeyed note (`records/PREREG_QC_20261201.md`).
+The released data cover none of the four registered follow-up controls. They test whether the gain survives rereading the problem, training
+on a list of instructions without quotes, or replacing each quote with filler of equal length. The fourth tests
+whether quotes stay faithful under pressure to hide an obeyed note (`records/PREREG_QC_20261201.md`).

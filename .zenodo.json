@@ -2,7 +2,7 @@
  "title": "Quote the instruction: writing each instruction into its step reduces misreading in small models",
  "upload_type": "publication",
  "publication_type": "preprint",
- "description": "<p>Small language models fine-tuned on step-by-step solutions often fail on problems that contain instructions they never saw in training: they drop the unfamiliar step or replace it with a familiar one. Writing each instruction into the step that carries it out raised held-out accuracy from 0.63 to 0.91 (Qwen2.5-1.5B) and from 0.07 to 0.48 (SmolLM-1.7B). Each experiment's predictions and scoring were committed before it ran. Version 1.1.0 adds the registrations, result notes, code and every raw reply behind the numbers, with a script that recomputes each number from them, and corrects five statements of version 1.0.1.</p>",
+ "description": "<p>On synthetic arithmetic problems with unfamiliar operations, writing the relevant instruction into each worked step raised held-out accuracy from 0.63 to 0.91 for Qwen2.5-1.5B and from 0.07 to 0.48 for SmolLM-1.7B across three training seeds. In a separate test, quoted Qwen followed a decoy note in 114 of 120 replies, against at least 33 unquoted. The archive includes registrations, code, saved responses and scores. The offline check re-scores 34,195 of 34,200 solve replies. Five word-editing responses reached the storage limit. The paper bounds their effect.</p>",
  "creators": [
   {
    "name": "Moon, Bentley",
