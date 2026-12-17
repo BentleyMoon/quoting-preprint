@@ -600,6 +600,7 @@ def claims():
 # Numbers in the text that are not results: citations, worked examples, the design of the decoy, dates.
 EXEMPT = {
     "README.md": [
+        ("https://doi.org/10.5281/zenodo.25316618", "archived preprint DOI"),
         ("\"Step 2 ('Square it'): 23 x 23 = 529\")", "worked example"),
         ("(section 6 of the paper)", "cross-reference"),
         ("Qwen2.5-1.5B", "model name"), ("SmolLM-1.7B", "model name"),

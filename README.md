@@ -1,6 +1,6 @@
 # Quote the instruction
 
-Preprint: [paper.md](paper.md).
+[Read the preprint](paper.md) | [Cite version 1.1.0](https://doi.org/10.5281/zenodo.25316618)
 
 Small language models fine-tuned on step-by-step solutions often fail on problems that contain an instruction they
 never saw in training: the model drops the unfamiliar step or replaces it with a familiar one. Writing each instruction into the step that carries it out ("Step 2 ('Square it'): 23 x 23 =
