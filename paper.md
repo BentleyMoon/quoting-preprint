@@ -1,6 +1,6 @@
 # Quote the instruction: writing each instruction into its step reduces misreading in small models
 
-Bentley Moon · ORCID 0009-0003-0053-1661 · futurisminstitute@gmail.com · preprint, 2026-10-28 · version 1.1.0, 2026-12-01
+Bentley Moon · ORCID 0009-0003-0053-1661 · futurisminstitute@gmail.com · preprint, 2026-10-28 · version 1.1.0, 2026-12-17
 
 ## Abstract
 

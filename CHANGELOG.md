@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.1.0, 2026-12-17
+
+**Corrections after the December 1 draft**
 
 - Corrected the scope of the text check. It re-scores 34,195 of 34,200 solve replies. The five at the storage
   limit all came from the held-out word edits. The original scores and accuracy estimates are unchanged.
@@ -8,7 +10,7 @@
   Quoted Qwen still solves at least 41 more problems per 180 responses.
 - Identified Qwen as the model behind the 114 of 120 decoy result in the abstract and README.
 
-## 1.1.0, 2026-12-01
+### December 1 draft
 
 **Added**
 - `records/`: the registration written before each experiment in the paper (D2-D6, D10-D12, DX, B, T, WAVEC, QP,

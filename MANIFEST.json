@@ -18,12 +18,12 @@
   },
   {
    "path": "CHANGELOG.md",
-   "sha256": "70821d247c76f5feac1aab4175f9ed93db7e80ff1efb81f19b0d24653b36da1d",
-   "bytes": 4675
+   "sha256": "cfff77f9bd96b75edb47d50e64e55101fe03ba551c7111371937df8e9c16798b",
+   "bytes": 4726
   },
   {
    "path": "CITATION.cff",
-   "sha256": "eecefc0d237cbbb5f6d209e99b29109b4c083f393af4db12b5d81cadbed57eb7",
+   "sha256": "8038d3a7b3f2806ba2409ad3498b80988d3e066e242b37c9bf8830f82faed7a5",
    "bytes": 617
   },
   {
@@ -38,7 +38,7 @@
   },
   {
    "path": "paper.md",
-   "sha256": "ae87b9a5b3cbac2259892340132d7cca657c1f178817cb8b9210dacc12113e44",
+   "sha256": "0ee835e7d53991ab58d1d71e72065de78d121d2d6dc13c869f25865aa5077012",
    "bytes": 15982
   },
   {
